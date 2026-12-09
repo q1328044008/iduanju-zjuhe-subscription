@@ -2274,7 +2274,7 @@
     {
       "id": "com.idj.ext.dengtayouqi",
       "name": "dengtayouqi",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "type": "video",
       "adult": false,
       "description": "魔蚁内置站点 dengtayouqi（www.dengtayouqi.com）。由魔蚁内置 py 蜘蛛改写。【已按站点真实页面重写解析】",
