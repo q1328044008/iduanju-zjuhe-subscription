@@ -1,7 +1,7 @@
 {
  "name": "Z聚合专属",
  "_source": "moytv full",
- "_count": 340,
+ "_count": 342,
  "plugins": [
   {
    "id": "com.idj.ext.duanjuhe",
@@ -4525,6 +4525,44 @@
    "name": "橙子短剧",
    "version": "1.0.4",
    "description": "【本插件由 Z聚合 提供，频道号@yudu20】 【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】\n\n橙子短剧（czfxa.com → app.cztvapp.com）：站方 1000+ 部短剧，游客身份即可看，无付费锁定集。\n\n分类：最新更新 / 热门榜 / AI短剧 / AI漫剧 / AI魔改 / 都市 反转 复仇 穿越 甜宠 标签分类；搜索支持剧名与标签。\n\n取流：站内 playback 接口现取 HLS 直链（带时效 token，每次点播现取），分片直连不中转。封面直连可用。\n\n1.0.0：按 iDuanJu 宿主 contract 重写（原版按 TVBox 形状回包，宿主读不到导致主页空白）。",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.zjuhe.video.anysex",
+   "manifest": "v4/com.zjuhe.video.anysex/com.zjuhe.video.anysex.idjplugin",
+   "name": "AnySex",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 anysex 站：最新 / 最多观看 / 最佳 / 4K 与日本、少女、硬核、跨种族、合集等分类，多画质 MP4 直链播放。",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.zjuhe.video.hsck",
+   "manifest": "v4/com.zjuhe.video.hsck/com.zjuhe.video.hsck.idjplugin",
+   "name": "黄色仓库123",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 hsck123 系资源站：无码中字 / 有码中字 / 日本无码 / 日本有码 / 国产新片 / 欧美高清 / 动漫剧情，关键词搜索与 HLS 直链播放。",
    "type": "video",
    "adult": true,
    "language": [
