@@ -1,7 +1,7 @@
 {
  "name": "Z聚合专属",
  "_source": "moytv full",
- "_count": 355,
+ "_count": 358,
  "plugins": [
   {
    "id": "com.idj.ext.duanjuhe",
@@ -4807,6 +4807,63 @@
    "name": "杏吧资源",
    "version": "1.0.1",
    "description": "【本插件由 Z聚合 提供，频道号@yudu20】 杏吧资源站：13 万条片源，日韩无码、国产主播、自拍偷拍、中文字幕、探花黑料等 20 多区，接口直给 m3u8，短剧多集自动成线路。",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.zjuhe.video.sanl",
+   "manifest": "v4/com.zjuhe.video.sanl/com.zjuhe.video.sanl.idjplugin",
+   "name": "三流视频",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 sanl 系资源站：中文字幕 / 国产视频 / 网红主播 / 探花约泡 / 激情动漫等 12 个分类，支持关键词搜索，播放直取 m3u8。",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.zjuhe.video.sese",
+   "manifest": "v4/com.zjuhe.video.sese/com.zjuhe.video.sese.idjplugin",
+   "name": "涩涩爽",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 涩涩爽：国产主播 / 国产传媒 / 韩国主播 / 中文字幕 / 三级电影等 8 个分类，关键词搜索，m3u8 直链播放。",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.zjuhe.video.taohua",
+   "manifest": "v4/com.zjuhe.video.taohua/com.zjuhe.video.taohua.idjplugin",
+   "name": "桃花坞",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 桃花坞：国产精品 / 华语AV / 黑料吃瓜 / 日本无码 / 主播网红等 12 个分类，关键词搜索，m3u8 直链播放。",
    "type": "video",
    "adult": true,
    "language": [
