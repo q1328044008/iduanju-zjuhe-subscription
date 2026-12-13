@@ -1,7 +1,7 @@
 {
  "name": "Z聚合专属",
  "_source": "moytv full",
- "_count": 342,
+ "_count": 344,
  "plugins": [
   {
    "id": "com.idj.ext.duanjuhe",
@@ -4572,6 +4572,42 @@
     "home",
     "category",
     "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.zjuhe.comic.manxiaosi",
+   "manifest": "v4/com.zjuhe.comic.manxiaosi/com.zjuhe.comic.manxiaosi.idjplugin",
+   "name": "漫小肆",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 漫小肆韩漫：书库与排行、分话目录、高清图片直读，支持长图连续阅读。",
+   "type": "comic",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "detail",
+    "pages"
+   ]
+  },
+  {
+   "id": "com.zjuhe.video.xhot",
+   "manifest": "v4/com.zjuhe.video.xhot/com.zjuhe.video.xhot.idjplugin",
+   "name": "XHOT",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 xhotvideo.com：X（Twitter）热门成人短视频聚合，最新 / 最早 / 时长 / 日榜 / 周榜 / 月榜 / 总榜，MP4 直连播放。",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
     "detail",
     "play"
    ]
