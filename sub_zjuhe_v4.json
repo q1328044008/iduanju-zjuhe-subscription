@@ -1,7 +1,7 @@
 {
  "name": "Z聚合专属",
  "_source": "moytv full",
- "_count": 346,
+ "_count": 349,
  "plugins": [
   {
    "id": "com.idj.ext.duanjuhe",
@@ -4647,6 +4647,63 @@
     "search",
     "detail",
     "play"
+   ]
+  },
+  {
+   "id": "com.zjuhe.video.avbebe",
+   "manifest": "v4/com.zjuhe.video.avbebe/com.zjuhe.video.avbebe.idjplugin",
+   "name": "Avbebe 里番",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 avbebe.com：高清 H 動畫 / 里番 / 3D 動畫 / 華語 AV，12 个分类，HLS 直连播放。",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.zjuhe.comic.youwu",
+   "manifest": "v4/com.zjuhe.comic.youwu/com.zjuhe.comic.youwu.idjplugin",
+   "name": "尤物丧志",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 youwu.im：国模 / 台模 / 写真套图，11 个分组，原图直读。",
+   "type": "comic",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+   ]
+  },
+  {
+   "id": "com.zjuhe.comic.tuzac",
+   "manifest": "v4/com.zjuhe.comic.tuzac/com.zjuhe.comic.tuzac.idjplugin",
+   "name": "图宅 Tuzac",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 tuzac.com：高清美女写真图集，女神 / AI美女 / 黑丝 / 无圣光 等 8 个分类，原图直读。",
+   "type": "comic",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
    ]
   }
  ],
