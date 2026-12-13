@@ -1,7 +1,7 @@
 {
  "name": "Z聚合专属",
  "_source": "moytv full",
- "_count": 344,
+ "_count": 345,
  "plugins": [
   {
    "id": "com.idj.ext.duanjuhe",
@@ -4610,6 +4610,24 @@
     "category",
     "detail",
     "play"
+   ]
+  },
+  {
+   "id": "com.zjuhe.comic.lisiku",
+   "manifest": "v4/com.zjuhe.comic.lisiku/com.zjuhe.comic.lisiku.idjplugin",
+   "name": "丽丝库",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 丽丝库无圣光套图：网红女神、秀人网、美腿骇客等写真套图，原图直读。",
+   "type": "comic",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "detail",
+    "pages"
    ]
   }
  ],
