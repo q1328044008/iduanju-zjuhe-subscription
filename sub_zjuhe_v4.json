@@ -1,7 +1,7 @@
 {
  "name": "Z聚合专属",
  "_source": "moytv full",
- "_count": 358,
+ "_count": 401,
  "plugins": [
   {
    "id": "com.idj.ext.duanjuhe",
@@ -4866,6 +4866,830 @@
    "description": "【本插件由 Z聚合 提供，频道号@yudu20】 桃花坞：国产精品 / 华语AV / 黑料吃瓜 / 日本无码 / 主播网红等 12 个分类，关键词搜索，m3u8 直链播放。",
    "type": "video",
    "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.idj.bundled.jm18comic",
+   "manifest": "v4/com.idj.bundled.jm18comic/com.idj.bundled.jm18comic.idjplugin",
+   "name": "18comic 禁漫",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 18comic（禁漫天堂）中文成人漫画。自动轮换镜像（发布页 jmcomicgo.org），Cloudflare 在本插件独立的隐藏网页里验证，图片分段由 App 原生还原。",
+   "type": "comic",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+   ]
+  },
+  {
+   "id": "com.idj.bundled.komikindo",
+   "manifest": "v4/com.idj.bundled.komikindo/com.idj.bundled.komikindo.idjplugin",
+   "name": "Komikindo",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 Komikindo（印尼语）成人漫画 / 同人 / 韩漫。图片需要 Referer，插件已处理。",
+   "type": "comic",
+   "adult": true,
+   "language": [
+    "id"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+   ]
+  },
+  {
+   "id": "com.idj.bundled.manga18fx",
+   "manifest": "v4/com.idj.bundled.manga18fx/com.idj.bundled.manga18fx.idjplugin",
+   "name": "Manga18fx",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 Manga18fx 英文成人韩漫（Manhwa）。不需要登录。",
+   "type": "comic",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+   ]
+  },
+  {
+   "id": "com.idj.bundled.redtube",
+   "manifest": "v4/com.idj.bundled.redtube/com.idj.bundled.redtube.idjplugin",
+   "name": "RedTube",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 RedTube · HLS + MP4 多画质（需代理）",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.idj.bundled.tx634",
+   "manifest": "v4/com.idj.bundled.tx634/com.idj.bundled.tx634.idjplugin",
+   "name": "634影视",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 634.tv：12 分区、排序筛选、搜索联想、多线路按码率择优 ｜ 18+",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "suggestions",
+    "detail",
+    "play",
+    "filterPanel"
+   ]
+  },
+  {
+   "id": "com.idj.bundled.youporn",
+   "manifest": "v4/com.idj.bundled.youporn/com.idj.bundled.youporn.idjplugin",
+   "name": "YouPorn",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 YouPorn · HLS + MP4 多画质（需代理）",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.comic.baozimh",
+   "manifest": "v4/com.iduanju.comic.baozimh/com.iduanju.comic.baozimh.idjplugin",
+   "name": "包子漫画",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 国漫 / 日漫 / 韩漫中文漫画源（多镜像自动回退）",
+   "type": "comic",
+   "adult": false,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+   ]
+  },
+  {
+   "id": "com.iduanju.comic.mangadex",
+   "manifest": "v4/com.iduanju.comic.mangadex/com.iduanju.comic.mangadex.idjplugin",
+   "name": "MangaDex",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 MangaDex 官方公开 API · 仅全年龄/轻度分级 · 中文与英文章节",
+   "type": "comic",
+   "adult": false,
+   "language": [
+    "zh",
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.av123",
+   "manifest": "v4/com.iduanju.hp.av123/com.iduanju.hp.av123.idjplugin",
+   "name": "123AV",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 JAV 视频，支持推荐、热门、搜索与 HLS 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.cam4",
+   "manifest": "v4/com.iduanju.hp.cam4/com.iduanju.hp.cam4.idjplugin",
+   "name": "CAM4",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 公开直播间 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.camwhoresbay-recording",
+   "manifest": "v4/com.iduanju.hp.camwhoresbay-recording/com.iduanju.hp.camwhoresbay-recording.idjplugin",
+   "name": "CamwhoresBay 亚洲录播",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 韩国、日本与中国主播录播，支持搜索和 MP4 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.cosplaytele",
+   "manifest": "v4/com.iduanju.hp.cosplaytele/com.iduanju.hp.cosplaytele.idjplugin",
+   "name": "CosplayTele",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 CosplayTele（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "comic",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.danbooru",
+   "manifest": "v4/com.iduanju.hp.danbooru/com.iduanju.hp.danbooru.idjplugin",
+   "name": "Danbooru",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 二次元图片图集，保留站内安全、擦边与 R18 分级 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "comic",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.ehentai",
+   "manifest": "v4/com.iduanju.hp.ehentai/com.iduanju.hp.ehentai.idjplugin",
+   "name": "E-Hentai",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 历史最悠久的画廊站，标签体系完善；登录后可切换里站 ExHentai ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "comic",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.eroasmr",
+   "manifest": "v4/com.iduanju.hp.eroasmr/com.iduanju.hp.eroasmr.idjplugin",
+   "name": "EroASMR",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 真人 ASMR 视频，支持浏览和搜索 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.fyptt",
+   "manifest": "v4/com.iduanju.hp.fyptt/com.iduanju.hp.fyptt.idjplugin",
+   "name": "Fyptt",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 竖屏短视频，支持连续播放和搜索 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "shortdrama",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.gelbooru",
+   "manifest": "v4/com.iduanju.hp.gelbooru/com.iduanju.hp.gelbooru.idjplugin",
+   "name": "Gelbooru",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 成人美图画廊，支持评分排序、搜索与原图 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "comic",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.hanime",
+   "manifest": "v4/com.iduanju.hp.hanime/com.iduanju.hp.hanime.idjplugin",
+   "name": "Hanime.tv",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 里番目录、排行与搜索；支持应用内多清晰度播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.hentaihaven",
+   "manifest": "v4/com.iduanju.hp.hentaihaven/com.iduanju.hp.hentaihaven.idjplugin",
+   "name": "HentaiHaven",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 里番目录、搜索与 HLS 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.iwara",
+   "manifest": "v4/com.iduanju.hp.iwara/com.iduanju.hp.iwara.idjplugin",
+   "name": "Iwara",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 动画与创作视频，支持搜索、分级与多清晰度播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.ixxx",
+   "manifest": "v4/com.iduanju.hp.ixxx/com.iduanju.hp.ixxx.idjplugin",
+   "name": "iXXX",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 综合成人视频搜索，常见来源优先原生播放，其他来源使用网页播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.koreanbj-recording",
+   "manifest": "v4/com.iduanju.hp.koreanbj-recording/com.iduanju.hp.koreanbj-recording.idjplugin",
+   "name": "KoreanBJ.club 录播",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 韩国主播录播，支持热门、分页、搜索与原生播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.nhentai",
+   "manifest": "v4/com.iduanju.hp.nhentai/com.iduanju.hp.nhentai.idjplugin",
+   "name": "nhentai",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 海量同人志，官方 API，支持标签语法与语言过滤 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "comic",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.nudecosplay",
+   "manifest": "v4/com.iduanju.hp.nudecosplay/com.iduanju.hp.nudecosplay.idjplugin",
+   "name": "NudeCosplay",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 NudeCosplay（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "comic",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.pixibb",
+   "manifest": "v4/com.iduanju.hp.pixibb/com.iduanju.hp.pixibb.idjplugin",
+   "name": "PixiBB",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 PixiBB（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "comic",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.popkontv-recording",
+   "manifest": "v4/com.iduanju.hp.popkontv-recording/com.iduanju.hp.popkontv-recording.idjplugin",
+   "name": "PopkonTV 录播",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 韩国主播录播，支持推荐、分页与 MP4 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.pornpics",
+   "manifest": "v4/com.iduanju.hp.pornpics/com.iduanju.hp.pornpics.idjplugin",
+   "name": "PornPics",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 国际写真图集，支持评分榜、热门、搜索与整套原图阅读 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "comic",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.redgifs",
+   "manifest": "v4/com.iduanju.hp.redgifs/com.iduanju.hp.redgifs.idjplugin",
+   "name": "RedGifs",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 短视频热门、搜索与 MP4 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "shortdrama",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.rule34video",
+   "manifest": "v4/com.iduanju.hp.rule34video/com.iduanju.hp.rule34video.idjplugin",
+   "name": "Rule34Video",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 同人动画与游戏角色短片，支持评分榜、搜索和多清晰度 MP4 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.spankbang",
+   "manifest": "v4/com.iduanju.hp.spankbang/com.iduanju.hp.spankbang.idjplugin",
+   "name": "SpankBang",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 综合成人视频，支持推荐、搜索与多清晰度MP4；站点验证在后台处理 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.swag-shortvideo",
+   "manifest": "v4/com.iduanju.hp.swag-shortvideo/com.iduanju.hp.swag-shortvideo.idjplugin",
+   "name": "SWAG 短视频",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 台湾与日本成人短视频，支持原生播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "shortdrama",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.thumbzilla",
+   "manifest": "v4/com.iduanju.hp.thumbzilla/com.iduanju.hp.thumbzilla.idjplugin",
+   "name": "Thumbzilla",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 成人视频，支持热门、搜索和多清晰度 MP4 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.tikporn",
+   "manifest": "v4/com.iduanju.hp.tikporn/com.iduanju.hp.tikporn.idjplugin",
+   "name": "Tik.porn",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 竖屏短视频推荐，支持连续播放和搜索 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "shortdrama",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.tubesafari",
+   "manifest": "v4/com.iduanju.hp.tubesafari/com.iduanju.hp.tubesafari.idjplugin",
+   "name": "TubeSafari",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 综合成人视频搜索，常见来源优先原生播放，其他来源使用网页播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.wnacg",
+   "manifest": "v4/com.iduanju.hp.wnacg/com.iduanju.hp.wnacg.idjplugin",
+   "name": "绅士漫画",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 汉化漫画与图集，支持多话合集和自动切换线路 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "comic",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.xlovecam",
+   "manifest": "v4/com.iduanju.hp.xlovecam/com.iduanju.hp.xlovecam.idjplugin",
+   "name": "XloveCam",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 公开直播间 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.hp.yandere",
+   "manifest": "v4/com.iduanju.hp.yandere/com.iduanju.hp.yandere.idjplugin",
+   "name": "yande.re",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 成人插画图库，支持评分排序、搜索与原图 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+   "type": "comic",
+   "adult": true,
+   "language": [
+    "en"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+   ]
+  },
+  {
+   "id": "com.iduanju.manwa",
+   "manifest": "v4/com.iduanju.manwa/com.iduanju.manwa.idjplugin",
+   "name": "漫蛙漫画",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 漫蛙漫画（fuwbm.cc / manwaup.cc 镜像）：最近更新、分类筛选、榜单、搜索、章节阅读。章节图片由 App 原生 AES-128-CBC 解密。",
+   "type": "comic",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+   ]
+  },
+  {
+   "id": "com.iduanju.video.kanju.adult",
+   "manifest": "v4/com.iduanju.video.kanju.adult/com.iduanju.video.kanju.adult.idjplugin",
+   "name": "看剧AI · 午夜剧场",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 kanju.ai 午夜剧场（伦理区）：动态片单、伦理影片多维筛选（地区/年份/排序/动漫分类）、搜索与历史片单。",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "filterPanel",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.iduanju.video.kanju",
+   "manifest": "v4/com.iduanju.video.kanju/com.iduanju.video.kanju.idjplugin",
+   "name": "看剧AI",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 kanju.ai 影视聚合源：推荐/分类/多维筛选/搜索/联想/详情/4K及官方多线路解析播放与分片弹幕。",
+   "type": "video",
+   "adult": false,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "filterPanel",
+    "search",
+    "suggestions",
+    "detail",
+    "play",
+    "danmaku"
+   ]
+  },
+  {
+   "id": "com.pojiaai.duanjujui",
+   "manifest": "v4/com.pojiaai.duanjujui/com.pojiaai.duanjujui.idjplugin",
+   "name": "短剧剧",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 短剧聚合站：首页/分类/搜索/详情/播放",
+   "type": "shortdrama",
+   "adult": false,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.pojiaai.duanjutv",
+   "manifest": "v4/com.pojiaai.duanjutv/com.pojiaai.duanjutv.idjplugin",
+   "name": "短剧TV",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 短剧聚合站：分类/搜索/详情/播放",
+   "type": "shortdrama",
+   "adult": false,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.pojiaai.subvod",
+   "manifest": "v4/com.pojiaai.subvod/com.pojiaai.subvod.idjplugin",
+   "name": "SUB影视",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 短剧聚合站：首页、分类、搜索、详情、播放",
+   "type": "shortdrama",
+   "adult": false,
    "language": [
     "zh"
    ],
