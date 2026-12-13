@@ -1,7 +1,7 @@
 {
  "name": "Z聚合专属",
  "_source": "moytv full",
- "_count": 350,
+ "_count": 353,
  "plugins": [
   {
    "id": "com.idj.ext.duanjuhe",
@@ -4714,6 +4714,63 @@
    "description": "【本插件由 Z聚合 提供，频道号@yudu20】 av01.media：日系 AV 高清流媒体，最新 / 最热 / 中文字幕，多码率 HLS 直连。",
    "type": "video",
    "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.zjuhe.video.xianyu",
+   "manifest": "v4/com.zjuhe.video.xianyu/com.zjuhe.video.xianyu.idjplugin",
+   "name": "咸鱼影视",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 jxw888.cn：电影 / 连续剧 / 综艺 / 动漫 / 短剧，保留原版弹幕，播放直取 m3u8。",
+   "type": "video",
+   "adult": false,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.zjuhe.video.dbku",
+   "manifest": "v4/com.zjuhe.video.dbku/com.zjuhe.video.dbku.idjplugin",
+   "name": "独播库",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 dbku.tv：电影 / 连续剧 / 综艺 / 动漫 / 陆剧 / 日韩剧 / 短剧，播放直取 m3u8。",
+   "type": "video",
+   "adult": false,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.zjuhe.video.jisu",
+   "manifest": "v4/com.zjuhe.video.jisu/com.zjuhe.video.jisu.idjplugin",
+   "name": "极速追剧",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 jisuzhuiju.com：电视剧 / 电影 / 动漫 / 综艺，1080P 秒播，无广告，播放走服务端解析直出 m3u8。",
+   "type": "video",
+   "adult": false,
    "language": [
     "zh"
    ],
