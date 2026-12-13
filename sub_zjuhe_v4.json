@@ -1,7 +1,7 @@
 {
  "name": "Z聚合专属",
  "_source": "moytv full",
- "_count": 345,
+ "_count": 346,
  "plugins": [
   {
    "id": "com.idj.ext.duanjuhe",
@@ -4628,6 +4628,25 @@
     "category",
     "detail",
     "pages"
+   ]
+  },
+  {
+   "id": "com.zjuhe.video.xo",
+   "manifest": "v4/com.zjuhe.video.xo/com.zjuhe.video.xo.idjplugin",
+   "name": "XO中文大全",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 xo中文大全：海量国产 / 传媒 / 短剧 / 网红资源，347 个分类，HLS 直连播放。",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
    ]
   }
  ],
