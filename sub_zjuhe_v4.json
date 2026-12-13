@@ -1,7 +1,7 @@
 {
  "name": "Z聚合专属",
  "_source": "moytv full",
- "_count": 349,
+ "_count": 350,
  "plugins": [
   {
    "id": "com.idj.ext.duanjuhe",
@@ -4704,6 +4704,25 @@
     "search",
     "detail",
     "pages"
+   ]
+  },
+  {
+   "id": "com.zjuhe.video.av01",
+   "manifest": "v4/com.zjuhe.video.av01/com.zjuhe.video.av01.idjplugin",
+   "name": "AV01",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 av01.media：日系 AV 高清流媒体，最新 / 最热 / 中文字幕，多码率 HLS 直连。",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
    ]
   }
  ],
