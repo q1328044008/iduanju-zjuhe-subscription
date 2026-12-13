@@ -1,7 +1,7 @@
 {
  "name": "Z聚合专属",
  "_source": "moytv full",
- "_count": 353,
+ "_count": 355,
  "plugins": [
   {
    "id": "com.idj.ext.duanjuhe",
@@ -4771,6 +4771,44 @@
    "description": "【本插件由 Z聚合 提供，频道号@yudu20】 jisuzhuiju.com：电视剧 / 电影 / 动漫 / 综艺，1080P 秒播，无广告，播放走服务端解析直出 m3u8。",
    "type": "video",
    "adult": false,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.zjuhe.video.18jtv",
+   "manifest": "v4/com.zjuhe.video.18jtv/com.zjuhe.video.18jtv.idjplugin",
+   "name": "18J.TV",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 18J.TV 成人短剧与 AV 频道：国产、日韩、欧美、伦理、另类五大区，4.6 万条片源，接口直给 m3u8 多集播放。",
+   "type": "video",
+   "adult": true,
+   "language": [
+    "zh"
+   ],
+   "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+   ]
+  },
+  {
+   "id": "com.zjuhe.video.xingba",
+   "manifest": "v4/com.zjuhe.video.xingba/com.zjuhe.video.xingba.idjplugin",
+   "name": "杏吧资源",
+   "version": "1.0.1",
+   "description": "【本插件由 Z聚合 提供，频道号@yudu20】 杏吧资源站：13 万条片源，日韩无码、国产主播、自拍偷拍、中文字幕、探花黑料等 20 多区，接口直给 m3u8，短剧多集自动成线路。",
+   "type": "video",
+   "adult": true,
    "language": [
     "zh"
    ],
