@@ -12,10 +12,10 @@
 <p align="center">
   <img src="https://img.shields.io/badge/plugins-401-blue" alt="plugins 401">
   <img src="https://img.shields.io/badge/updated-2026--12--14-informational" alt="updated 2026-12-14">
-  <img src="https://img.shields.io/badge/upstream-Z455588866%2FA123456-lightgrey" alt="upstream Z455588866/A123456">
+  <img src="https://img.shields.io/badge/upstream-EZJasonBoy%2FA123456-lightgrey" alt="upstream EZJasonBoy/A123456">
 </p>
 
-This repository is a **fork mirror** of [Z455588866/A123456](https://github.com/Z455588866/A123456), providing the "Zjuhe Exclusive" subscription source for [iDuanJu (i短剧)](https://github.com/my-name-is-alan/iDuanJu), an open-source multi-source iOS/Android/PC short-drama player. The app itself ships empty with no built-in sources — add the subscription below to see and install the 401 plugins.
+This repository is a **fork mirror** of [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456), providing the "Zjuhe Exclusive" subscription source for [iDuanJu (i短剧)](https://github.com/my-name-is-alan/iDuanJu), an open-source multi-source iOS/Android/PC short-drama player. The app itself ships empty with no built-in sources — add the subscription below to see and install the 401 plugins.
 
 ## Subscription URL
 
@@ -24,16 +24,16 @@ This repository is a **fork mirror** of [Z455588866/A123456](https://github.com/
 **Primary (GitHub Pages, recommended)**
 
 ```
-https://q1328044008.github.io/A123456/sub_zjuhe_v4.json
+https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4.json
 ```
 
 Alternatives (identical content):
 
 | Route | URL | Notes |
 |:--|:--|:--|
-| GitHub raw | `https://raw.githubusercontent.com/q1328044008/A123456/main/sub_zjuhe_v4.json` | occasional timeouts from some networks |
-| jsDelivr CDN | `https://cdn.jsdelivr.net/gh/q1328044008/A123456@main/sub_zjuhe_v4.json` | CDN-cached, may lag a few minutes |
-| Upstream original | `https://raw.githubusercontent.com/Z455588866/A123456/main/sub_zjuhe_v4.json` | disappears if upstream repo is deleted or renamed |
+| GitHub raw | `https://raw.githubusercontent.com/q1328044008/iduanju-zjuhe-subscription/main/sub_zjuhe_v4.json` | occasional timeouts from some networks |
+| jsDelivr CDN | `https://cdn.jsdelivr.net/gh/q1328044008/iduanju-zjuhe-subscription@main/sub_zjuhe_v4.json` | CDN-cached, may lag a few minutes |
+| Upstream original | `https://raw.githubusercontent.com/EZJasonBoy/A123456/main/sub_zjuhe_v4.json` | disappears if upstream repo is deleted or renamed |
 
 > Every `manifest` in the index is a relative path (`v4/<plugin id>/<file>.idjplugin`), so all URLs above resolve correctly.
 
@@ -87,7 +87,7 @@ That host occasionally times out on some networks — it is a routing issue, not
 
 ## Relationship to upstream
 
-- This repo is a fork of [Z455588866/A123456](https://github.com/Z455588866/A123456); `main` stays byte-identical to upstream when synced.
+- This repo is a fork of [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456); `main` stays byte-identical to upstream when synced.
 - After upstream updates, click **Sync fork → Update branch** on the repo page.
 - The mirror does not auto-follow upstream; the latest commit in this repo is the reference.
 - Snapshot synced on 2026-12-14: 401 plugins (68 more than the 333 from 2026-12-09).

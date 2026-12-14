@@ -13,10 +13,10 @@
   <img src="https://img.shields.io/badge/%E6%8F%92%E4%BB%B6-401-blue" alt="插件 401">
   <img src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--14-informational" alt="更新 2026-12-14">
   <img src="https://img.shields.io/badge/%E5%86%85%E5%AE%B9-%E7%9F%AD%E5%89%A7%20%C2%B7%20%E5%BD%B1%E8%A7%86%20%C2%B7%20%E6%BC%AB%E7%94%BB%20%C2%B7%20%E5%B0%8F%E8%AF%B4%20%C2%B7%20%E9%9F%B3%E4%B9%90-success" alt="内容类型">
-  <img src="https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8-Z455588866%2FA123456-lightgrey" alt="上游 Z455588866/A123456">
+  <img src="https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8-EZJasonBoy%2FA123456-lightgrey" alt="上游 EZJasonBoy/A123456">
 </p>
 
-本仓库是上游 [Z455588866/A123456](https://github.com/Z455588866/A123456) 的 **fork 镜像**，为 [i短剧（iDuanJu）](https://github.com/my-name-is-alan/iDuanJu) 提供「Z聚合专属」订阅源。i短剧 本体是空壳播放器，不内置任何片源；导入下面的订阅地址后即可看到 401 个插件并逐个安装。
+本仓库是上游 [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456) 的 **fork 镜像**，为 [i短剧（iDuanJu）](https://github.com/my-name-is-alan/iDuanJu) 提供「Z聚合专属」订阅源。i短剧 本体是空壳播放器，不内置任何片源；导入下面的订阅地址后即可看到 401 个插件并逐个安装。
 
 ## 订阅地址
 
@@ -25,22 +25,22 @@
 **主地址（GitHub Pages，推荐）**
 
 ```
-https://q1328044008.github.io/A123456/sub_zjuhe_v4.json
+https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4.json
 ```
 
 备用线路（内容相同）：
 
 | 线路 | 地址 | 说明 |
 |:--|:--|:--|
-| GitHub raw 原始文件 | `https://raw.githubusercontent.com/q1328044008/A123456/main/sub_zjuhe_v4.json` | 国内直连偶发超时 |
-| jsDelivr CDN | `https://cdn.jsdelivr.net/gh/q1328044008/A123456@main/sub_zjuhe_v4.json` | 走 CDN，更新可能滞后数分钟 |
-| 上游原始地址 | `https://raw.githubusercontent.com/Z455588866/A123456/main/sub_zjuhe_v4.json` | 作者删库或改名后失效 |
+| GitHub raw 原始文件 | `https://raw.githubusercontent.com/q1328044008/iduanju-zjuhe-subscription/main/sub_zjuhe_v4.json` | 国内直连偶发超时 |
+| jsDelivr CDN | `https://cdn.jsdelivr.net/gh/q1328044008/iduanju-zjuhe-subscription@main/sub_zjuhe_v4.json` | 走 CDN，更新可能滞后数分钟 |
+| 上游原始地址 | `https://raw.githubusercontent.com/EZJasonBoy/A123456/main/sub_zjuhe_v4.json` | 作者删库或改名后失效 |
 
 <details>
 <summary>展开查看订阅地址</summary>
 
 ```
-https://q1328044008.github.io/A123456/sub_zjuhe_v4.json
+https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4.json
 ```
 
 </details>
@@ -106,12 +106,12 @@ https://q1328044008.github.io/A123456/sub_zjuhe_v4.json
 <details>
 <summary>想要一次装齐 / 离线备份</summary>
 
-订阅只负责目录。需要离线一次装齐可以在本仓库的 [Actions](https://github.com/q1328044008/A123456/actions) 或本地脚本中自行打包，或直接使用 i短剧 的「订阅」功能按需安装。本仓库不提供单独的合并导入包，以免与上游不一致。
+订阅只负责目录。需要离线一次装齐可以在本仓库的 [Actions](https://github.com/q1328044008/iduanju-zjuhe-subscription/actions) 或本地脚本中自行打包，或直接使用 i短剧 的「订阅」功能按需安装。本仓库不提供单独的合并导入包，以免与上游不一致。
 </details>
 
 ## 与上游的关系
 
-- 本仓库为 [Z455588866/A123456](https://github.com/Z455588866/A123456) 的 fork，`main` 分支在同步时与上游逐字节一致，未做额外提交（除本说明文件外）。
+- 本仓库为 [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456) 的 fork，`main` 分支在同步时与上游逐字节一致，未做额外提交（除本说明文件外）。
 - 上游更新后，在仓库页点击 **Sync fork → Update branch** 即可同步；或在拉取后覆盖本地即可。
 - 本仓库不会自动跟随上游更新，订阅端请以仓库最新提交为准。
 - 2026-12-14 同步快照：401 个插件（较 2026-12-09 的 333 个新增 68 个，旧有 333 个内容与上游一致）。

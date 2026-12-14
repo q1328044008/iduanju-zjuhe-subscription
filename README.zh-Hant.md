@@ -12,10 +12,10 @@
 <p align="center">
   <img src="https://img.shields.io/badge/%E6%8F%92%E4%BB%B6-401-blue" alt="插件 401">
   <img src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--14-informational" alt="更新 2026-12-14">
-  <img src="https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8-Z455588866%2FA123456-lightgrey" alt="上游 Z455588866/A123456">
+  <img src="https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8-EZJasonBoy%2FA123456-lightgrey" alt="上游 EZJasonBoy/A123456">
 </p>
 
-本倉庫是上游 [Z455588866/A123456](https://github.com/Z455588866/A123456) 的 **fork 鏡像**，為 [i短劇（iDuanJu）](https://github.com/my-name-is-alan/iDuanJu) 提供「Z聚合專屬」訂閱源。i短劇 本體是空殼播放器，不內建任何片源；匯入下面的訂閱地址後即可看到 401 個插件並逐個安裝。
+本倉庫是上游 [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456) 的 **fork 鏡像**，為 [i短劇（iDuanJu）](https://github.com/my-name-is-alan/iDuanJu) 提供「Z聚合專屬」訂閱源。i短劇 本體是空殼播放器，不內建任何片源；匯入下面的訂閱地址後即可看到 401 個插件並逐個安裝。
 
 ## 訂閱地址
 
@@ -24,16 +24,16 @@
 **主地址（GitHub Pages，推薦）**
 
 ```
-https://q1328044008.github.io/A123456/sub_zjuhe_v4.json
+https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4.json
 ```
 
 備用線路（內容相同）：
 
 | 線路 | 地址 | 說明 |
 |:--|:--|:--|
-| GitHub raw 原始檔案 | `https://raw.githubusercontent.com/q1328044008/A123456/main/sub_zjuhe_v4.json` | 直連偶發逾時 |
-| jsDelivr CDN | `https://cdn.jsdelivr.net/gh/q1328044008/A123456@main/sub_zjuhe_v4.json` | 走 CDN，更新可能滯後數分鐘 |
-| 上游原始地址 | `https://raw.githubusercontent.com/Z455588866/A123456/main/sub_zjuhe_v4.json` | 作者刪庫或改名後失效 |
+| GitHub raw 原始檔案 | `https://raw.githubusercontent.com/q1328044008/iduanju-zjuhe-subscription/main/sub_zjuhe_v4.json` | 直連偶發逾時 |
+| jsDelivr CDN | `https://cdn.jsdelivr.net/gh/q1328044008/iduanju-zjuhe-subscription@main/sub_zjuhe_v4.json` | 走 CDN，更新可能滯後數分鐘 |
+| 上游原始地址 | `https://raw.githubusercontent.com/EZJasonBoy/A123456/main/sub_zjuhe_v4.json` | 作者刪庫或改名後失效 |
 
 > 訂閱索引裡的 `manifest` 全部是相對路徑（`v4/<插件 id>/<檔案>.idjplugin`），所以上面任意一條線路都能正常解析到對應的插件包。
 
@@ -89,7 +89,7 @@ https://q1328044008.github.io/A123456/sub_zjuhe_v4.json
 
 ## 與上游的關係
 
-- 本倉庫為 [Z455588866/A123456](https://github.com/Z455588866/A123456) 的 fork，`main` 分支在同步時與上游逐位元組一致。
+- 本倉庫為 [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456) 的 fork，`main` 分支在同步時與上游逐位元組一致。
 - 上游更新後，在倉庫頁點擊 **Sync fork → Update branch** 即可同步。
 - 本倉庫不會自動跟隨上游更新，訂閱端請以倉庫最新提交為準。
 - 2026-12-14 同步快照：401 個插件（較 2026-12-09 的 333 個新增 68 個）。
