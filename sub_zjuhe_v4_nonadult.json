@@ -1,7 +1,7 @@
 {
   "name": "Z聚合专属 · 非成人版",
   "_source": "moytv full (adult=false)",
-  "_count": 69,
+  "_count": 65,
   "plugins": [
     {
       "id": "com.idj.ext.duanjuhe",
@@ -78,15 +78,6 @@
       "manifest": "v4/com.idj.ext.anet88/com.idj.ext.anet88.idjplugin"
     },
     {
-      "id": "com.idj.ext.sc123jf",
-      "name": "Z.老牛影视",
-      "version": "1.0.3",
-      "type": "video",
-      "adult": false,
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 老牛影视（www.sc123jf.com）。分类与原 py 1:1：写死的 23 个分类（电影/电视剧/动漫/综艺/各类型片/各地区剧/短剧），原 py 无旗标过滤。HTML 正则解析列表/详情/搜索，播放页现取 m3u8/mp4 直链，详情 8 条线路各有独立 CDN。由内置 py 蜘蛛改写。",
-      "manifest": "v4/com.idj.ext.sc123jf/com.idj.ext.sc123jf.idjplugin"
-    },
-    {
       "id": "com.idj.ext.feikuai",
       "name": "Z.飞快TV",
       "version": "1.0.3",
@@ -114,63 +105,11 @@
       "manifest": "v4/com.idj.ext.yaguo/com.idj.ext.yaguo.idjplugin"
     },
     {
-      "id": "com.idj.ext.youtube",
-      "name": "Z.YouTube",
-      "version": "1.0.3",
-      "type": "video",
-      "adult": false,
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 YouTube（www.youtube.com，Innertube 接口）。21 个分类与原 py CLASSES 1:1（动漫/短剧/电视剧/电影/战争片/沙雕动漫/新闻/首页/Shorts/音乐/直播/学习/纪录片/综艺/体育/科技/时尚/科普/新闻直播/4K/直播台；原 py 登录三类仅在配 cookie 时出现，插件无登录配置、与原 py 无 cookie 时一致未列），含 91 个直播台直列；列表解析、标题清洗、合集去重与季度分组、筛选转查询、详情（player+oembed 兜底+相关视频线）与播放（VISIONOS HLS/多端回退、主清单预解析到子清单）均与原 py 一致。由内置 py 蜘蛛改写。",
-      "manifest": "v4/com.idj.ext.youtube/com.idj.ext.youtube.idjplugin"
-    },
-    {
       "id": "com.idj.bundled.hanxiaoquan",
       "manifest": "v4/com.idj.bundled.hanxiaoquan/com.idj.bundled.hanxiaoquan.idjplugin",
       "name": "Z.韩小圈",
       "version": "1.0.16",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 韩小圈：韩剧/韩国电影/韩国综艺/韩国动漫，走 www.jennyhow.com 纯 HTML 抓取，分类、搜索、详情分集、播放。",
-      "type": "video",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.bundled.footballlive",
-      "manifest": "v4/com.idj.bundled.footballlive/com.idj.bundled.footballlive.idjplugin",
-      "name": "Z.足球直播",
-      "version": "1.0.18",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 转自Eric仓库，源码未动；仅修四处（88 开球时间适配；列表/详情封面取主队队徽；列表/详情显示比赛开始与预计结束时间；列表过滤过期直播场）",
-      "type": "video",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play",
-        "getMatches",
-        "matchEvent",
-        "getChannels",
-        "resolve",
-        "getStatus"
-      ]
-    },
-    {
-      "id": "com.idj.bundled.kafeizhibo",
-      "manifest": "v4/com.idj.bundled.kafeizhibo/com.idj.bundled.kafeizhibo.idjplugin",
-      "name": "Z.咖啡体育",
-      "version": "1.0.21",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 体育赛事直播+录像回放（足球/篮球/NBA），直播与录像都是一条信号一条线路（原声在前），录像含 NBA 分类；修复录像线路取流 403（分片地址不带 Referer）",
       "type": "video",
       "adult": false,
       "language": [
@@ -930,5 +869,5 @@
     }
   ],
   "cms": [],
-  "_note": "从 sub_zjuhe_v4.json 筛选 adult=false 的插件（69 个），不含任何 18+ 插件；manifest 路径与主订阅相同，指向同一批 v4 插件包。"
+  "_note": "从 sub_zjuhe_v4.json 筛选 adult=false 的插件（65 个），不含任何 18+ 插件；manifest 路径与主订阅相同，指向同一批 v4 插件包。"
 }
