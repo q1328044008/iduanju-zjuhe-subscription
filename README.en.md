@@ -1,0 +1,100 @@
+<p align="center">
+  <strong>Zjuhe Exclusive · iDuanJu Subscription Source</strong><br>
+  401 short-drama / video / comic / novel / music plugins · a self-hostable mirror
+</p>
+
+<p align="center">
+  <a href="README.md">简体中文</a> ·
+  <a href="README.zh-Hant.md">繁體中文</a> ·
+  <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/plugins-401-blue" alt="plugins 401">
+  <img src="https://img.shields.io/badge/updated-2026--12--14-informational" alt="updated 2026-12-14">
+  <img src="https://img.shields.io/badge/upstream-Z455588866%2FA123456-lightgrey" alt="upstream Z455588866/A123456">
+</p>
+
+This repository is a **fork mirror** of [Z455588866/A123456](https://github.com/Z455588866/A123456), providing the "Zjuhe Exclusive" subscription source for [iDuanJu (i短剧)](https://github.com/my-name-is-alan/iDuanJu), an open-source multi-source iOS/Android/PC short-drama player. The app itself ships empty with no built-in sources — add the subscription below to see and install the 401 plugins.
+
+## Subscription URL
+
+> In iDuanJu: **Sources → Subscription → Add Subscription**, then paste any of the URLs below.
+
+**Primary (GitHub Pages, recommended)**
+
+```
+https://q1328044008.github.io/A123456/sub_zjuhe_v4.json
+```
+
+Alternatives (identical content):
+
+| Route | URL | Notes |
+|:--|:--|:--|
+| GitHub raw | `https://raw.githubusercontent.com/q1328044008/A123456/main/sub_zjuhe_v4.json` | occasional timeouts from some networks |
+| jsDelivr CDN | `https://cdn.jsdelivr.net/gh/q1328044008/A123456@main/sub_zjuhe_v4.json` | CDN-cached, may lag a few minutes |
+| Upstream original | `https://raw.githubusercontent.com/Z455588866/A123456/main/sub_zjuhe_v4.json` | disappears if upstream repo is deleted or renamed |
+
+> Every `manifest` in the index is a relative path (`v4/<plugin id>/<file>.idjplugin`), so all URLs above resolve correctly.
+
+## Usage
+
+1. Open iDuanJu → **Sources → Subscription → Add Subscription**.
+2. Paste the primary URL and save.
+3. Go back to the source list and refresh — 401 plugins appear. Tap a plugin to install it; the subscription only pulls the catalog, not all the packages.
+4. 18+ plugins are hidden by default: unlock them under **Sources → Hidden Sources**, then refresh (restart the app if they still do not appear).
+5. When a newer version appears in the subscription, refresh to see the update prompt.
+
+## Contents
+
+| Item | Value |
+|:--|:--|
+| Plugins | 401 |
+| Types | video 346 · shortdrama 27 · comic 20 · music 5 · novel 3 |
+| Adult flag | adult 332 · non-adult 69 |
+| Total size | about 11.5 MB |
+| Last synced | 2026-12-14 (all 401 byte-identical to upstream; JSON structure and integrity sha256 verified) |
+
+## Repository layout
+
+| Path | Contents |
+|:--|:--|
+| `sub_zjuhe_v4.json` | Subscription index (`name: Z聚合专属`, `_count: 401`) |
+| `v4/<id>/<file>.idjplugin` | 401 plugin packages, each a JSON `{"manifest": …, "files": {…}}` |
+| `moyi/`, `duoduo/`, `v2/`, `new48/`, `netfix/` and ~290 single-plugin folders | Legacy batches from upstream / other subscriptions; not referenced by the current index |
+| `README.md` / `README.zh-Hant.md` / `README.en.md` | Simplified Chinese, Traditional Chinese and English docs |
+| `index.html` | Landing page served by GitHub Pages |
+
+## FAQ
+
+<details>
+<summary>The subscription does not show plugins after refresh</summary>
+
+Open the subscription URL in a browser first and confirm it returns JSON, not a 404. If the primary URL works, delete the subscription in the app and add it again. GitHub Pages and the app may both cache the old list.
+</details>
+
+<details>
+<summary>A plugin fails to install, open or play</summary>
+
+Usually the target site changed its layout, domain, or added a verification wall. Refresh the subscription to see if a newer version exists; otherwise the plugin needs an update from the upstream maintainer.
+</details>
+
+<details>
+<summary>raw.githubusercontent.com fails to load</summary>
+
+That host occasionally times out on some networks — it is a routing issue, not a dead link. Use the GitHub Pages URL or jsDelivr CDN instead.
+</details>
+
+## Relationship to upstream
+
+- This repo is a fork of [Z455588866/A123456](https://github.com/Z455588866/A123456); `main` stays byte-identical to upstream when synced.
+- After upstream updates, click **Sync fork → Update branch** on the repo page.
+- The mirror does not auto-follow upstream; the latest commit in this repo is the reference.
+- Snapshot synced on 2026-12-14: 401 plugins (68 more than the 333 from 2026-12-09).
+
+## Notes
+
+- The plugin index and JS rules belong to upstream maintainer **Z聚合 (@yudu20)**; copyright remains with the original author and websites.
+- This repo contains no media content — only plugin indexes and rule files.
+- Some plugins carry `adult: true`. Use them in compliance with local laws and for personal study only.
+- The app [iDuanJu](https://github.com/my-name-is-alan/iDuanJu) is licensed under GPL-3.0; refer to its repository for license and trademark terms.

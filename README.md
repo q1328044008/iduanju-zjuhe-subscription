@@ -1,0 +1,125 @@
+<p align="center">
+  <strong>Z聚合专属 · i短剧（iDuanJu）订阅源</strong><br>
+  401 个短剧 / 影视 / 漫画 / 小说 / 音乐插件 · 可自托管的订阅镜像
+</p>
+
+<p align="center">
+  <a href="README.md">简体中文</a> ·
+  <a href="README.zh-Hant.md">繁體中文</a> ·
+  <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%E6%8F%92%E4%BB%B6-401-blue" alt="插件 401">
+  <img src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--14-informational" alt="更新 2026-12-14">
+  <img src="https://img.shields.io/badge/%E5%86%85%E5%AE%B9-%E7%9F%AD%E5%89%A7%20%C2%B7%20%E5%BD%B1%E8%A7%86%20%C2%B7%20%E6%BC%AB%E7%94%BB%20%C2%B7%20%E5%B0%8F%E8%AF%B4%20%C2%B7%20%E9%9F%B3%E4%B9%90-success" alt="内容类型">
+  <img src="https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8-Z455588866%2FA123456-lightgrey" alt="上游 Z455588866/A123456">
+</p>
+
+本仓库是上游 [Z455588866/A123456](https://github.com/Z455588866/A123456) 的 **fork 镜像**，为 [i短剧（iDuanJu）](https://github.com/my-name-is-alan/iDuanJu) 提供「Z聚合专属」订阅源。i短剧 本体是空壳播放器，不内置任何片源；导入下面的订阅地址后即可看到 401 个插件并逐个安装。
+
+## 订阅地址
+
+> 在 i短剧 中：**片源管理 → 订阅 → 添加订阅**，粘贴下面任意一条即可。
+
+**主地址（GitHub Pages，推荐）**
+
+```
+https://q1328044008.github.io/A123456/sub_zjuhe_v4.json
+```
+
+备用线路（内容相同）：
+
+| 线路 | 地址 | 说明 |
+|:--|:--|:--|
+| GitHub raw 原始文件 | `https://raw.githubusercontent.com/q1328044008/A123456/main/sub_zjuhe_v4.json` | 国内直连偶发超时 |
+| jsDelivr CDN | `https://cdn.jsdelivr.net/gh/q1328044008/A123456@main/sub_zjuhe_v4.json` | 走 CDN，更新可能滞后数分钟 |
+| 上游原始地址 | `https://raw.githubusercontent.com/Z455588866/A123456/main/sub_zjuhe_v4.json` | 作者删库或改名后失效 |
+
+<details>
+<summary>展开查看订阅地址</summary>
+
+```
+https://q1328044008.github.io/A123456/sub_zjuhe_v4.json
+```
+
+</details>
+
+> 订阅索引里的 `manifest` 全部是相对路径（`v4/<插件 id>/<文件>.idjplugin`），所以上面任意一条线路都能正常解析到对应的插件包。
+
+## 使用
+
+1. 打开 i短剧，进入 **片源管理 → 订阅 → 添加订阅**。
+2. 粘贴主地址并保存。
+3. 回到片源列表刷新，即可看到 401 个插件；**点开需要的插件再安装**，订阅只是把目录拉进来，不会一次装齐全部。
+4. 18+ 插件默认隐藏：在 **片源管理 → 隐藏片源** 中解锁后刷新；解锁后仍看不到就重启一次 App。
+5. 之后订阅里有更高版本时，刷新订阅即可看到更新提示。
+
+## 内容概览
+
+| 项目 | 数值 |
+|:--|:--|
+| 插件总数 | 401 |
+| 类型分布 | video 346 · shortdrama 27 · comic 20 · music 5 · novel 3 |
+| adult 标记 | 成人 332 · 非成人 69 |
+| 插件包总大小 | 约 11.5 MB |
+| 最近同步 | 2026-12-14（401 个全部与上游一致，JSON 结构与 integrity sha256 全部通过） |
+
+非成人插件示例：短剧合集、喜番短剧、红果短剧、6789影视、星空影院、咕咚影院、老牛影视、飞快TV、低端影视、芽果、YouTube、韩小圈、足球直播、番茄小说、QQ 音乐、包子漫画、MangaDex 等。
+
+## 目录结构
+
+| 路径 | 内容 |
+|:--|:--|
+| `sub_zjuhe_v4.json` | 订阅索引（`name: Z聚合专属`，`_count: 401`），订阅地址指向该文件 |
+| `v4/<id>/<file>.idjplugin` | 401 个插件包，每个都是 `{"manifest": …, "files": {…}}` 的 JSON |
+| `moyi/`、`duoduo/`、`v2/`、`new48/`、`netfix/` 及约 290 个单插件目录 | 上游早期批次与其他订阅的历史文件，当前订阅不引用，可忽略 |
+| `README.md` / `README.zh-Hant.md` / `README.en.md` | 简体中文、繁体中文与英文说明 |
+| `index.html` | 订阅首页（GitHub Pages 根页），展示订阅地址与复制按钮 |
+
+## 常见问题
+
+<details>
+<summary>刷新订阅后看不到插件</summary>
+
+先用浏览器直接打开订阅地址，确认返回的是 JSON（而不是 404 或错误页）。若主地址正常，删掉 App 里的订阅重新添加一次；GitHub Pages 或 App 都可能有缓存，等待几分钟再刷新。
+</details>
+
+<details>
+<summary>某个插件装不上、打不开或播放失败</summary>
+
+多半是目标站点改版、换域名或加了验证。先刷新订阅看是否有新版本；仍不行说明该站点的接口已变，需要等上游作者更新插件。单集失效与整站失效要分开看：前者通常是详情页规则变化，后者多是域名或接口变更。
+</details>
+
+<details>
+<summary>订阅里版本号比已安装的高，但没提示更新</summary>
+
+订阅只是目录，安装过的插件才会出现在「已安装」里。回到插件列表刷新一次，或在订阅页手动检查更新。
+</details>
+
+<details>
+<summary>raw.githubusercontent.com 加载失败</summary>
+
+该域名国内直连偶发超时，属于线路问题，不是链接失效。改用上面的 GitHub Pages 主地址或 jsDelivr CDN 地址即可。
+</details>
+
+<details>
+<summary>想要一次装齐 / 离线备份</summary>
+
+订阅只负责目录。需要离线一次装齐可以在本仓库的 [Actions](https://github.com/q1328044008/A123456/actions) 或本地脚本中自行打包，或直接使用 i短剧 的「订阅」功能按需安装。本仓库不提供单独的合并导入包，以免与上游不一致。
+</details>
+
+## 与上游的关系
+
+- 本仓库为 [Z455588866/A123456](https://github.com/Z455588866/A123456) 的 fork，`main` 分支在同步时与上游逐字节一致，未做额外提交（除本说明文件外）。
+- 上游更新后，在仓库页点击 **Sync fork → Update branch** 即可同步；或在拉取后覆盖本地即可。
+- 本仓库不会自动跟随上游更新，订阅端请以仓库最新提交为准。
+- 2026-12-14 同步快照：401 个插件（较 2026-12-09 的 333 个新增 68 个，旧有 333 个内容与上游一致）。
+
+## 说明
+
+- 插件索引与 JS 规则文件的作者为上游维护者 **Z聚合（@yudu20）**，版权归原作者及原网站所有；本仓库仅作镜像备份。
+- 本仓库不包含任何影视、漫画、小说或音乐内容，只存放插件索引与规则文件。
+- 部分插件带 `adult: true` 标记，请在遵守所在地法律法规的前提下使用，仅限个人学习研究。
+- 插件能否使用取决于目标站点状态，与本仓库无关；上游停止维护后，已有插件仍可继续使用，但不会再收到更新。
+- 上游应用 [iDuanJu](https://github.com/my-name-is-alan/iDuanJu) 采用 GPL-3.0 许可，其许可与商标条款以该项目仓库为准。
