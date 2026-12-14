@@ -15,11 +15,13 @@
   <img src="https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8-EZJasonBoy%2FA123456-lightgrey" alt="上游 EZJasonBoy/A123456">
 </p>
 
-本倉庫是上游 [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456) 的 **fork 鏡像**，為 [i短劇（iDuanJu）](https://github.com/my-name-is-alan/iDuanJu) 提供「Z聚合專屬」訂閱源。i短劇 本體是空殼播放器，不內建任何片源；匯入下面的訂閱地址後即可看到 401 個插件並逐個安裝。
+本倉庫是上游 [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456) 的 **fork 鏡像**，為 [i短劇（iDuanJu）](https://github.com/my-name-is-alan/iDuanJu) 提供「Z聚合專屬」訂閱源。i短劇 本體是空殼播放器，不內建任何片源；匯入下面的訂閱地址後即可看到 401 個插件並逐個安裝。另附一條只含 `adult: false` 的 **非 18+ 訂閱**（69 個插件）。
 
 ## 訂閱地址
 
 > 在 i短劇 中：**片源管理 → 訂閱 → 新增訂閱**，貼上下面任意一條即可。
+
+### 全量訂閱（401 個插件）
 
 **主地址（GitHub Pages，推薦）**
 
@@ -34,6 +36,36 @@ https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4.json
 | GitHub raw 原始檔案 | `https://raw.githubusercontent.com/q1328044008/iduanju-zjuhe-subscription/main/sub_zjuhe_v4.json` | 直連偶發逾時 |
 | jsDelivr CDN | `https://cdn.jsdelivr.net/gh/q1328044008/iduanju-zjuhe-subscription@main/sub_zjuhe_v4.json` | 走 CDN，更新可能滯後數分鐘 |
 | 上游原始地址 | `https://raw.githubusercontent.com/EZJasonBoy/A123456/main/sub_zjuhe_v4.json` | 作者刪庫或改名後失效 |
+
+### 非 18+ 訂閱（69 個插件）
+
+只包含 `adult: false` 的插件，不含任何 18+ 插件；與全量訂閱共用同一批 `v4/` 插件包，兩條訂閱可同時新增、互不衝突。
+
+**主地址（GitHub Pages，推薦）**
+
+```
+https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4_nonadult.json
+```
+
+備用線路（內容相同）：
+
+| 線路 | 地址 | 說明 |
+|:--|:--|:--|
+| GitHub raw 原始檔案 | `https://raw.githubusercontent.com/q1328044008/iduanju-zjuhe-subscription/main/sub_zjuhe_v4_nonadult.json` | 直連偶發逾時 |
+| jsDelivr CDN | `https://cdn.jsdelivr.net/gh/q1328044008/iduanju-zjuhe-subscription@main/sub_zjuhe_v4_nonadult.json` | 走 CDN，更新可能滯後數分鐘 |
+
+<details>
+<summary>展開查看訂閱地址</summary>
+
+```
+# 全量（401 個插件）
+https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4.json
+
+# 非 18+（69 個插件）
+https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4_nonadult.json
+```
+
+</details>
 
 > 訂閱索引裡的 `manifest` 全部是相對路徑（`v4/<插件 id>/<檔案>.idjplugin`），所以上面任意一條線路都能正常解析到對應的插件包。
 
@@ -52,6 +84,7 @@ https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4.json
 | 插件總數 | 401 |
 | 類型分布 | video 346 · shortdrama 27 · comic 20 · music 5 · novel 3 |
 | adult 標記 | 成人 332 · 非成人 69 |
+| 非 18+ 訂閱 | 69 個（僅 `adult: false`，見 `sub_zjuhe_v4_nonadult.json`） |
 | 插件包總大小 | 約 11.5 MB |
 | 最近同步 | 2026-12-14（401 個全部與上游一致，JSON 結構與 integrity sha256 全部通過） |
 
@@ -62,6 +95,7 @@ https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4.json
 | 路徑 | 內容 |
 |:--|:--|
 | `sub_zjuhe_v4.json` | 訂閱索引（`name: Z聚合专属`，`_count: 401`），訂閱地址指向該檔案 |
+| `sub_zjuhe_v4_nonadult.json` | 非 18+ 訂閱索引（`name: Z聚合专属 · 非成人版`，`_count: 69`），只含 `adult: false` 的插件，manifest 指向同一批 `v4/` 插件包 |
 | `v4/<id>/<file>.idjplugin` | 401 個插件包，每個都是 `{"manifest": …, "files": {…}}` 的 JSON |
 | `moyi/`、`duoduo/`、`v2/`、`new48/`、`netfix/` 及約 290 個單插件目錄 | 上游早期批次與其他訂閱的歷史檔案，目前訂閱不引用，可忽略 |
 | `README.md` / `README.zh-Hant.md` / `README.en.md` | 簡體中文、繁體中文與英文說明 |

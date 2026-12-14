@@ -15,11 +15,13 @@
   <img src="https://img.shields.io/badge/upstream-EZJasonBoy%2FA123456-lightgrey" alt="upstream EZJasonBoy/A123456">
 </p>
 
-This repository is a **fork mirror** of [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456), providing the "Zjuhe Exclusive" subscription source for [iDuanJu (i短剧)](https://github.com/my-name-is-alan/iDuanJu), an open-source multi-source iOS/Android/PC short-drama player. The app itself ships empty with no built-in sources — add the subscription below to see and install the 401 plugins.
+This repository is a **fork mirror** of [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456), providing the "Zjuhe Exclusive" subscription source for [iDuanJu (i短剧)](https://github.com/my-name-is-alan/iDuanJu), an open-source multi-source iOS/Android/PC short-drama player. The app itself ships empty with no built-in sources — add the subscription below to see and install the 401 plugins. A **non-18+ subscription** (69 plugins, `adult: false` only) is also provided.
 
 ## Subscription URL
 
 > In iDuanJu: **Sources → Subscription → Add Subscription**, then paste any of the URLs below.
+
+### Full subscription (401 plugins)
 
 **Primary (GitHub Pages, recommended)**
 
@@ -34,6 +36,23 @@ Alternatives (identical content):
 | GitHub raw | `https://raw.githubusercontent.com/q1328044008/iduanju-zjuhe-subscription/main/sub_zjuhe_v4.json` | occasional timeouts from some networks |
 | jsDelivr CDN | `https://cdn.jsdelivr.net/gh/q1328044008/iduanju-zjuhe-subscription@main/sub_zjuhe_v4.json` | CDN-cached, may lag a few minutes |
 | Upstream original | `https://raw.githubusercontent.com/EZJasonBoy/A123456/main/sub_zjuhe_v4.json` | disappears if upstream repo is deleted or renamed |
+
+### Non-18+ subscription (69 plugins)
+
+Only plugins with `adult: false` — no adult plugins. It shares the same `v4/` packages with the full subscription, so both can be added at once without conflict.
+
+**Primary (GitHub Pages, recommended)**
+
+```
+https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4_nonadult.json
+```
+
+Alternatives (identical content):
+
+| Route | URL | Notes |
+|:--|:--|:--|
+| GitHub raw | `https://raw.githubusercontent.com/q1328044008/iduanju-zjuhe-subscription/main/sub_zjuhe_v4_nonadult.json` | occasional timeouts from some networks |
+| jsDelivr CDN | `https://cdn.jsdelivr.net/gh/q1328044008/iduanju-zjuhe-subscription@main/sub_zjuhe_v4_nonadult.json` | CDN-cached, may lag a few minutes |
 
 > Every `manifest` in the index is a relative path (`v4/<plugin id>/<file>.idjplugin`), so all URLs above resolve correctly.
 
@@ -52,6 +71,7 @@ Alternatives (identical content):
 | Plugins | 401 |
 | Types | video 346 · shortdrama 27 · comic 20 · music 5 · novel 3 |
 | Adult flag | adult 332 · non-adult 69 |
+| Non-18+ subscription | 69 plugins (`adult: false` only, see `sub_zjuhe_v4_nonadult.json`) |
 | Total size | about 11.5 MB |
 | Last synced | 2026-12-14 (all 401 byte-identical to upstream; JSON structure and integrity sha256 verified) |
 
@@ -60,6 +80,7 @@ Alternatives (identical content):
 | Path | Contents |
 |:--|:--|
 | `sub_zjuhe_v4.json` | Subscription index (`name: Z聚合专属`, `_count: 401`) |
+| `sub_zjuhe_v4_nonadult.json` | Non-18+ subscription index (`name: Z聚合专属 · 非成人版`, `_count: 69`), `adult: false` plugins only, manifests point to the same `v4/` packages |
 | `v4/<id>/<file>.idjplugin` | 401 plugin packages, each a JSON `{"manifest": …, "files": {…}}` |
 | `moyi/`, `duoduo/`, `v2/`, `new48/`, `netfix/` and ~290 single-plugin folders | Legacy batches from upstream / other subscriptions; not referenced by the current index |
 | `README.md` / `README.zh-Hant.md` / `README.en.md` | Simplified Chinese, Traditional Chinese and English docs |

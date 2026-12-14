@@ -14,6 +14,7 @@
   .sub { color: var(--muted); margin: 0 0 24px; font-size: 15px; }
   .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px 18px 16px; margin: 16px 0; }
   .card h2 { font-size: 15px; margin: 0 0 10px; color: var(--muted); font-weight: 600; }
+  .card h2 .tag { font-weight: 500; color: var(--muted); }
   .url { display:flex; gap:8px; align-items:center; flex-wrap: wrap; }
   code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; word-break: break-all; }
   .box { flex:1 1 100%; background: rgba(127,127,127,.12); border:1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
@@ -35,10 +36,10 @@
   <p class="sub">为 i短剧（iDuanJu）提供的插件订阅镜像 · 401 个短剧 / 影视 / 漫画 / 小说 / 音乐插件</p>
 
   <div class="card">
-    <h2>订阅地址（推荐 · GitHub Pages）</h2>
+    <h2>全量订阅 · 401 个插件（推荐 · GitHub Pages）</h2>
     <div class="url">
       <div class="box"><code id="main-url">https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4.json</code></div>
-      <button onclick="copyUrl()">复制订阅地址</button>
+      <button onclick="copyUrl('main-url','tip')">复制全量订阅地址</button>
       <span id="tip" class="ok" style="display:none;font-size:13px">已复制</span>
     </div>
     <div class="row">
@@ -50,10 +51,25 @@
   </div>
 
   <div class="card">
+    <h2>非 18+ 订阅 · 69 个插件 <span class="tag">（只含 adult: false，不含任何 18+ 插件）</span></h2>
+    <div class="url">
+      <div class="box"><code id="safe-url">https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4_nonadult.json</code></div>
+      <button onclick="copyUrl('safe-url','tip2')">复制非 18+ 订阅地址</button>
+      <span id="tip2" class="ok" style="display:none;font-size:13px">已复制</span>
+    </div>
+    <div class="row">
+      <span class="pill">69 个插件</span>
+      <span class="pill">2.1 MB</span>
+      <span class="pill">不含 18+</span>
+      <span class="pill">与全量共用 v4 插件包</span>
+    </div>
+  </div>
+
+  <div class="card">
     <h2>使用方法</h2>
     <ul>
       <li>打开 i短剧 → <b>片源管理 → 订阅 → 添加订阅</b></li>
-      <li>粘贴上方地址并保存，回到片源列表刷新</li>
+      <li>粘贴上方任意一个地址并保存，回到片源列表刷新</li>
       <li>点开需要的插件再安装（订阅只拉目录，不会一次装齐）</li>
       <li>18+ 插件默认隐藏，在「片源管理 → 隐藏片源」解锁</li>
     </ul>
@@ -61,9 +77,15 @@
 
   <div class="card">
     <h2>备用线路</h2>
+    <p style="margin:0 0 4px"><small>全量订阅</small></p>
     <ul>
       <li><code>https://raw.githubusercontent.com/q1328044008/iduanju-zjuhe-subscription/main/sub_zjuhe_v4.json</code></li>
       <li><code>https://cdn.jsdelivr.net/gh/q1328044008/iduanju-zjuhe-subscription@main/sub_zjuhe_v4.json</code></li>
+    </ul>
+    <p style="margin:10px 0 4px"><small>非 18+ 订阅</small></p>
+    <ul>
+      <li><code>https://raw.githubusercontent.com/q1328044008/iduanju-zjuhe-subscription/main/sub_zjuhe_v4_nonadult.json</code></li>
+      <li><code>https://cdn.jsdelivr.net/gh/q1328044008/iduanju-zjuhe-subscription@main/sub_zjuhe_v4_nonadult.json</code></li>
     </ul>
   </div>
 
@@ -71,9 +93,9 @@
   <p><small><a href="https://github.com/q1328044008/iduanju-zjuhe-subscription">仓库</a> · <a href="https://github.com/EZJasonBoy/A123456">上游</a> · <a href="https://github.com/my-name-is-alan/iDuanJu">i短剧 iDuanJu</a></small></p>
 </main>
 <script>
-function copyUrl() {
-  var t = document.getElementById('main-url').textContent.trim();
-  var tip = document.getElementById('tip');
+function copyUrl(id, tipId) {
+  var t = document.getElementById(id).textContent.trim();
+  var tip = document.getElementById(tipId);
   function done() { tip.style.display = 'inline'; setTimeout(function(){ tip.style.display = 'none'; }, 1500); }
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(t).then(done, fallback);
