@@ -1,7 +1,7 @@
 {
   "name": "Z聚合专属 · 非成人版",
   "_source": "moytv full (adult=false)",
-  "_count": 63,
+  "_count": 61,
   "plugins": [
     {
       "id": "com.idj.ext.duanjuhe",
@@ -132,15 +132,6 @@
         "detail",
         "play"
       ]
-    },
-    {
-      "id": "com.idj.ext.badyi",
-      "name": "badyi",
-      "version": "1.0.4",
-      "type": "video",
-      "adult": false,
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 魔蚁内置站点 badyi（badyi.cc）；分类：后入/玩偶姐姐/蝴蝶逼/蜜桃影像传媒/主播/饼干姐姐。由魔蚁内置 py 蜘蛛改写。",
-      "manifest": "v4/com.idj.ext.badyi/badyi.idjplugin"
     },
     {
       "id": "com.idj.ext.baofengzy",
@@ -790,25 +781,6 @@
       ]
     },
     {
-      "id": "com.pojiaai.duanjutv",
-      "manifest": "v4/com.pojiaai.duanjutv/com.pojiaai.duanjutv.idjplugin",
-      "name": "短剧TV",
-      "version": "1.0.1",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 短剧聚合站：分类/搜索/详情/播放",
-      "type": "shortdrama",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
       "id": "com.pojiaai.subvod",
       "name": "SUB影视",
       "version": "1.1.3",
@@ -829,5 +801,5 @@
     }
   ],
   "cms": [],
-  "_note": "从 sub_zjuhe_v4.json 筛选 adult=false 的插件（63 个），不含任何 18+ 插件；manifest 路径与主订阅相同，指向同一批 v4 插件包。"
+  "_note": "从 sub_zjuhe_v4.json 筛选 adult=false 的插件（61 个），不含任何 18+ 插件；manifest 路径与主订阅相同，指向同一批 v4 插件包。"
 }

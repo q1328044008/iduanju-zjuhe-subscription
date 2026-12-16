@@ -1,7 +1,7 @@
 {
   "name": "Z聚合专属",
   "_source": "moytv full",
-  "_count": 384,
+  "_count": 377,
   "plugins": [
     {
       "id": "com.idj.ext.duanjuhe",
@@ -1273,15 +1273,6 @@
       "manifest": "v4/com.idj.ext.ficeforand/com.idj.ext.ficeforand.idjplugin"
     },
     {
-      "id": "com.idj.ext.xhongyan",
-      "name": "X红颜",
-      "version": "1.0.3",
-      "type": "video",
-      "adult": true,
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 X红颜（xhongyan.com）。MacCMS 站，分类从首页导航实时解析（原档/onlyfans/网黄/品牌/美图），详情页 sid 线路，播放页 player_data 取本站签名 mp4 直链。由内置 py 蜘蛛改写。",
-      "manifest": "v4/com.idj.ext.xhongyan/com.idj.ext.xhongyan.idjplugin"
-    },
-    {
       "id": "com.idj.ext.aiwu",
       "name": "AI污短剧",
       "version": "1.0.3",
@@ -1564,15 +1555,6 @@
       "adult": true,
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 魔都资源（mdzyapi.com）。42 个分类（与原 py 完全一致：接口 class 实时返回、原 py 旗标过滤游戏/棋牌/博彩/彩票/赌后无一命中），MacCMS 资源接口（JSON 主、XML 备）列表/详情/搜索，列表无封面时经详情补封面（同 py），播放为详情直给的 m3u8 直链（master 主列表在 play 内预解析到子列表）。由内置 py 蜘蛛改写。",
       "manifest": "v4/com.idj.ext.moduzy/com.idj.ext.moduzy.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.naixxzy",
-      "name": "奶香香资源",
-      "version": "1.0.3",
-      "type": "video",
-      "adult": true,
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 奶香香资源（naixxzy.com）。分类与原 py 完全一致：接口 class 实时返回（现行 33 类）、兜底同 py 24 类，旗标过滤照搬（游戏/棋牌/博彩/彩票/赌），MacCMS 资源接口（JSON 主、XML 备）列表/详情/搜索，列表无封面时经详情补封面（同 py），播放为详情直给的 m3u8（主清单在 play 内预解析到子清单）。由内置 py 蜘蛛改写。",
-      "manifest": "v4/com.idj.ext.naixxzy/com.idj.ext.naixxzy.idjplugin"
     },
     {
       "id": "com.idj.ext.taohuazy",
@@ -2752,15 +2734,6 @@
       "manifest": "v4/com.idj.ext.javwine/com.idj.ext.javwine.idjplugin"
     },
     {
-      "id": "com.idj.ext.hgdj",
-      "name": "黄果短剧┃AI成人短剧",
-      "version": "1.0.3",
-      "type": "shortdrama",
-      "adult": true,
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 黄果短剧┃AI成人短剧（huangguoai.com，服务端渲染 HTML 站）。分类与内置 jar 蜘蛛 ZakaHgdjAmns 1:1：AI成人短剧/AI漫剧/AI换脸/AI魔改 4 个写死分类，列表/搜索/详情照蜘蛛卡片与详情解析（hg-drama-card、posterSrc、data-ep-id 选集网格）；播放走站方现行 POST /api/videos/{id}/episodes/{ep}/playback 接口取 streams.main（原蜘蛛的页内内联 m3u8 已被站方 20261125 改版清空）。封面原图为 AES-CBC 加密块，蜘蛛靠本地代理解密，插件无二进制通道故直出原地址。由内置 jar 蜘蛛 ZakaHgdjAmns 改写。",
-      "manifest": "v4/com.idj.ext.hgdj/com.idj.ext.hgdj.idjplugin"
-    },
-    {
       "id": "com.idj.ext.hddj",
       "name": "🔞黄豆短剧┃AI短剧+漫剧",
       "version": "1.0.3",
@@ -3029,15 +3002,6 @@
       "adult": true,
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 魔蚁内置站点 avdb（avdbapi.com）。由魔蚁内置 py 蜘蛛改写。",
       "manifest": "v4/com.idj.ext.avdb/avdb.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.badyi",
-      "name": "badyi",
-      "version": "1.0.4",
-      "type": "video",
-      "adult": false,
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 魔蚁内置站点 badyi（badyi.cc）；分类：后入/玩偶姐姐/蝴蝶逼/蜜桃影像传媒/主播/饼干姐姐。由魔蚁内置 py 蜘蛛改写。",
-      "manifest": "v4/com.idj.ext.badyi/badyi.idjplugin"
     },
     {
       "id": "com.idj.ext.baofengzy",
@@ -3317,15 +3281,6 @@
       "adult": true,
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 幻影AI短剧。首页JSON快照+详情API重写。【需可访问外网/代理环境；部分剧集需站内解锁】",
       "manifest": "v4/com.idj.ext.sexaix/sexaix.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.souavzy",
-      "name": "搜av资源",
-      "version": "1.0.4",
-      "type": "video",
-      "adult": true,
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 魔蚁内置站点 souavzy（api.souavzyw.net）。由魔蚁内置 py 蜘蛛改写。",
-      "manifest": "v4/com.idj.ext.souavzy/souavzy.idjplugin"
     },
     {
       "id": "com.idj.ext.subozy",
@@ -5089,25 +5044,6 @@
       ]
     },
     {
-      "id": "com.iduanju.hp.nhentai",
-      "manifest": "v4/com.iduanju.hp.nhentai/com.iduanju.hp.nhentai.idjplugin",
-      "name": "nhentai",
-      "version": "1.0.1",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 海量同人志，官方 API，支持标签语法与语言过滤 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "type": "comic",
-      "adult": true,
-      "language": [
-        "en"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "pages"
-      ]
-    },
-    {
       "id": "com.iduanju.hp.nudecosplay",
       "manifest": "v4/com.iduanju.hp.nudecosplay/com.iduanju.hp.nudecosplay.idjplugin",
       "name": "NudeCosplay",
@@ -5440,25 +5376,6 @@
       "name": "短剧剧",
       "version": "1.0.1",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 短剧聚合站：首页/分类/搜索/详情/播放",
-      "type": "shortdrama",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.pojiaai.duanjutv",
-      "manifest": "v4/com.pojiaai.duanjutv/com.pojiaai.duanjutv.idjplugin",
-      "name": "短剧TV",
-      "version": "1.0.1",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 短剧聚合站：分类/搜索/详情/播放",
       "type": "shortdrama",
       "adult": false,
       "language": [
