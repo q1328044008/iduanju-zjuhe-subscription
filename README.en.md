@@ -1,5 +1,5 @@
 <p align="center">
-  <strong>Zjuhe Exclusive · iDuanJu Subscription Source</strong><br>
+  <strong>iDuanJu Plugin Subscription Source</strong><br>
   370 short-drama / video / comic / novel / music plugins · a self-hostable mirror
 </p>
 
@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/upstream-EZJasonBoy%2FA123456-lightgrey" alt="upstream EZJasonBoy/A123456">
 </p>
 
-This repository is a **fork mirror** of [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456), providing the "Zjuhe Exclusive" subscription source for [iDuanJu (i短剧)](https://github.com/my-name-is-alan/iDuanJu), an open-source multi-source iOS/Android/PC short-drama player. The app itself ships empty with no built-in sources — add the subscription below to see and install the 370 plugins. A **non-18+ subscription** (60 plugins, `adult: false` only) is also provided.
+This repository is a **fork mirror** of [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456), providing the plugin subscription source for [iDuanJu (i短剧)](https://github.com/my-name-is-alan/iDuanJu), an open-source multi-source iOS/Android/PC short-drama player. The app itself ships empty with no built-in sources — add the subscription below to see and install the 370 plugins. A **non-18+ subscription** (60 plugins, `adult: false` only) is also provided.
 
 ## Subscription URL
 
@@ -79,8 +79,8 @@ Alternatives (identical content):
 
 | Path | Contents |
 |:--|:--|
-| `sub_zjuhe_v4.json` | Subscription index (`name: Z聚合专属`, `_count: 370`) |
-| `sub_zjuhe_v4_nonadult.json` | Non-18+ subscription index (`name: Z聚合专属 · 非成人版`, `_count: 60`), `adult: false` plugins only, manifests point to the same `v4/` packages |
+| `sub_zjuhe_v4.json` | Subscription index (`name: 插件订阅源`, `_count: 370`) |
+| `sub_zjuhe_v4_nonadult.json` | Non-18+ subscription index (`name: 插件订阅源 · 非 18+`, `_count: 60`), `adult: false` plugins only, manifests point to the same `v4/` packages |
 | `v4/<id>/<file>.idjplugin` | 370 plugin packages, each a JSON `{"manifest": …, "files": {…}}` |
 | `moyi/`, `duoduo/`, `v2/`, `new48/`, `netfix/` and ~290 single-plugin folders | Legacy batches from upstream / other subscriptions; not referenced by the current index |
 | `README.md` / `README.zh-Hant.md` / `README.en.md` | Simplified Chinese, Traditional Chinese and English docs |
