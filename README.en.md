@@ -1,6 +1,6 @@
 <p align="center">
   <strong>Zjuhe Exclusive · iDuanJu Subscription Source</strong><br>
-  398 short-drama / video / comic / novel / music plugins · a self-hostable mirror
+  397 short-drama / video / comic / novel / music plugins · a self-hostable mirror
 </p>
 
 <p align="center">
@@ -10,18 +10,18 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/plugins-398-blue" alt="plugins 398">
+  <img src="https://img.shields.io/badge/plugins-397-blue" alt="plugins 397">
   <img src="https://img.shields.io/badge/updated-2026--12--14-informational" alt="updated 2026-12-14">
   <img src="https://img.shields.io/badge/upstream-EZJasonBoy%2FA123456-lightgrey" alt="upstream EZJasonBoy/A123456">
 </p>
 
-This repository is a **fork mirror** of [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456), providing the "Zjuhe Exclusive" subscription source for [iDuanJu (i短剧)](https://github.com/my-name-is-alan/iDuanJu), an open-source multi-source iOS/Android/PC short-drama player. The app itself ships empty with no built-in sources — add the subscription below to see and install the 398 plugins. A **non-18+ subscription** (65 plugins, `adult: false` only) is also provided.
+This repository is a **fork mirror** of [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456), providing the "Zjuhe Exclusive" subscription source for [iDuanJu (i短剧)](https://github.com/my-name-is-alan/iDuanJu), an open-source multi-source iOS/Android/PC short-drama player. The app itself ships empty with no built-in sources — add the subscription below to see and install the 397 plugins. A **non-18+ subscription** (64 plugins, `adult: false` only) is also provided.
 
 ## Subscription URL
 
 > In iDuanJu: **Sources → Subscription → Add Subscription**, then paste any of the URLs below.
 
-### Full subscription (398 plugins)
+### Full subscription (397 plugins)
 
 **Primary (GitHub Pages, recommended)**
 
@@ -37,7 +37,7 @@ Alternatives (identical content):
 | jsDelivr CDN | `https://cdn.jsdelivr.net/gh/q1328044008/iduanju-zjuhe-subscription@main/sub_zjuhe_v4.json` | CDN-cached, may lag a few minutes |
 | Upstream original | `https://raw.githubusercontent.com/EZJasonBoy/A123456/main/sub_zjuhe_v4.json` | disappears if upstream repo is deleted or renamed |
 
-### Non-18+ subscription (65 plugins)
+### Non-18+ subscription (64 plugins)
 
 Only plugins with `adult: false` — no adult plugins. It shares the same `v4/` packages with the full subscription, so both can be added at once without conflict.
 
@@ -60,7 +60,7 @@ Alternatives (identical content):
 
 1. Open iDuanJu → **Sources → Subscription → Add Subscription**.
 2. Paste the primary URL and save.
-3. Go back to the source list and refresh — 398 plugins appear. Tap a plugin to install it; the subscription only pulls the catalog, not all the packages.
+3. Go back to the source list and refresh — 397 plugins appear. Tap a plugin to install it; the subscription only pulls the catalog, not all the packages.
 4. 18+ plugins are hidden by default: unlock them under **Sources → Hidden Sources**, then refresh (restart the app if they still do not appear).
 5. When a newer version appears in the subscription, refresh to see the update prompt.
 
@@ -68,20 +68,20 @@ Alternatives (identical content):
 
 | Item | Value |
 |:--|:--|
-| Plugins | 398 |
-| Types | video 342 · shortdrama 28 · comic 20 · music 5 · novel 3 |
-| Adult flag | adult 333 · non-adult 65 |
-| Non-18+ subscription | 65 plugins (`adult: false` only, see `sub_zjuhe_v4_nonadult.json`) |
-| Total size | about 11.3 MB |
-| Last synced | 2026-12-16 (iDuanJu official subscription merged and deduped, `Z.` prefixes dropped, 398 plugins; JSON structure and integrity sha256 verified) |
+| Plugins | 397 |
+| Types | video 342 · shortdrama 27 · comic 20 · music 5 · novel 3 |
+| Adult flag | adult 332 · non-adult 64 |
+| Non-18+ subscription | 64 plugins (`adult: false` only, see `sub_zjuhe_v4_nonadult.json`) |
+| Total size | about 11.0 MB |
+| Last synced | 2026-12-16 (iDuanJu official subscription merged and deduped, `Z.` prefixes dropped, 397 plugins; JSON structure and integrity sha256 verified) |
 
 ## Repository layout
 
 | Path | Contents |
 |:--|:--|
-| `sub_zjuhe_v4.json` | Subscription index (`name: Z聚合专属`, `_count: 398`) |
-| `sub_zjuhe_v4_nonadult.json` | Non-18+ subscription index (`name: Z聚合专属 · 非成人版`, `_count: 65`), `adult: false` plugins only, manifests point to the same `v4/` packages |
-| `v4/<id>/<file>.idjplugin` | 398 plugin packages, each a JSON `{"manifest": …, "files": {…}}` |
+| `sub_zjuhe_v4.json` | Subscription index (`name: Z聚合专属`, `_count: 397`) |
+| `sub_zjuhe_v4_nonadult.json` | Non-18+ subscription index (`name: Z聚合专属 · 非成人版`, `_count: 64`), `adult: false` plugins only, manifests point to the same `v4/` packages |
+| `v4/<id>/<file>.idjplugin` | 397 plugin packages, each a JSON `{"manifest": …, "files": {…}}` |
 | `moyi/`, `duoduo/`, `v2/`, `new48/`, `netfix/` and ~290 single-plugin folders | Legacy batches from upstream / other subscriptions; not referenced by the current index |
 | `README.md` / `README.zh-Hant.md` / `README.en.md` | Simplified Chinese, Traditional Chinese and English docs |
 | `index.html` | Landing page served by GitHub Pages |
@@ -111,7 +111,7 @@ That host occasionally times out on some networks — it is a routing issue, not
 - This repo is a fork of [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456); `main` stays byte-identical to upstream when synced.
 - After upstream updates, click **Sync fork → Update branch** on the repo page.
 - The mirror does not auto-follow upstream; the latest commit in this repo is the reference.
-- Snapshot 2026-12-16: upstream 401 → removed 老牛影视, YouTube, 足球直播, 咖啡体育 (397) → iDuanJu official subscription merged & deduped: +1 new (超短剧) and 4 same-id older builds replaced by official newer ones → 398 total.
+- Snapshot 2026-12-16: upstream 401 → removed 老牛影视, YouTube, 足球直播, 咖啡体育 (397) → iDuanJu official subscription merged & deduped: +1 new (超短剧) and 4 same-id older builds replaced by official newer ones → 397 total.
 
 ## Notes
 

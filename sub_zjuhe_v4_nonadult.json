@@ -1,7 +1,7 @@
 {
   "name": "Z聚合专属 · 非成人版",
   "_source": "moytv full (adult=false)",
-  "_count": 65,
+  "_count": 64,
   "plugins": [
     {
       "id": "com.idj.ext.duanjuhe",
@@ -140,37 +140,6 @@
         "search",
         "detail",
         "play"
-      ]
-    },
-    {
-      "id": "com.idj.bundled.hongguo",
-      "manifest": "v4/com.idj.bundled.hongguo/com.idj.bundled.hongguo.idjplugin",
-      "name": "多多红果",
-      "version": "1.1.31",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 多多红果 · 榜单 / 真人剧 / 漫剧 / AI剧 / 搜索 / 多画质播放（含 CENC 解密密钥解析）",
-      "type": "shortdrama",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play",
-        "danmaku",
-        "filterPanel",
-        "peopleRank",
-        "person",
-        "authQrStart",
-        "authQrPoll",
-        "accountProfile",
-        "accountLogout",
-        "accountHistory",
-        "accountReportProgress",
-        "accountFavorites",
-        "accountSetFavorite"
       ]
     },
     {
@@ -869,5 +838,5 @@
     }
   ],
   "cms": [],
-  "_note": "从 sub_zjuhe_v4.json 筛选 adult=false 的插件（65 个），不含任何 18+ 插件；manifest 路径与主订阅相同，指向同一批 v4 插件包。"
+  "_note": "从 sub_zjuhe_v4.json 筛选 adult=false 的插件（64 个），不含任何 18+ 插件；manifest 路径与主订阅相同，指向同一批 v4 插件包。"
 }
