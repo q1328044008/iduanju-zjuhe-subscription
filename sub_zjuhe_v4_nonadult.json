@@ -1,7 +1,7 @@
 {
   "name": "Z聚合专属 · 非成人版",
   "_source": "moytv full (adult=false)",
-  "_count": 61,
+  "_count": 60,
   "plugins": [
     {
       "id": "com.idj.ext.duanjuhe",
@@ -357,15 +357,6 @@
       "adult": false,
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 魔蚁内置站点 subozy（subocj.com）；分类：电影/电视剧/动漫/综艺/纪录片/动作片。由魔蚁内置 py 蜘蛛改写。",
       "manifest": "v4/com.idj.ext.subozy/subozy.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.suonizy",
-      "name": "索尼资源",
-      "version": "1.0.5",
-      "type": "video",
-      "adult": false,
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 索尼资源。MacCMS 资源接口直连，按站点真实API重写。【该站需可访问外网/代理环境】",
-      "manifest": "v4/com.idj.ext.suonizy/suonizy.idjplugin"
     },
     {
       "id": "com.idj.ext.t8090kaifucom",
@@ -801,5 +792,5 @@
     }
   ],
   "cms": [],
-  "_note": "从 sub_zjuhe_v4.json 筛选 adult=false 的插件（61 个），不含任何 18+ 插件；manifest 路径与主订阅相同，指向同一批 v4 插件包。"
+  "_note": "从 sub_zjuhe_v4.json 筛选 adult=false 的插件（60 个），不含任何 18+ 插件；manifest 路径与主订阅相同，指向同一批 v4 插件包。"
 }

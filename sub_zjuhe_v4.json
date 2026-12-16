@@ -1,7 +1,7 @@
 {
   "name": "Z聚合专属",
   "_source": "moytv full",
-  "_count": 377,
+  "_count": 370,
   "plugins": [
     {
       "id": "com.idj.ext.duanjuhe",
@@ -1003,15 +1003,6 @@
       "manifest": "v4/com.idj.ext.aiyinhang/com.idj.ext.aiyinhang.idjplugin"
     },
     {
-      "id": "com.idj.ext.hmav",
-      "name": "河马AV",
-      "version": "1.0.4",
-      "type": "video",
-      "adult": true,
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 河马AV（5.hmav8451.cc:8888 等现行镜像域名，原 7911 系已跳转发布页，插件带发布页自愈探活）。17 个分类与站点导航 1:1，播放为详情页现取 m3u8 直链。由内置 py 蜘蛛改写。",
-      "manifest": "v4/com.idj.ext.hmav/com.idj.ext.hmav.idjplugin"
-    },
-    {
       "id": "com.idj.ext.abjav",
       "name": "ABJAV",
       "version": "1.0.3",
@@ -1593,15 +1584,6 @@
       "manifest": "v4/com.idj.ext.xingyezy/com.idj.ext.xingyezy.idjplugin"
     },
     {
-      "id": "com.idj.ext.yinghuazy",
-      "name": "樱花资源",
-      "version": "1.0.3",
-      "type": "video",
-      "adult": true,
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 樱花资源（m3u8.apiyhzy.com）。33 个分类（与原 py 完全一致：接口 class 实时返回、兜底同 py 的 30 个，旗标过滤照搬），MacCMS 资源接口（JSON 主、XML 备）列表/详情/搜索，列表无封面时经详情补封面（同 py），播放为详情直给的 m3u8 直链。由内置 py 蜘蛛改写。",
-      "manifest": "v4/com.idj.ext.yinghuazy/com.idj.ext.yinghuazy.idjplugin"
-    },
-    {
       "id": "com.idj.ext.yutuzy",
       "name": "玉兔资源",
       "version": "1.0.3",
@@ -1993,15 +1975,6 @@
       "adult": true,
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 嘿嘿资源（api.heiapi.cc）。65 个分类（与原 py 完全一致：接口 class 实时返回 65 类、经原 py 旗标过滤，EXCLUDED_IDS 为空、名称含游戏/棋牌/博彩/彩票/赌的分类剔除，兜底分类同 py 为 id 48–112 共 65 条），MacCMS 资源接口（JSON 主、XML 备）列表/详情/搜索，列表无封面时经详情补封面（同 py），播放为详情直给的 m3u8 主清单、play 内预解析到子清单。由内置 py 蜘蛛改写。",
       "manifest": "v4/com.idj.ext.heiheizy/com.idj.ext.heiheizy.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.heiliaozy",
-      "name": "黑料资源",
-      "version": "1.0.3",
-      "type": "video",
-      "adult": true,
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 黑料资源（heiliaozyapi.com）。分类与原 py 完全一致：接口 class 实时返回（实测 24 类）、经原 py 旗标过滤（EXCLUDED_IDS 为空、名称含游戏/棋牌/博彩/彩票/赌的分类剔除），接口无分类时用原 py 兜底 17 类。MacCMS 资源接口（JSON 主、XML 备）列表/详情/搜索，列表不带封面、经详情批量补封面（同 py），播放为详情直给的 m3u8 主清单、play 内预解析到子清单。由内置 py 蜘蛛改写。",
-      "manifest": "v4/com.idj.ext.heiliaozy/com.idj.ext.heiliaozy.idjplugin"
     },
     {
       "id": "com.idj.ext.hongniuzy",
@@ -2800,15 +2773,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.ptt01",
-      "name": "🔞PTT01┃三级稀缺",
-      "version": "1.0.3",
-      "type": "video",
-      "adult": true,
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 🔞PTT01┃三级稀缺（ptt01.com，综合影视 HTML 站：电影/电视剧/短剧/动漫/综艺/体育 + 大陆/香港/台湾/日本/韩国地区分类）。分类与内置 jar 蜘蛛 ZakaPttAmns 1:1 共 11 个；列表/搜索走站内 HTML 卡片解析，详情页 <source> 直取 m3u8（AES-128 HLS 由播放器原生解），封面与流经实测可直连（带本站 Referer/UA），不走原蜘蛛的本机回环代理。由内置 jar 蜘蛛 ZakaPttAmns 改写。",
-      "manifest": "v4/com.idj.ext.ptt01/com.idj.ext.ptt01.idjplugin"
-    },
-    {
       "id": "com.idj.ext.591av",
       "manifest": "v4/com.idj.ext.591av/com.idj.ext.591av.idjplugin",
       "name": "591AV",
@@ -2927,15 +2891,6 @@
       "adult": true,
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 黄色TV（hstv.fun）。点播站：35 个分类（12 个首页板块 + 23 个标签，与原蜘蛛 1:1），接口信封 POST /js（多镜像轮换、限流跳过），响应明文或 OpenSSL AES 加密均可解，m3u8 直链播放。由内置 jar 蜘蛛 Hstv 改写。",
       "manifest": "v4/com.idj.ext.hstv/com.idj.ext.hstv.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.one",
-      "name": "🔞一点播",
-      "version": "1.0.3",
-      "type": "video",
-      "adult": true,
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 一点播（one55.app 的 App 后端，品牌 ONE一个）。域名分发 api.luatiaonli.com 轮换域名池，插件走蜘蛛自带兜底域名池（池内域名互通）；分类：推荐/全部佳丽/有视频/试驾报告+城市（接口动态，最多 48 个）；详情 showvideo 为 MP4 直链，无视频条目为图文。由内置 jar 蜘蛛 One（one.jar）改写。与订阅里 com.idj.bundled.one（ONE一个影片库，/v2.5/bootstrap+discovery+video_download 协议）是不同站不同协议，不重复。",
-      "manifest": "v4/com.idj.ext.one/com.idj.ext.one.idjplugin"
     },
     {
       "id": "com.idj.ext.duanjuone",
@@ -3290,15 +3245,6 @@
       "adult": false,
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 魔蚁内置站点 subozy（subocj.com）；分类：电影/电视剧/动漫/综艺/纪录片/动作片。由魔蚁内置 py 蜘蛛改写。",
       "manifest": "v4/com.idj.ext.subozy/subozy.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.suonizy",
-      "name": "索尼资源",
-      "version": "1.0.5",
-      "type": "video",
-      "adult": false,
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 索尼资源。MacCMS 资源接口直连，按站点真实API重写。【该站需可访问外网/代理环境】",
-      "manifest": "v4/com.idj.ext.suonizy/suonizy.idjplugin"
     },
     {
       "id": "com.idj.ext.t8090kaifucom",
@@ -4392,25 +4338,6 @@
         "category",
         "detail",
         "pages"
-      ]
-    },
-    {
-      "id": "com.zjuhe.video.xo",
-      "manifest": "v4/com.zjuhe.video.xo/com.zjuhe.video.xo.idjplugin",
-      "name": "XO中文大全",
-      "version": "1.0.2",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 xo中文大全：海量国产 / 传媒 / 短剧 / 网红资源，347 个分类，HLS 直连播放。",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
       ]
     },
     {
