@@ -1,7 +1,7 @@
 {
   "name": "Z聚合专属 · 非成人版",
   "_source": "moytv full (adult=false)",
-  "_count": 64,
+  "_count": 63,
   "plugins": [
     {
       "id": "com.idj.ext.duanjuhe",
@@ -49,15 +49,6 @@
       "adult": false,
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 6789影视（www.6789ysw.com）。分类与原 py 1:1 写死 5 个：电视剧(2)、电影(1)、综艺(3)、动漫(4)、短剧(5)。HTML 正则解析列表/详情/搜索，详情按 h3 线路名分组（过滤网盘与合集项，照搬原 py），播放页 player_aaaa 等多路现取 m3u8 直链、主列表预解析到子列表。由内置 py 蜘蛛改写。",
       "manifest": "v4/com.idj.ext.6789ysw/com.idj.ext.6789ysw.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.6789zz",
-      "name": "6789影视",
-      "version": "1.0.3",
-      "type": "video",
-      "adult": false,
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 6789影视（www.6789zz.com）。分类与原 py 1:1：电视剧/电影/综艺/动漫/短剧/国产剧 6 类。网页解析（stui 模板），列表/详情/搜索齐全，播放页提取 player_aaaa 等真地址。由内置 py 蜘蛛改写。",
-      "manifest": "v4/com.idj.ext.6789zz/com.idj.ext.6789zz.idjplugin"
     },
     {
       "id": "com.idj.ext.ffv1",
@@ -838,5 +829,5 @@
     }
   ],
   "cms": [],
-  "_note": "从 sub_zjuhe_v4.json 筛选 adult=false 的插件（64 个），不含任何 18+ 插件；manifest 路径与主订阅相同，指向同一批 v4 插件包。"
+  "_note": "从 sub_zjuhe_v4.json 筛选 adult=false 的插件（63 个），不含任何 18+ 插件；manifest 路径与主订阅相同，指向同一批 v4 插件包。"
 }
