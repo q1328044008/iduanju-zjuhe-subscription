@@ -1,6 +1,6 @@
 <p align="center">
   <strong>Z聚合专属 · i短剧（iDuanJu）订阅源</strong><br>
-  397 个短剧 / 影视 / 漫画 / 小说 / 音乐插件 · 可自托管的订阅镜像
+  398 个短剧 / 影视 / 漫画 / 小说 / 音乐插件 · 可自托管的订阅镜像
 </p>
 
 <p align="center">
@@ -10,19 +10,19 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E6%8F%92%E4%BB%B6-397-blue" alt="插件 397">
+  <img src="https://img.shields.io/badge/%E6%8F%92%E4%BB%B6-398-blue" alt="插件 398">
   <img src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--14-informational" alt="更新 2026-12-14">
   <img src="https://img.shields.io/badge/%E5%86%85%E5%AE%B9-%E7%9F%AD%E5%89%A7%20%C2%B7%20%E5%BD%B1%E8%A7%86%20%C2%B7%20%E6%BC%AB%E7%94%BB%20%C2%B7%20%E5%B0%8F%E8%AF%B4%20%C2%B7%20%E9%9F%B3%E4%B9%90-success" alt="内容类型">
   <img src="https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8-EZJasonBoy%2FA123456-lightgrey" alt="上游 EZJasonBoy/A123456">
 </p>
 
-本仓库是上游 [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456) 的 **fork 镜像**，为 [i短剧（iDuanJu）](https://github.com/my-name-is-alan/iDuanJu) 提供「Z聚合专属」订阅源。i短剧 本体是空壳播放器，不内置任何片源；导入下面的订阅地址后即可看到 397 个插件并逐个安装。另附一条只含 `adult: false` 的 **非 18+ 订阅**（65 个插件）。
+本仓库是上游 [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456) 的 **fork 镜像**，为 [i短剧（iDuanJu）](https://github.com/my-name-is-alan/iDuanJu) 提供「Z聚合专属」订阅源。i短剧 本体是空壳播放器，不内置任何片源；导入下面的订阅地址后即可看到 398 个插件并逐个安装。另附一条只含 `adult: false` 的 **非 18+ 订阅**（65 个插件）。
 
 ## 订阅地址
 
 > 在 i短剧 中：**片源管理 → 订阅 → 添加订阅**，粘贴下面任意一条即可。
 
-### 全量订阅（397 个插件）
+### 全量订阅（398 个插件）
 
 **主地址（GitHub Pages，推荐）**
 
@@ -59,7 +59,7 @@ https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4_nonadult.j
 <summary>展开查看订阅地址</summary>
 
 ```
-# 全量（397 个插件）
+# 全量（398 个插件）
 https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4.json
 
 # 非 18+（65 个插件）
@@ -74,7 +74,7 @@ https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4_nonadult.j
 
 1. 打开 i短剧，进入 **片源管理 → 订阅 → 添加订阅**。
 2. 粘贴主地址并保存。
-3. 回到片源列表刷新，即可看到 397 个插件；**点开需要的插件再安装**，订阅只是把目录拉进来，不会一次装齐全部。
+3. 回到片源列表刷新，即可看到 398 个插件；**点开需要的插件再安装**，订阅只是把目录拉进来，不会一次装齐全部。
 4. 18+ 插件默认隐藏：在 **片源管理 → 隐藏片源** 中解锁后刷新；解锁后仍看不到就重启一次 App。
 5. 之后订阅里有更高版本时，刷新订阅即可看到更新提示。
 
@@ -82,12 +82,12 @@ https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4_nonadult.j
 
 | 项目 | 数值 |
 |:--|:--|
-| 插件总数 | 397 |
-| 类型分布 | video 342 · shortdrama 27 · comic 20 · music 5 · novel 3 |
-| adult 标记 | 成人 332 · 非成人 65 |
+| 插件总数 | 398 |
+| 类型分布 | video 342 · shortdrama 28 · comic 20 · music 5 · novel 3 |
+| adult 标记 | 成人 333 · 非成人 65 |
 | 非 18+ 订阅 | 65 个（仅 `adult: false`，见 `sub_zjuhe_v4_nonadult.json`） |
 | 插件包总大小 | 约 11.3 MB |
-| 最近同步 | 2026-12-14（保留的 397 个均与上游一致，JSON 结构与 integrity sha256 全部通过；按要求移除了 4 个插件） |
+| 最近同步 | 2026-12-16（已整合 iDuanJu 官方订阅并去重、名称去掉 `Z.` 前缀，共 398 个；JSON 结构与 integrity sha256 全部通过） |
 
 非成人插件示例：短剧合集、喜番短剧、红果短剧、6789影视、星空影院、咕咚影院、飞快TV、低端影视、芽果、韩小圈、番茄小说、QQ 音乐、包子漫画、MangaDex 等。
 
@@ -95,9 +95,9 @@ https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4_nonadult.j
 
 | 路径 | 内容 |
 |:--|:--|
-| `sub_zjuhe_v4.json` | 订阅索引（`name: Z聚合专属`，`_count: 397`），订阅地址指向该文件 |
+| `sub_zjuhe_v4.json` | 订阅索引（`name: Z聚合专属`，`_count: 398`），订阅地址指向该文件 |
 | `sub_zjuhe_v4_nonadult.json` | 非 18+ 订阅索引（`name: Z聚合专属 · 非成人版`，`_count: 65`），只含 `adult: false` 的插件，manifest 指向同一批 `v4/` 插件包 |
-| `v4/<id>/<file>.idjplugin` | 397 个插件包，每个都是 `{"manifest": …, "files": {…}}` 的 JSON |
+| `v4/<id>/<file>.idjplugin` | 398 个插件包，每个都是 `{"manifest": …, "files": {…}}` 的 JSON |
 | `moyi/`、`duoduo/`、`v2/`、`new48/`、`netfix/` 及约 290 个单插件目录 | 上游早期批次与其他订阅的历史文件，当前订阅不引用，可忽略 |
 | `README.md` / `README.zh-Hant.md` / `README.en.md` | 简体中文、繁体中文与英文说明 |
 | `index.html` | 订阅首页（GitHub Pages 根页），展示订阅地址与复制按钮 |
@@ -139,13 +139,14 @@ https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4_nonadult.j
 - 本仓库为 [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456) 的 fork，`main` 分支在同步时与上游逐字节一致，未做额外提交（除本说明文件外）。
 - 上游更新后，在仓库页点击 **Sync fork → Update branch** 即可同步；或在拉取后覆盖本地即可。
 - 本仓库不会自动跟随上游更新，订阅端请以仓库最新提交为准。
-- 2026-12-14 同步快照：上游共 401 个插件，本仓库保留 397 个（按需求移除 老牛影视、YouTube、足球直播、咖啡体育 4 个）。
+- 2026-12-16 快照：上游 401 个 → 移除 老牛影视、YouTube、足球直播、咖啡体育 4 个（397）→ 整合 iDuanJu 官方订阅去重后新增 1 个（超短剧）、4 个同 id 旧版换官方新版 → 共 398 个。
 
 ## 说明
 
 - 插件索引与 JS 规则文件的作者为上游维护者 **Z聚合（@yudu20）**，版权归原作者及原网站所有；本仓库仅作镜像备份。
 - 本仓库不包含任何影视、漫画、小说或音乐内容，只存放插件索引与规则文件。
 - 本仓库按维护者要求移除了 老牛影视、YouTube、足球直播、咖啡体育 4 个插件：两个订阅索引里已删除这些条目，仓库内对应的插件文件也已删除。
+- 插件名称已去掉上游的 `Z.` 前缀，统一用插件自身的原名；已整合 [iDuanJu 官方订阅](https://my-name-is-alan.github.io/idj-plugins/subscription.json)：官方 74 个与我方按 **id、链接（域名）、内容**比对去重后，新增 1 个（超短剧），4 个版本较旧的同 id 插件换成了官方新版，其余为重复项（同一站点或同一实现）。
 - 部分插件带 `adult: true` 标记，请在遵守所在地法律法规的前提下使用，仅限个人学习研究。
 - 插件能否使用取决于目标站点状态，与本仓库无关；上游停止维护后，已有插件仍可继续使用，但不会再收到更新。
 - 上游应用 [iDuanJu](https://github.com/my-name-is-alan/iDuanJu) 采用 GPL-3.0 许可，其许可与商标条款以该项目仓库为准。

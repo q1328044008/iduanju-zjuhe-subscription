@@ -6,7 +6,7 @@
     {
       "id": "com.idj.ext.duanjuhe",
       "manifest": "v4/com.idj.ext.duanjuhe/com.idj.ext.duanjuhe.idjplugin",
-      "name": "Z.短剧合集",
+      "name": "短剧合集",
       "version": "1.0.17",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 四个片库聚合的短剧频道（影视天堂 / 量子片库 / 非凡片库 / 如意片库）。首页按更新时间混排最新短剧，也能按片库分开浏览，一次搜遍四个库。播放直取 m3u8 直链，没有年龄确认、没有会员墙；某个片库挂了，其余照常出片。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。",
       "type": "video",
@@ -25,7 +25,7 @@
     {
       "id": "com.idj.bundled.xifan",
       "manifest": "v4/com.idj.bundled.xifan/com.idj.bundled.xifan.idjplugin",
-      "name": "Z.喜番短剧",
+      "name": "喜番短剧",
       "version": "1.0.21",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 喜番短剧：快手 tube 接口，精选/新剧/真人/漫剧/完结与 15 个题材、4 个漫剧分类，关键词搜索；详情按 100 集分块取全集，播放走直链 m3u8。",
       "type": "video",
@@ -43,7 +43,7 @@
     },
     {
       "id": "com.idj.ext.6789ysw",
-      "name": "Z.6789影视",
+      "name": "6789影视",
       "version": "1.0.3",
       "type": "video",
       "adult": false,
@@ -52,7 +52,7 @@
     },
     {
       "id": "com.idj.ext.6789zz",
-      "name": "Z.6789影视",
+      "name": "6789影视",
       "version": "1.0.3",
       "type": "video",
       "adult": false,
@@ -61,7 +61,7 @@
     },
     {
       "id": "com.idj.ext.ffv1",
-      "name": "Z.星空影院",
+      "name": "星空影院",
       "version": "1.0.3",
       "type": "video",
       "adult": false,
@@ -70,7 +70,7 @@
     },
     {
       "id": "com.idj.ext.anet88",
-      "name": "Z.咕咚影院",
+      "name": "咕咚影院",
       "version": "1.0.3",
       "type": "video",
       "adult": false,
@@ -79,7 +79,7 @@
     },
     {
       "id": "com.idj.ext.feikuai",
-      "name": "Z.飞快TV",
+      "name": "飞快TV",
       "version": "1.0.3",
       "type": "video",
       "adult": false,
@@ -88,7 +88,7 @@
     },
     {
       "id": "com.idj.ext.ddys",
-      "name": "Z.低端影视",
+      "name": "低端影视",
       "version": "1.0.3",
       "type": "video",
       "adult": false,
@@ -97,7 +97,7 @@
     },
     {
       "id": "com.idj.ext.yaguo",
-      "name": "Z.芽果",
+      "name": "芽果",
       "version": "1.0.3",
       "type": "video",
       "adult": false,
@@ -107,7 +107,7 @@
     {
       "id": "com.idj.bundled.hanxiaoquan",
       "manifest": "v4/com.idj.bundled.hanxiaoquan/com.idj.bundled.hanxiaoquan.idjplugin",
-      "name": "Z.韩小圈",
+      "name": "韩小圈",
       "version": "1.0.16",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 韩小圈：韩剧/韩国电影/韩国综艺/韩国动漫，走 www.jennyhow.com 纯 HTML 抓取，分类、搜索、详情分集、播放。",
       "type": "video",
@@ -145,7 +145,7 @@
     {
       "id": "com.idj.bundled.hongguo",
       "manifest": "v4/com.idj.bundled.hongguo/com.idj.bundled.hongguo.idjplugin",
-      "name": "Z.多多红果",
+      "name": "多多红果",
       "version": "1.1.31",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 多多红果 · 榜单 / 真人剧 / 漫剧 / AI剧 / 搜索 / 多画质播放（含 CENC 解密密钥解析）",
       "type": "shortdrama",
@@ -175,7 +175,7 @@
     },
     {
       "id": "com.idj.ext.badyi",
-      "name": "Z.badyi",
+      "name": "badyi",
       "version": "1.0.4",
       "type": "video",
       "adult": false,
@@ -184,7 +184,7 @@
     },
     {
       "id": "com.idj.ext.baofengzy",
-      "name": "Z.baofengzy",
+      "name": "暴风影视资源",
       "version": "1.0.5",
       "type": "video",
       "adult": false,
@@ -193,7 +193,7 @@
     },
     {
       "id": "com.idj.ext.bufole",
-      "name": "Z.bufole",
+      "name": "bufole",
       "version": "1.0.5",
       "type": "video",
       "adult": false,
@@ -202,7 +202,7 @@
     },
     {
       "id": "com.idj.ext.dengtayouqi",
-      "name": "Z.dengtayouqi",
+      "name": "dengtayouqi",
       "version": "1.0.6",
       "type": "video",
       "adult": false,
@@ -211,7 +211,7 @@
     },
     {
       "id": "com.idj.ext.duoduo",
-      "name": "Z.duoduo",
+      "name": "duoduo",
       "version": "1.0.4",
       "type": "video",
       "adult": false,
@@ -220,7 +220,7 @@
     },
     {
       "id": "com.idj.ext.dyttzy",
-      "name": "Z.dyttzy",
+      "name": "电影天堂资源",
       "version": "1.0.5",
       "type": "video",
       "adult": false,
@@ -229,7 +229,7 @@
     },
     {
       "id": "com.idj.ext.feifanzy",
-      "name": "Z.feifanzy",
+      "name": "非凡资源",
       "version": "1.0.4",
       "type": "video",
       "adult": false,
@@ -238,7 +238,7 @@
     },
     {
       "id": "com.idj.ext.guangsuzy",
-      "name": "Z.guangsuzy",
+      "name": "光速资源",
       "version": "1.0.4",
       "type": "video",
       "adult": false,
@@ -247,7 +247,7 @@
     },
     {
       "id": "com.idj.ext.hanjuds",
-      "name": "Z.hanjuds",
+      "name": "80s成全影视",
       "version": "1.0.5",
       "type": "video",
       "adult": false,
@@ -256,7 +256,7 @@
     },
     {
       "id": "com.idj.ext.haohuazy",
-      "name": "Z.haohuazy",
+      "name": "豪华资源",
       "version": "1.0.4",
       "type": "video",
       "adult": false,
@@ -265,7 +265,7 @@
     },
     {
       "id": "com.idj.ext.heitao",
-      "name": "Z.heitao",
+      "name": "heitao",
       "version": "1.0.5",
       "type": "video",
       "adult": false,
@@ -274,7 +274,7 @@
     },
     {
       "id": "com.idj.ext.jisuzy",
-      "name": "Z.jisuzy",
+      "name": "极速资源",
       "version": "1.0.4",
       "type": "video",
       "adult": false,
@@ -283,7 +283,7 @@
     },
     {
       "id": "com.idj.ext.juliangzy",
-      "name": "Z.juliangzy",
+      "name": "巨量资源",
       "version": "1.0.4",
       "type": "video",
       "adult": false,
@@ -292,7 +292,7 @@
     },
     {
       "id": "com.idj.ext.kuaichezy",
-      "name": "Z.kuaichezy",
+      "name": "快车资源网",
       "version": "1.0.5",
       "type": "video",
       "adult": false,
@@ -301,7 +301,7 @@
     },
     {
       "id": "com.idj.ext.mangguozy",
-      "name": "Z.mangguozy",
+      "name": "芒果资源",
       "version": "1.0.4",
       "type": "video",
       "adult": false,
@@ -310,7 +310,7 @@
     },
     {
       "id": "com.idj.ext.mmsq",
-      "name": "Z.mmsq",
+      "name": "mmsq",
       "version": "1.0.4",
       "type": "video",
       "adult": false,
@@ -319,7 +319,7 @@
     },
     {
       "id": "com.idj.ext.nbsjyy",
-      "name": "Z.nbsjyy",
+      "name": "nbsjyy",
       "version": "1.0.5",
       "type": "video",
       "adult": false,
@@ -328,7 +328,7 @@
     },
     {
       "id": "com.idj.ext.niuniuzy",
-      "name": "Z.niuniuzy",
+      "name": "牛牛资源",
       "version": "1.0.4",
       "type": "video",
       "adult": false,
@@ -337,7 +337,7 @@
     },
     {
       "id": "com.idj.ext.odselift",
-      "name": "Z.odselift",
+      "name": "odselift",
       "version": "1.0.5",
       "type": "video",
       "adult": false,
@@ -346,7 +346,7 @@
     },
     {
       "id": "com.idj.ext.okzy",
-      "name": "Z.okzy",
+      "name": "ok资源站",
       "version": "1.0.4",
       "type": "video",
       "adult": false,
@@ -355,7 +355,7 @@
     },
     {
       "id": "com.idj.ext.qikantoukan",
-      "name": "Z.qikantoukan",
+      "name": "qikantoukan",
       "version": "1.0.5",
       "type": "video",
       "adult": false,
@@ -364,7 +364,7 @@
     },
     {
       "id": "com.idj.ext.qilinyingshi",
-      "name": "Z.qilinyingshi",
+      "name": "qilinyingshi",
       "version": "1.0.5",
       "type": "video",
       "adult": false,
@@ -373,7 +373,7 @@
     },
     {
       "id": "com.idj.ext.qipaosp",
-      "name": "Z.qipaosp",
+      "name": "qipaosp",
       "version": "1.0.4",
       "type": "video",
       "adult": false,
@@ -382,7 +382,7 @@
     },
     {
       "id": "com.idj.ext.qqys01",
-      "name": "Z.qqys01",
+      "name": "qqys01",
       "version": "1.0.5",
       "type": "video",
       "adult": false,
@@ -391,7 +391,7 @@
     },
     {
       "id": "com.idj.ext.rr520",
-      "name": "Z.rr520",
+      "name": "rr520",
       "version": "1.0.5",
       "type": "video",
       "adult": false,
@@ -400,7 +400,7 @@
     },
     {
       "id": "com.idj.ext.subozy",
-      "name": "Z.subozy",
+      "name": "速播资源",
       "version": "1.0.4",
       "type": "video",
       "adult": false,
@@ -409,7 +409,7 @@
     },
     {
       "id": "com.idj.ext.suonizy",
-      "name": "Z.suonizy",
+      "name": "索尼资源",
       "version": "1.0.5",
       "type": "video",
       "adult": false,
@@ -418,7 +418,7 @@
     },
     {
       "id": "com.idj.ext.t8090kaifucom",
-      "name": "Z.t8090kaifucom",
+      "name": "8090影院",
       "version": "1.0.4",
       "type": "video",
       "adult": false,
@@ -427,7 +427,7 @@
     },
     {
       "id": "com.idj.ext.tianyazy",
-      "name": "Z.tianyazy",
+      "name": "天涯资源",
       "version": "1.0.4",
       "type": "video",
       "adult": false,
@@ -436,7 +436,7 @@
     },
     {
       "id": "com.idj.ext.wujinzy",
-      "name": "Z.wujinzy",
+      "name": "无尽资源",
       "version": "1.0.4",
       "type": "video",
       "adult": false,
@@ -445,7 +445,7 @@
     },
     {
       "id": "com.idj.ext.xiguazy",
-      "name": "Z.xiguazy",
+      "name": "西瓜资源",
       "version": "1.0.4",
       "type": "video",
       "adult": false,
@@ -454,7 +454,7 @@
     },
     {
       "id": "com.idj.ext.yayazy",
-      "name": "Z.yayazy",
+      "name": "鸭鸭资源",
       "version": "1.0.4",
       "type": "video",
       "adult": false,
@@ -463,7 +463,7 @@
     },
     {
       "id": "com.idj.ext.zjld",
-      "name": "Z.zjld",
+      "name": "zjld",
       "version": "1.0.5",
       "type": "video",
       "adult": false,
@@ -472,7 +472,7 @@
     },
     {
       "id": "com.idj.ext.zmw",
-      "name": "Z.zmw",
+      "name": "zmw",
       "version": "1.0.5",
       "type": "video",
       "adult": false,
@@ -481,7 +481,7 @@
     },
     {
       "id": "com.idj.ext.zuidazy",
-      "name": "Z.zuidazy",
+      "name": "最大资源",
       "version": "1.0.4",
       "type": "video",
       "adult": false,
@@ -491,7 +491,7 @@
     {
       "id": "com.zaka.qqmanju",
       "manifest": "v4/com.zaka.qqmanju/com.zaka.qqmanju.idjplugin",
-      "name": "Z.火龙漫剧",
+      "name": "火龙漫剧",
       "version": "1.0.18",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 火龙漫剧（com.tencent.kairos）：短剧频道瀑布流、多关键词聚合剧库、题材分类、全站搜索、整剧分集、腾讯视频 HLS 直出播放",
       "type": "shortdrama",
@@ -511,7 +511,7 @@
     {
       "id": "com.iduanju.novel.fanqie",
       "manifest": "v4/com.iduanju.novel.fanqie/com.iduanju.novel.fanqie.idjplugin",
-      "name": "Z.番茄小说",
+      "name": "番茄小说",
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 番茄小说官网（fanqienovel.com）只读源：书城推荐、排行榜、详情、目录与正文；正文的字体混淆在插件内解码",
       "type": "novel",
@@ -529,7 +529,7 @@
     {
       "id": "com.iduanju.music.qq",
       "manifest": "v4/com.iduanju.music.qq/com.iduanju.music.qq.idjplugin",
-      "name": "Z.QQ 音乐",
+      "name": "QQ 音乐",
       "version": "1.0.16",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 QQ 音乐外部插件：搜歌、官方榜单、推荐歌单、歌词翻译、网页登录与音频解析",
       "type": "music",
@@ -551,7 +551,7 @@
     {
       "id": "com.iduanju.music.catalog",
       "manifest": "v4/com.iduanju.music.catalog/com.iduanju.music.catalog.idjplugin",
-      "name": "Z.全平台音乐目录（洛雪伴侣）",
+      "name": "全平台音乐目录（洛雪伴侣）",
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 免登录聚合网易云/QQ/酷狗/汽水四平台搜歌、热榜、推荐歌单与歌词，专为搭配洛雪自定义音源（.js）播放无损直链而设计",
       "type": "music",
@@ -571,7 +571,7 @@
     {
       "id": "com.iduanju.music.qishui",
       "manifest": "v4/com.iduanju.music.qishui/com.iduanju.music.qishui.idjplugin",
-      "name": "Z.汽水音乐",
+      "name": "汽水音乐",
       "version": "1.0.16",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 汽水音乐外部插件：官方热榜与歌单、原生扫码/网页登录、云歌单同步、歌词与高清音频直连解析",
       "type": "music",
@@ -596,7 +596,7 @@
     {
       "id": "com.iduanju.music.netease",
       "manifest": "v4/com.iduanju.music.netease/com.iduanju.music.netease.idjplugin",
-      "name": "Z.网易云音乐",
+      "name": "网易云音乐",
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 网易云音乐外部插件：搜歌、官方榜单、推荐歌单、日推与私人 FM、歌手/专辑、歌词翻译、扫码/网页登录与云歌单同步",
       "type": "music",
@@ -625,7 +625,7 @@
     {
       "id": "com.iduanju.music.kugou",
       "manifest": "v4/com.iduanju.music.kugou/com.iduanju.music.kugou.idjplugin",
-      "name": "Z.酷狗音乐",
+      "name": "酷狗音乐",
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 酷狗音乐外部插件：搜歌、官方榜单、精准歌词、网页登录与音频解析",
       "type": "music",
@@ -645,7 +645,7 @@
     {
       "id": "com.idj.ext.xixizb",
       "manifest": "v4/com.idj.ext.xixizb/com.idj.ext.xixizb.idjplugin",
-      "name": "Z.西西直播",
+      "name": "西西直播",
       "version": "1.0.7",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】\n\n西西直播（xixizb.com）：体育赛事直播 / 录像聚合。正在直播、今日赛程、即将开赛、录像回放，NBA、CBA、英超、西甲、意甲、德甲、法甲、欧冠等主要联赛；球队 / 联赛搜索。取流走站方 API 直链（/play/lines），绕开网页嵌套播放器。\n\n1.0.0：首版，Zaka 原版改写为 iDuanJu 格式。",
       "type": "video",
@@ -664,7 +664,7 @@
     {
       "id": "com.jifengvpn.hongguo",
       "manifest": "v4/com.jifengvpn.hongguo/com.jifengvpn.hongguo.idjplugin",
-      "name": "Z.红果短剧",
+      "name": "红果短剧",
       "version": "1.1.31",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 红果短剧 · 榜单 / 真人剧 / 漫剧 / AI剧 / 搜索 / 多画质播放（含 CENC 解密密钥解析）\n\n疾风VPN · @jifengvpnchat",
       "type": "shortdrama",
@@ -695,7 +695,7 @@
     {
       "id": "com.zjuhe.video.xianyu",
       "manifest": "v4/com.zjuhe.video.xianyu/com.zjuhe.video.xianyu.idjplugin",
-      "name": "Z.咸鱼影视",
+      "name": "咸鱼影视",
       "version": "1.0.1",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 jxw888.cn：电影 / 连续剧 / 综艺 / 动漫 / 短剧，保留原版弹幕，播放直取 m3u8。",
       "type": "video",
@@ -714,7 +714,7 @@
     {
       "id": "com.zjuhe.video.dbku",
       "manifest": "v4/com.zjuhe.video.dbku/com.zjuhe.video.dbku.idjplugin",
-      "name": "Z.独播库",
+      "name": "独播库",
       "version": "1.0.1",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 dbku.tv：电影 / 连续剧 / 综艺 / 动漫 / 陆剧 / 日韩剧 / 短剧，播放直取 m3u8。",
       "type": "video",
@@ -733,7 +733,7 @@
     {
       "id": "com.zjuhe.video.jisu",
       "manifest": "v4/com.zjuhe.video.jisu/com.zjuhe.video.jisu.idjplugin",
-      "name": "Z.极速追剧",
+      "name": "极速追剧",
       "version": "1.0.1",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 jisuzhuiju.com：电视剧 / 电影 / 动漫 / 综艺，1080P 秒播，无广告，播放走服务端解析直出 m3u8。",
       "type": "video",
@@ -752,7 +752,7 @@
     {
       "id": "com.iduanju.comic.baozimh",
       "manifest": "v4/com.iduanju.comic.baozimh/com.iduanju.comic.baozimh.idjplugin",
-      "name": "Z.包子漫画",
+      "name": "包子漫画",
       "version": "1.0.1",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 国漫 / 日漫 / 韩漫中文漫画源（多镜像自动回退）",
       "type": "comic",
@@ -771,7 +771,7 @@
     {
       "id": "com.iduanju.comic.mangadex",
       "manifest": "v4/com.iduanju.comic.mangadex/com.iduanju.comic.mangadex.idjplugin",
-      "name": "Z.MangaDex",
+      "name": "MangaDex",
       "version": "1.0.1",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 MangaDex 官方公开 API · 仅全年龄/轻度分级 · 中文与英文章节",
       "type": "comic",
@@ -790,12 +790,12 @@
     },
     {
       "id": "com.iduanju.video.kanju",
-      "manifest": "v4/com.iduanju.video.kanju/com.iduanju.video.kanju.idjplugin",
-      "name": "Z.看剧AI",
-      "version": "1.0.1",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 kanju.ai 影视聚合源：推荐/分类/多维筛选/搜索/联想/详情/4K及官方多线路解析播放与分片弹幕。",
+      "name": "看剧AI",
+      "version": "1.0.2",
       "type": "video",
       "adult": false,
+      "description": "kanju.ai 影视聚合源：推荐/分类/多维筛选/搜索/联想/详情/4K及官方多线路解析播放与分片弹幕。",
+      "manifest": "v4/com.iduanju.video.kanju/com.iduanju.video.kanju.idjplugin",
       "language": [
         "zh"
       ],
@@ -813,7 +813,7 @@
     {
       "id": "com.pojiaai.duanjujui",
       "manifest": "v4/com.pojiaai.duanjujui/com.pojiaai.duanjujui.idjplugin",
-      "name": "Z.短剧剧",
+      "name": "短剧剧",
       "version": "1.0.1",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 短剧聚合站：首页/分类/搜索/详情/播放",
       "type": "shortdrama",
@@ -832,7 +832,7 @@
     {
       "id": "com.pojiaai.duanjutv",
       "manifest": "v4/com.pojiaai.duanjutv/com.pojiaai.duanjutv.idjplugin",
-      "name": "Z.短剧TV",
+      "name": "短剧TV",
       "version": "1.0.1",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 短剧聚合站：分类/搜索/详情/播放",
       "type": "shortdrama",
@@ -850,12 +850,12 @@
     },
     {
       "id": "com.pojiaai.subvod",
-      "manifest": "v4/com.pojiaai.subvod/com.pojiaai.subvod.idjplugin",
-      "name": "Z.SUB影视",
-      "version": "1.0.1",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 短剧聚合站：首页、分类、搜索、详情、播放",
+      "name": "SUB影视",
+      "version": "1.1.3",
       "type": "shortdrama",
       "adult": false,
+      "description": "短剧聚合站：首页、分类、搜索、详情、播放",
+      "manifest": "v4/com.pojiaai.subvod/com.pojiaai.subvod.idjplugin",
       "language": [
         "zh"
       ],
