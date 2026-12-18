@@ -1,7 +1,7 @@
 {
   "name": "插件订阅源",
   "_source": "moytv full",
-  "_count": 407,
+  "_count": 433,
   "plugins": [
     {
       "id": "com.idj.ext.duanjuhe",
@@ -6120,6 +6120,474 @@
         "detail",
         "pages",
         "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.lx.57d5aad1f1",
+      "manifest": "v4/com.idj.lx.57d5aad1f1/com.idj.lx.57d5aad1f1.idjplugin",
+      "name": "屿溪-终章（修复版）",
+      "version": "0.1.0",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.b93fdb915f",
+      "manifest": "v4/com.idj.lx.b93fdb915f/com.idj.lx.b93fdb915f.idjplugin",
+      "name": "幻音音源",
+      "version": "3.0.0",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.7d723f07b1",
+      "manifest": "v4/com.idj.lx.7d723f07b1/com.idj.lx.7d723f07b1.idjplugin",
+      "name": "念心音源",
+      "version": "1.0.2",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.094d9957c5",
+      "manifest": "v4/com.idj.lx.094d9957c5/com.idj.lx.094d9957c5.idjplugin",
+      "name": "溯音音源",
+      "version": "1.0.0",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.4e0334cf08",
+      "manifest": "v4/com.idj.lx.4e0334cf08/com.idj.lx.4e0334cf08.idjplugin",
+      "name": "轻量音源（四平台多源并行）",
+      "version": "2.1.0",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.d3d8f7cd8b",
+      "manifest": "v4/com.idj.lx.d3d8f7cd8b/com.idj.lx.d3d8f7cd8b.idjplugin",
+      "name": "非常刀",
+      "version": "5.0.0",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.8d71a38269",
+      "manifest": "v4/com.idj.lx.8d71a38269/com.idj.lx.8d71a38269.idjplugin",
+      "name": "HYWmusic_公益版",
+      "version": "1.3.2",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.cd341494c4",
+      "manifest": "v4/com.idj.lx.cd341494c4/com.idj.lx.cd341494c4.idjplugin",
+      "name": "Huibq_lxmusic源",
+      "version": "1.2.0",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.1839458f0c",
+      "manifest": "v4/com.idj.lx.1839458f0c/com.idj.lx.1839458f0c.idjplugin",
+      "name": "aya",
+      "version": "1.0.2",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.69e9f779c5",
+      "manifest": "v4/com.idj.lx.69e9f779c5/com.idj.lx.69e9f779c5.idjplugin",
+      "name": "fish_music",
+      "version": "1.9.0",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.ad754fe5b2",
+      "manifest": "v4/com.idj.lx.ad754fe5b2/com.idj.lx.ad754fe5b2.idjplugin",
+      "name": "gdstudio音乐源",
+      "version": "1.0.1",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.4851268ec5",
+      "manifest": "v4/com.idj.lx.4851268ec5/com.idj.lx.4851268ec5.idjplugin",
+      "name": "lx-玉宁熙-Pro",
+      "version": "1.2.5",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.6c36394488",
+      "manifest": "v4/com.idj.lx.6c36394488/com.idj.lx.6c36394488.idjplugin",
+      "name": "新星澜音乐源",
+      "version": "0.0.14",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.c07fe46ed9",
+      "manifest": "v4/com.idj.lx.c07fe46ed9/com.idj.lx.c07fe46ed9.idjplugin",
+      "name": "星澜聚合音源 (StellarWave)",
+      "version": "4.0.2",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.1673d7ccc3",
+      "manifest": "v4/com.idj.lx.1673d7ccc3/com.idj.lx.1673d7ccc3.idjplugin",
+      "name": "三音源融合",
+      "version": "9.9.9",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.0de0d60caf",
+      "manifest": "v4/com.idj.lx.0de0d60caf/com.idj.lx.0de0d60caf.idjplugin",
+      "name": "回避聚合 (HuiBi Aggregate)",
+      "version": "0.0.1",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.c02b0943ce",
+      "manifest": "v4/com.idj.lx.c02b0943ce/com.idj.lx.c02b0943ce.idjplugin",
+      "name": "墨澜聚合音源",
+      "version": "2.4.0",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.211ce2e2b1",
+      "manifest": "v4/com.idj.lx.211ce2e2b1/com.idj.lx.211ce2e2b1.idjplugin",
+      "name": "安妮独家音源 v7 洛雪版（QQ 修复）",
+      "version": "7.0.1",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.cef9f36118",
+      "manifest": "v4/com.idj.lx.cef9f36118/com.idj.lx.cef9f36118.idjplugin",
+      "name": "星尘音乐源",
+      "version": "1.1.0",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.5de6514ed5",
+      "manifest": "v4/com.idj.lx.5de6514ed5/com.idj.lx.5de6514ed5.idjplugin",
+      "name": "星海音乐源",
+      "version": "3.2.23",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.b07f47cb4c",
+      "manifest": "v4/com.idj.lx.b07f47cb4c/com.idj.lx.b07f47cb4c.idjplugin",
+      "name": "杰翔聚合音源",
+      "version": "2.3.0",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.8a277af69c",
+      "manifest": "v4/com.idj.lx.8a277af69c/com.idj.lx.8a277af69c.idjplugin",
+      "name": "栖弦Dev1.1.2蛊",
+      "version": "1.0.0",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.5bb1a5261a",
+      "manifest": "v4/com.idj.lx.5bb1a5261a/com.idj.lx.5bb1a5261a.idjplugin",
+      "name": "椰子音源",
+      "version": "1.0.0",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.df155c1b92",
+      "manifest": "v4/com.idj.lx.df155c1b92/com.idj.lx.df155c1b92.idjplugin",
+      "name": "独家音源",
+      "version": "9.0.0",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.6379763905",
+      "manifest": "v4/com.idj.lx.6379763905/com.idj.lx.6379763905.idjplugin",
+      "name": "裤佬SVIP音源(二改整合版)",
+      "version": "3.1.0",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.lx.c2ff2b20be",
+      "manifest": "v4/com.idj.lx.c2ff2b20be/com.idj.lx.c2ff2b20be.idjplugin",
+      "name": "𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ",
+      "version": "1.0.0",
+      "description": "",
+      "type": "music",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "search",
+        "charts",
+        "play",
+        "lyrics"
       ]
     }
   ],
