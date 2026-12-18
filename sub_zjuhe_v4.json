@@ -1,7 +1,7 @@
 {
   "name": "插件订阅源",
   "_source": "moytv full",
-  "_count": 370,
+  "_count": 407,
   "plugins": [
     {
       "id": "com.idj.ext.duanjuhe",
@@ -5333,6 +5333,793 @@
         "search",
         "detail",
         "play"
+      ]
+    },
+    {
+      "id": "com.idj.hope.17rip",
+      "manifest": "v4/com.idj.hope.17rip/com.idj.hope.17rip.idjplugin",
+      "name": "17RIP",
+      "version": "1.0.455",
+      "description": "",
+      "type": "video",
+      "adult": true,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "suggestions",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.69shuba",
+      "manifest": "v4/com.idj.hope.69shuba/com.idj.hope.69shuba.idjplugin",
+      "name": "69書吧",
+      "version": "1.0.424",
+      "description": "",
+      "type": "novel",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "chapters",
+        "content",
+        "suggestions",
+        "filterPanel",
+        "accountProfile",
+        "accountLogout"
+      ]
+    },
+    {
+      "id": "com.idj.hope.alicesw",
+      "manifest": "v4/com.idj.hope.alicesw/com.idj.hope.alicesw.idjplugin",
+      "name": "爱丽丝书屋",
+      "version": "1.0.474",
+      "description": "",
+      "type": "novel",
+      "adult": true,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "chapters",
+        "content",
+        "suggestions",
+        "filterPanel",
+        "accountProfile",
+        "accountLogout"
+      ]
+    },
+    {
+      "id": "com.idj.hope.beabox",
+      "manifest": "v4/com.idj.hope.beabox/com.idj.hope.beabox.idjplugin",
+      "name": "笔盒",
+      "version": "1.0.134",
+      "description": "",
+      "type": "video",
+      "adult": true,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "suggestions",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.cat3movie",
+      "manifest": "v4/com.idj.hope.cat3movie/com.idj.hope.cat3movie.idjplugin",
+      "name": "Cat3Movie",
+      "version": "1.0.281",
+      "description": "",
+      "type": "video",
+      "adult": true,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.czzy",
+      "manifest": "v4/com.idj.hope.czzy/com.idj.hope.czzy.idjplugin",
+      "name": "廠長資源",
+      "version": "1.0.416",
+      "description": "",
+      "type": "video",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "suggestions",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.emby",
+      "manifest": "v4/com.idj.hope.emby/com.idj.hope.emby.idjplugin",
+      "name": "Emby/Jellyfin",
+      "version": "1.0.289",
+      "description": "",
+      "type": "video",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "suggestions",
+        "filterPanel",
+        "accountProfile",
+        "accountLogout"
+      ]
+    },
+    {
+      "id": "com.idj.hope.fourkvm",
+      "manifest": "v4/com.idj.hope.fourkvm/com.idj.hope.fourkvm.idjplugin",
+      "name": "4k影视",
+      "version": "1.1.6",
+      "description": "",
+      "type": "video",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "suggestions",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.girigirilove",
+      "manifest": "v4/com.idj.hope.girigirilove/com.idj.hope.girigirilove.idjplugin",
+      "name": "GiriGiri愛動漫",
+      "version": "1.0.413",
+      "description": "",
+      "type": "video",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "suggestions",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.gravurelab",
+      "manifest": "v4/com.idj.hope.gravurelab/com.idj.hope.gravurelab.idjplugin",
+      "name": "GravureLab",
+      "version": "1.0.443",
+      "description": "",
+      "type": "comic",
+      "adult": true,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "pages",
+        "suggestions",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.guipian",
+      "manifest": "v4/com.idj.hope.guipian/com.idj.hope.guipian.idjplugin",
+      "name": "鬼片",
+      "version": "1.0.270",
+      "description": "",
+      "type": "video",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.hsck123",
+      "manifest": "v4/com.idj.hope.hsck123/com.idj.hope.hsck123.idjplugin",
+      "name": "黃色倉庫",
+      "version": "1.0.158",
+      "description": "",
+      "type": "video",
+      "adult": true,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "suggestions",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.huadu",
+      "manifest": "v4/com.idj.hope.huadu/com.idj.hope.huadu.idjplugin",
+      "name": "花都影视",
+      "version": "1.0.442",
+      "description": "",
+      "type": "video",
+      "adult": true,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "suggestions",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.huangdou",
+      "manifest": "v4/com.idj.hope.huangdou/com.idj.hope.huangdou.idjplugin",
+      "name": "黄豆",
+      "version": "1.0.319",
+      "description": "",
+      "type": "shortdrama",
+      "adult": true,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "suggestions",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.huangguo-old",
+      "manifest": "v4/com.idj.hope.huangguo-old/com.idj.hope.huangguo-old.idjplugin",
+      "name": "黄果旧版",
+      "version": "1.0.398",
+      "description": "",
+      "type": "shortdrama",
+      "adult": true,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "suggestions",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.ikanbot",
+      "manifest": "v4/com.idj.hope.ikanbot/com.idj.hope.ikanbot.idjplugin",
+      "name": "爱看机器人",
+      "version": "1.0.249",
+      "description": "",
+      "type": "video",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "suggestions",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.kkys",
+      "manifest": "v4/com.idj.hope.kkys/com.idj.hope.kkys.idjplugin",
+      "name": "KKYS",
+      "version": "1.0.284",
+      "description": "",
+      "type": "video",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.libvio",
+      "manifest": "v4/com.idj.hope.libvio/com.idj.hope.libvio.idjplugin",
+      "name": "LIBVIO",
+      "version": "1.0.299",
+      "description": "",
+      "type": "video",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "suggestions",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.lvguo",
+      "manifest": "v4/com.idj.hope.lvguo/com.idj.hope.lvguo.idjplugin",
+      "name": "绿果短剧",
+      "version": "1.0.400",
+      "description": "",
+      "type": "shortdrama",
+      "adult": true,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "suggestions",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.mangabz",
+      "manifest": "v4/com.idj.hope.mangabz/com.idj.hope.mangabz.idjplugin",
+      "name": "MangaBz",
+      "version": "1.0.433",
+      "description": "",
+      "type": "comic",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "pages",
+        "suggestions",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.manhuagui",
+      "manifest": "v4/com.idj.hope.manhuagui/com.idj.hope.manhuagui.idjplugin",
+      "name": "漫畫櫃",
+      "version": "1.0.163",
+      "description": "",
+      "type": "comic",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "pages",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.manhuaren",
+      "manifest": "v4/com.idj.hope.manhuaren/com.idj.hope.manhuaren.idjplugin",
+      "name": "漫畫人",
+      "version": "1.0.441",
+      "description": "",
+      "type": "comic",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "pages",
+        "suggestions",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.mengying",
+      "manifest": "v4/com.idj.hope.mengying/com.idj.hope.mengying.idjplugin",
+      "name": "夢影資源社",
+      "version": "1.0.437",
+      "description": "",
+      "type": "shortdrama",
+      "adult": true,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.mutefun",
+      "manifest": "v4/com.idj.hope.mutefun/com.idj.hope.mutefun.idjplugin",
+      "name": "MuteFun動漫",
+      "version": "1.0.426",
+      "description": "",
+      "type": "video",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "suggestions",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.mycomic",
+      "manifest": "v4/com.idj.hope.mycomic/com.idj.hope.mycomic.idjplugin",
+      "name": "MyComic",
+      "version": "1.0.292",
+      "description": "",
+      "type": "comic",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "pages",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.nunuyy",
+      "manifest": "v4/com.idj.hope.nunuyy/com.idj.hope.nunuyy.idjplugin",
+      "name": "努努影院",
+      "version": "1.0.427",
+      "description": "",
+      "type": "video",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "suggestions",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.nyku",
+      "manifest": "v4/com.idj.hope.nyku/com.idj.hope.nyku.idjplugin",
+      "name": "女優庫",
+      "version": "1.0.263",
+      "description": "",
+      "type": "video",
+      "adult": true,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "suggestions",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.plex",
+      "manifest": "v4/com.idj.hope.plex/com.idj.hope.plex.idjplugin",
+      "name": "Plex",
+      "version": "1.0.288",
+      "description": "",
+      "type": "video",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "suggestions",
+        "filterPanel",
+        "accountProfile",
+        "accountLogout"
+      ]
+    },
+    {
+      "id": "com.idj.hope.ptwxz",
+      "manifest": "v4/com.idj.hope.ptwxz/com.idj.hope.ptwxz.idjplugin",
+      "name": "飄天文學",
+      "version": "1.0.423",
+      "description": "",
+      "type": "novel",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "chapters",
+        "content",
+        "suggestions",
+        "filterPanel",
+        "accountProfile",
+        "accountLogout"
+      ]
+    },
+    {
+      "id": "com.idj.hope.qipao-tiangou",
+      "manifest": "v4/com.idj.hope.qipao-tiangou/com.idj.hope.qipao-tiangou.idjplugin",
+      "name": "气泡TV·闪电秒播",
+      "version": "1.0.401",
+      "description": "",
+      "type": "video",
+      "adult": true,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "suggestions",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.sehuatang",
+      "manifest": "v4/com.idj.hope.sehuatang/com.idj.hope.sehuatang.idjplugin",
+      "name": "98堂 (色花堂)",
+      "version": "1.0.468",
+      "description": "",
+      "type": "video",
+      "adult": true,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "suggestions",
+        "filterPanel",
+        "accountProfile",
+        "accountLogout"
+      ]
+    },
+    {
+      "id": "com.idj.hope.selive",
+      "manifest": "v4/com.idj.hope.selive/com.idj.hope.selive.idjplugin",
+      "name": "色live",
+      "version": "1.0.115",
+      "description": "",
+      "type": "live",
+      "adult": true,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.sorani",
+      "manifest": "v4/com.idj.hope.sorani/com.idj.hope.sorani.idjplugin",
+      "name": "青空",
+      "version": "1.0.266",
+      "description": "",
+      "type": "video",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "suggestions",
+        "filterPanel",
+        "accountProfile",
+        "accountLogout"
+      ]
+    },
+    {
+      "id": "com.idj.hope.tvlive",
+      "manifest": "v4/com.idj.hope.tvlive/com.idj.hope.tvlive.idjplugin",
+      "name": "自訂 m3u 電視直播",
+      "version": "1.0.356",
+      "description": "",
+      "type": "live",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.webdav",
+      "manifest": "v4/com.idj.hope.webdav/com.idj.hope.webdav.idjplugin",
+      "name": "WebDAV",
+      "version": "1.0.438",
+      "description": "",
+      "type": "video",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play",
+        "filterPanel"
+      ]
+    },
+    {
+      "id": "com.idj.hope.wenku8",
+      "manifest": "v4/com.idj.hope.wenku8/com.idj.hope.wenku8.idjplugin",
+      "name": "輕小說文庫",
+      "version": "1.0.425",
+      "description": "",
+      "type": "novel",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "chapters",
+        "content",
+        "suggestions",
+        "filterPanel",
+        "accountProfile",
+        "accountLogout"
+      ]
+    },
+    {
+      "id": "com.idj.hope.zaimanhua",
+      "manifest": "v4/com.idj.hope.zaimanhua/com.idj.hope.zaimanhua.idjplugin",
+      "name": "再漫畫",
+      "version": "1.0.125",
+      "description": "",
+      "type": "comic",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "pages",
+        "filterPanel"
       ]
     }
   ],
