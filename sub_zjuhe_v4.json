@@ -1,7 +1,7 @@
 {
   "name": "插件订阅源",
   "_source": "moytv full",
-  "_count": 433,
+  "_count": 434,
   "plugins": [
     {
       "id": "com.idj.ext.duanjuhe",
@@ -6588,6 +6588,25 @@
         "charts",
         "play",
         "lyrics"
+      ]
+    },
+    {
+      "id": "com.idj.ext.hlwl",
+      "manifest": "v4/com.idj.ext.hlwl/com.idj.ext.hlwl.idjplugin",
+      "name": "黑料网",
+      "version": "1.0.0",
+      "description": "黑料网（heiliao.com 系，当前线路 c7oq6.uzzrukqi.cc）：30 个分类（最新黑料/今日热瓜/成人短剧/探花专区/网红黑料等），列表/详情 HTML 解析；搜索走站内 /index/search_article 接口；详情页 DPlayer config 直取多线路 HLS（auth_key 短时效，播放时现取新地址）。含成人内容。",
+      "type": "video",
+      "adult": true,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "category",
+        "search",
+        "detail",
+        "play"
       ]
     }
   ],
