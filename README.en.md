@@ -1,6 +1,6 @@
 <p align="center">
   <strong>iDuanJu Plugin Subscription Source</strong><br>
-  433 short-drama / video / comic / novel / music plugins · a self-hostable mirror
+  434 short-drama / video / comic / novel / music plugins · a self-hostable mirror
 </p>
 
 <p align="center">
@@ -10,18 +10,18 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/plugins-433-blue" alt="plugins 433">
+  <img src="https://img.shields.io/badge/plugins-434-blue" alt="plugins 434">
   <img src="https://img.shields.io/badge/updated-2026--12--14-informational" alt="updated 2026-12-14">
   <img src="https://img.shields.io/badge/upstream-EZJasonBoy%2FA123456-lightgrey" alt="upstream EZJasonBoy/A123456">
 </p>
 
-This repository is a **fork mirror** of [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456), providing the plugin subscription source for [iDuanJu (i短剧)](https://github.com/my-name-is-alan/iDuanJu), an open-source multi-source iOS/Android/PC short-drama player. The app itself ships empty with no built-in sources — add the subscription below to see and install the 433 plugins. A **non-18+ subscription** (108 plugins, `adult: false` only) is also provided.
+This repository is a **fork mirror** of [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456), providing the plugin subscription source for [iDuanJu (i短剧)](https://github.com/my-name-is-alan/iDuanJu), an open-source multi-source iOS/Android/PC short-drama player. The app itself ships empty with no built-in sources — add the subscription below to see and install the 434 plugins. A **non-18+ subscription** (108 plugins, `adult: false` only) is also provided.
 
 ## Subscription URL
 
 > In iDuanJu: **Sources → Subscription → Add Subscription**, then paste any of the URLs below.
 
-### Full subscription (433 plugins)
+### Full subscription (434 plugins)
 
 **Primary (GitHub Pages, recommended)**
 
@@ -60,7 +60,7 @@ Alternatives (identical content):
 
 1. Open iDuanJu → **Sources → Subscription → Add Subscription**.
 2. Paste the primary URL and save.
-3. Go back to the source list and refresh — 433 plugins appear. Tap a plugin to install it; the subscription only pulls the catalog, not all the packages.
+3. Go back to the source list and refresh — 434 plugins appear. Tap a plugin to install it; the subscription only pulls the catalog, not all the packages.
 4. 18+ plugins are hidden by default: unlock them under **Sources → Hidden Sources**, then refresh (restart the app if they still do not appear).
 5. When a newer version appears in the subscription, refresh to see the update prompt.
 
@@ -68,20 +68,20 @@ Alternatives (identical content):
 
 | Item | Value |
 |:--|:--|
-| Plugins | 433 |
-| Types | video 344 · shortdrama 24 · comic 25 · music 31 · novel 7 · live 2 |
-| Adult flag | adult 325 · non-adult 108 |
+| Plugins | 434 |
+| Types | video 345 · shortdrama 24 · comic 25 · music 31 · novel 7 · live 2 |
+| Adult flag | adult 326 · non-adult 108 |
 | Non-18+ subscription | 108 plugins (`adult: false` only, see `sub_zjuhe_v4_nonadult.json`) |
 | Total size | about 15.9 MB |
-| Last synced | 2026-12-16 (iDuanJu official subscription merged and deduped, `Z.` prefixes dropped, same-name groups keep 1 each, 433 plugins; JSON structure and integrity sha256 verified) |
+| Last synced | 2026-12-16 (iDuanJu official subscription merged and deduped, `Z.` prefixes dropped, same-name groups keep 1 each, 434 plugins; JSON structure and integrity sha256 verified) |
 
 ## Repository layout
 
 | Path | Contents |
 |:--|:--|
-| `sub_zjuhe_v4.json` | Subscription index (`name: 插件订阅源`, `_count: 433`) |
+| `sub_zjuhe_v4.json` | Subscription index (`name: 插件订阅源`, `_count: 434`) |
 | `sub_zjuhe_v4_nonadult.json` | Non-18+ subscription index (`name: 插件订阅源 · 非 18+`, `_count: 60`), `adult: false` plugins only, manifests point to the same `v4/` packages |
-| `v4/<id>/<file>.idjplugin` | 433 plugin packages, each a JSON `{"manifest": …, "files": {…}}` |
+| `v4/<id>/<file>.idjplugin` | 434 plugin packages, each a JSON `{"manifest": …, "files": {…}}` |
 | `moyi/`, `duoduo/`, `v2/`, `new48/`, `netfix/` and ~290 single-plugin folders | Legacy batches from upstream / other subscriptions; not referenced by the current index |
 | `README.md` / `README.zh-Hant.md` / `README.en.md` | Simplified Chinese, Traditional Chinese and English docs |
 | `index.html` | Landing page served by GitHub Pages |
@@ -111,7 +111,7 @@ That host occasionally times out on some networks — it is a routing issue, not
 - This repo is a fork of [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456); `main` stays byte-identical to upstream when synced.
 - After upstream updates, click **Sync fork → Update branch** on the repo page.
 - The mirror does not auto-follow upstream; the latest commit in this repo is the reference.
-- Snapshot 2026-12-18: upstream 401 → removed 老牛影视, YouTube, 足球直播, 咖啡体育 (397) → iDuanJu official subscription merged (4 replaced by official newer builds; 超短剧 kept once) → same-name groups keep 1 each, 13 removed (384) → 7 plugins with all domains unreachable removed (377) → 7 more returning only 5xx removed (370) → 「聚合源160」 subscription merged (160 plugins, 37 new after dedupe by id / domains / content) → 26 of its LX music sources (`com.idj.lx.*`, music) also added → 433 total.
+- Snapshot 2026-12-18: upstream 401 → removed 老牛影视, YouTube, 足球直播, 咖啡体育 (397) → iDuanJu official subscription merged (4 replaced by official newer builds; 超短剧 kept once) → same-name groups keep 1 each, 13 removed (384) → 7 plugins with all domains unreachable removed (377) → 7 more returning only 5xx removed (370) → 「聚合源160」 subscription merged (160 plugins, 37 new after dedupe by id / domains / content) → 26 of its LX music sources (`com.idj.lx.*`, music) also added → new custom plugin 「黑料网」 (com.idj.ext.hlwl) → 434 total.
 
 ## Notes
 
