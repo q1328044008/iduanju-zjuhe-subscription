@@ -1,7 +1,7 @@
 {
   "name": "插件订阅源",
   "_source": "Z聚合 v6 (2026-12-22) + 自有",
-  "_count": 484,
+  "_count": 378,
   "plugins": [
     {
       "id": "com.eric.idj.4kvm",
@@ -135,11 +135,11 @@
       ]
     },
     {
-      "id": "com.idj.bundled.91porn",
-      "manifest": "v4/com.idj.bundled.91porn/com.idj.bundled.91porn.idjplugin",
+      "id": "com.idj.ext.avtoday",
+      "manifest": "v4/com.idj.ext.avtoday/com.idj.ext.avtoday.idjplugin",
       "name": "AV Today",
-      "version": "1.0.13",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 AV Today 改装。AV Today（avtoday.io）。16 个分类与原 py 1:1 对应，播放页现取 mp4 直链播放。由内置 py 蜘蛛改写",
+      "version": "1.0.16",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 AV Today（avtoday.io）。16 个分类与原 py 1:1 对应，播放页现取 mp4 直链播放。由内置 py 蜘蛛改写",
       "type": "video",
       "adult": true,
       "language": [
@@ -148,9 +148,9 @@
       "capabilities": [
         "home",
         "category",
-        "play",
         "search",
-        "detail"
+        "detail",
+        "play"
       ]
     },
     {
@@ -230,22 +230,22 @@
       ]
     },
     {
-      "id": "com.idj.bundled.caoliu",
-      "manifest": "v4/com.idj.bundled.caoliu/com.idj.bundled.caoliu.idjplugin",
+      "id": "com.idj.bundled.seht",
+      "manifest": "v4/com.idj.bundled.seht/com.idj.bundled.seht.idjplugin",
       "name": "色花堂",
-      "version": "1.0.17",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 色花堂 改装。色花堂：国产自拍、麻豆传媒与黑料吃瓜，每日更新",
+      "version": "1.0.19",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 色花堂：国产自拍、麻豆传媒与黑料吃瓜，每日更新",
       "type": "video",
       "adult": true,
       "language": [
         "zh"
       ],
       "capabilities": [
-        "search",
-        "play",
-        "category",
         "home",
-        "detail"
+        "category",
+        "search",
+        "detail",
+        "play"
       ]
     },
     {
@@ -286,40 +286,40 @@
       ]
     },
     {
-      "id": "com.idj.bundled.duanju84",
-      "manifest": "v4/com.idj.bundled.duanju84/com.idj.bundled.duanju84.idjplugin",
+      "id": "com.idj.ext.duoduo",
+      "manifest": "v4/com.idj.ext.duoduo/com.idj.ext.duoduo.idjplugin",
       "name": "短剧巴士",
-      "version": "1.0.17",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 短剧巴士：最新/推荐/男频/女频；详情 /duanju/{id}.html；播放页 player_aaaa 取 m3u8（流 CDN 只认中国 IP，须挂回国梯子）",
+      "version": "1.0.14",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 短剧巴士 改装",
       "type": "video",
-      "adult": true,
+      "adult": false,
       "language": [
         "zh"
       ],
       "capabilities": [
-        "home",
-        "category",
-        "search",
         "detail",
-        "play"
+        "category",
+        "play",
+        "home",
+        "search"
       ]
     },
     {
-      "id": "com.idj.bundled.duodu",
-      "manifest": "v4/com.idj.bundled.duodu/com.idj.bundled.duodu.idjplugin",
+      "id": "com.idj.ext.aidj",
+      "manifest": "v4/com.idj.ext.aidj/com.idj.ext.aidj.idjplugin",
       "name": "多读短剧",
-      "version": "1.0.16",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 多读短剧（duodutek 接口）：甜宠/逆袭/热血/现代/古代五个分类，列表与分集走接口，播放取直链 m3u8；站内没有搜索",
+      "version": "1.0.14",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 多读短剧 改装",
       "type": "video",
-      "adult": true,
+      "adult": false,
       "language": [
         "zh"
       ],
       "capabilities": [
         "home",
-        "category",
         "detail",
-        "play"
+        "play",
+        "category"
       ]
     },
     {
@@ -544,19 +544,19 @@
       ]
     },
     {
-      "id": "com.idj.bundled.hudie",
-      "manifest": "v4/com.idj.bundled.hudie/com.idj.bundled.hudie.idjplugin",
+      "id": "com.idj.ext.ddys",
+      "manifest": "v4/com.idj.ext.ddys/com.idj.ext.ddys.idjplugin",
       "name": "南瓜影视",
-      "version": "1.0.16",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 南瓜影视（nangua1.tv）：电影/电视剧/综艺/动漫/短剧/纪录片/体育/华人/音乐/游戏",
+      "version": "1.0.14",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 南瓜影视 改装",
       "type": "video",
-      "adult": true,
+      "adult": false,
       "capabilities": [
-        "home",
-        "category",
-        "detail",
+        "search",
         "play",
-        "search"
+        "detail",
+        "home",
+        "category"
       ]
     },
     {
@@ -579,22 +579,22 @@
       ]
     },
     {
-      "id": "com.idj.bundled.javrate",
-      "manifest": "v4/com.idj.bundled.javrate/com.idj.bundled.javrate.idjplugin",
+      "id": "com.idj.ext.jav380",
+      "manifest": "v4/com.idj.ext.jav380/com.idj.ext.jav380.idjplugin",
       "name": "无码JAV",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 无码JAV 改装",
+      "version": "1.0.16",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 无码JAV（www.jav380.com）。30 个分类与原 jar 蜘蛛 ZakaJav380Amns 的 CATS 表 1:1 对应（最新/无修正/修正/海外 + 26 个标签），列表/搜索走 WordPress HTML 卡片解析，详情页取 player iframe，play 经播放页 get3G.php 移位解码现取 m3u8/mp4 直链（master 清单在 play 内预解析）。由内置 jar 蜘蛛改写",
       "type": "video",
       "adult": true,
       "language": [
         "zh"
       ],
       "capabilities": [
-        "play",
-        "search",
         "home",
+        "category",
+        "search",
         "detail",
-        "category"
+        "play"
       ]
     },
     {
@@ -655,22 +655,22 @@
       ]
     },
     {
-      "id": "com.idj.bundled.lizhi",
-      "manifest": "v4/com.idj.bundled.lizhi/com.idj.bundled.lizhi.idjplugin",
+      "id": "com.idj.bundled.xiaokonglong",
+      "manifest": "v4/com.idj.bundled.xiaokonglong/com.idj.bundled.xiaokonglong.idjplugin",
       "name": "恐龙短剧",
-      "version": "1.0.16",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 恐龙短剧 改装",
+      "version": "1.0.18",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 恐龙短剧：真人短剧 387 部全库，24 个题材频道，封面托管不失效，播放走明文 mp4 直链",
       "type": "video",
       "adult": true,
       "language": [
         "zh"
       ],
       "capabilities": [
-        "search",
         "home",
         "category",
-        "play",
-        "detail"
+        "search",
+        "detail",
+        "play"
       ]
     },
     {
@@ -750,44 +750,6 @@
       ]
     },
     {
-      "id": "com.idj.bundled.nuomi",
-      "manifest": "v4/com.idj.bundled.nuomi/com.idj.bundled.nuomi.idjplugin",
-      "name": "河马剧场",
-      "version": "1.0.4",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 河马剧场 改装。河马剧场：点众免费短剧，分类浏览、关键词搜索、详情选集；官网仅开放前5集试看，720p直链播放",
-      "type": "video",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "detail",
-        "play",
-        "search",
-        "home",
-        "category"
-      ]
-    },
-    {
-      "id": "com.idj.bundled.one",
-      "manifest": "v4/com.idj.bundled.one/com.idj.bundled.one.idjplugin",
-      "name": "51吃瓜",
-      "version": "1.0.10",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 51吃瓜 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "play",
-        "home",
-        "category",
-        "search",
-        "detail"
-      ]
-    },
-    {
       "id": "com.idj.bundled.ppp",
       "manifest": "v4/com.idj.bundled.ppp/com.idj.bundled.ppp.idjplugin",
       "name": "亚洲素人",
@@ -835,25 +797,6 @@
       "adult": true,
       "language": [
         "en"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.bundled.seht",
-      "manifest": "v4/com.idj.bundled.seht/com.idj.bundled.seht.idjplugin",
-      "name": "色花堂",
-      "version": "1.0.19",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 色花堂：国产自拍、麻豆传媒与黑料吃瓜，每日更新",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
       ],
       "capabilities": [
         "home",
@@ -1131,25 +1074,6 @@
       ]
     },
     {
-      "id": "com.idj.bundled.xiaokonglong",
-      "manifest": "v4/com.idj.bundled.xiaokonglong/com.idj.bundled.xiaokonglong.idjplugin",
-      "name": "恐龙短剧",
-      "version": "1.0.18",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 恐龙短剧：真人短剧 387 部全库，24 个题材频道，封面托管不失效，播放走明文 mp4 直链",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
       "id": "com.idj.bundled.xiaotang",
       "manifest": "v4/com.idj.bundled.xiaotang/com.idj.bundled.xiaotang.idjplugin",
       "name": "云播短剧",
@@ -1169,42 +1093,23 @@
       ]
     },
     {
-      "id": "com.idj.bundled.xifan",
-      "manifest": "v4/com.idj.bundled.xifan/com.idj.bundled.xifan.idjplugin",
-      "name": "围观短剧",
-      "version": "1.0.3",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 围观短剧 改装。围观短剧（小米旗下）：无广告免费短剧，全部/男频/女频 + 32 个题材分类，搜索、详情分集，播放 MP4 直链三档清晰度",
-      "type": "video",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "category",
-        "detail",
-        "search",
-        "play",
-        "home"
-      ]
-    },
-    {
-      "id": "com.idj.bundled.xigua",
-      "manifest": "v4/com.idj.bundled.xigua/com.idj.bundled.xigua.idjplugin",
+      "id": "com.idj.ext.yeguo",
+      "manifest": "v4/com.idj.ext.yeguo/com.idj.ext.yeguo.idjplugin",
       "name": "野果",
-      "version": "1.2.23",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 野果 改装",
+      "version": "1.2.25",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 野果短剧(yeguodj 系列):主题/设定/背景/时间/推荐筛选,关键词搜索;接口响应自带加密,插件内解开直取 m3u8。列表与详情封面走宿主原生 AES 解密，不再逐条补全；弹幕已接官方接口；分集编号改为纯数字传输,兼容宿主截断/改写,播放多路自校准(映射表→剧号/集号→分集重拉→剧名找回),失败直说原因",
       "type": "video",
       "adult": true,
       "language": [
         "zh"
       ],
       "capabilities": [
+        "home",
         "category",
         "search",
         "detail",
-        "home",
-        "danmaku",
-        "play"
+        "play",
+        "danmaku"
       ]
     },
     {
@@ -1242,22 +1147,6 @@
         "detail",
         "chapters",
         "content"
-      ]
-    },
-    {
-      "id": "com.idj.bundled.youliao",
-      "manifest": "v4/com.idj.bundled.youliao/com.idj.bundled.youliao.idjplugin",
-      "name": "911爆料",
-      "version": "1.0.25",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 911爆料 改装。911爆料：首页、今日大瓜、正文图文与多视频卡片、搜索和 HLS 播放。1.0.11：白名单加 bet.qwebomxb.cc、bet.ygyjuuw.cc 两条新线路。1.0.12：白名单加 bet.kjnstvab.cc 新线路",
-      "type": "video",
-      "adult": true,
-      "capabilities": [
-        "search",
-        "home",
-        "category",
-        "detail",
-        "play"
       ]
     },
     {
@@ -1319,25 +1208,6 @@
       ]
     },
     {
-      "id": "com.idj.bundled.yunboduanju",
-      "manifest": "v4/com.idj.bundled.yunboduanju/com.idj.bundled.yunboduanju.idjplugin",
-      "name": "云播短剧",
-      "version": "1.0.6",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 云播短剧：云播（yunbo123.com）短剧专区，短剧列表、关键词搜索、选集与直链播放。v1.0.3 修播放 403：主线清单验流不通时自动切如意/天堂备用线路多线返回",
-      "type": "video",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "search",
-        "play",
-        "home",
-        "category",
-        "detail"
-      ]
-    },
-    {
       "id": "com.idj.bundled.yyduanju",
       "manifest": "v4/com.idj.bundled.yyduanju/com.idj.bundled.yyduanju.idjplugin",
       "name": "YY短剧",
@@ -1396,30 +1266,11 @@
       ]
     },
     {
-      "id": "com.idj.ext.18jav",
-      "manifest": "v4/com.idj.ext.18jav/com.idj.ext.18jav.idjplugin",
+      "id": "com.idj.ext.jav777",
+      "manifest": "v4/com.idj.ext.jav777/com.idj.ext.jav777.idjplugin",
       "name": "JAV777",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 JAV777 改装。JAV777（www.jav777.xyz，WordPress HTML 站，Cloudflare 仅 CDN 缓存、无挑战盾）。分类与内置 jar 蜘蛛 ZakaJav777Amns 1:1 共 16 个：最新上架+中文字幕分类+14 个厂商 tag（STARS/MIAA/MIDV/NACR/PRED/FSDSS/ADN/CAWD/IPZZ/ALDN/DASD/MIDE/ABP/JUFE）；列表",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "search",
-        "category",
-        "play",
-        "detail",
-        "home"
-      ]
-    },
-    {
-      "id": "com.idj.ext.321av",
-      "manifest": "v4/com.idj.ext.321av/com.idj.ext.321av.idjplugin",
-      "name": "321AV",
-      "version": "1.0.17",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 321AV 改装",
+      "version": "1.0.16",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 JAV777（www.jav777.xyz，WordPress HTML 站，Cloudflare 仅 CDN 缓存、无挑战盾）。分类与内置 jar 蜘蛛 ZakaJav777Amns 1:1 共 16 个：最新上架+中文字幕分类+14 个厂商 tag（STARS/MIAA/MIDV/NACR/PRED/FSDSS/ADN/CAWD/IPZZ/ALDN/DASD/MIDE/ABP/JUFE）；列表/搜索/详情走站页 HTML 解析，详情取 player iframe 嵌入页，play 按原蜘蛛 get3G.php 移位+百分号解码取 surecdn.cc 的 m3u8（解码前先还原 JS 字符串 \\' 转义，与站方 myencryptHTML 口径一致）。由内置 jar 蜘蛛 ZakaJav777Amns 改写",
       "type": "video",
       "adult": true,
       "language": [
@@ -1427,27 +1278,8 @@
       ],
       "capabilities": [
         "home",
-        "detail",
         "category",
-        "play",
-        "search"
-      ]
-    },
-    {
-      "id": "com.idj.ext.51xz",
-      "manifest": "v4/com.idj.ext.51xz/com.idj.ext.51xz.idjplugin",
-      "name": "av6k",
-      "version": "1.0.5",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 av6k 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
         "search",
-        "category",
-        "home",
         "detail",
         "play"
       ]
@@ -1510,25 +1342,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.6789zz",
-      "manifest": "v4/com.idj.ext.6789zz/com.idj.ext.6789zz.idjplugin",
-      "name": "6789影视",
-      "version": "1.0.4",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 6789影视（www.6789zz.com）。分类与原 py 1:1：电视剧/电影/综艺/动漫/短剧/国产剧 6 类。网页解析（stui 模板），列表/详情/搜索齐全，播放页提取 player_aaaa 等真地址。由内置 py 蜘蛛改写",
-      "type": "video",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
       "id": "com.idj.ext.69ck",
       "manifest": "v4/com.idj.ext.69ck/com.idj.ext.69ck.idjplugin",
       "name": "👑帝皇影视┃黄色仓库",
@@ -1548,22 +1361,22 @@
       ]
     },
     {
-      "id": "com.idj.ext.69vj",
-      "manifest": "v4/com.idj.ext.69vj/com.idj.ext.69vj.idjplugin",
+      "id": "com.idj.ext.xvideos",
+      "manifest": "v4/com.idj.ext.xvideos/com.idj.ext.xvideos.idjplugin",
       "name": "XVideos",
-      "version": "1.0.15",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 XVideos 改装",
+      "version": "1.0.17",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 XVideos 官方站点。支持热榜/最新/本周热门/评分、关键词搜索、HLS+MP4 取流",
       "type": "video",
       "adult": true,
       "language": [
         "en"
       ],
       "capabilities": [
-        "category",
-        "detail",
         "home",
-        "play",
-        "search"
+        "category",
+        "search",
+        "detail",
+        "play"
       ]
     },
     {
@@ -1703,24 +1516,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.aidj",
-      "manifest": "v4/com.idj.ext.aidj/com.idj.ext.aidj.idjplugin",
-      "name": "多读短剧",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 多读短剧 改装",
-      "type": "video",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "detail",
-        "play",
-        "category"
-      ]
-    },
-    {
       "id": "com.idj.ext.aiduanju",
       "manifest": "v4/com.idj.ext.aiduanju/com.idj.ext.aiduanju.idjplugin",
       "name": "短剧大全",
@@ -1737,26 +1532,6 @@
         "search",
         "detail",
         "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.aiguo",
-      "manifest": "v4/com.idj.ext.aiguo/com.idj.ext.aiguo.idjplugin",
-      "name": "爱果短剧",
-      "version": "1.0.25",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "detail",
-        "search",
-        "play",
-        "category",
-        "accountProfile",
-        "home"
       ]
     },
     {
@@ -1814,25 +1589,6 @@
         "search",
         "detail",
         "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.aipornx",
-      "manifest": "v4/com.idj.ext.aipornx/com.idj.ext.aipornx.idjplugin",
-      "name": "XVideos",
-      "version": "1.0.15",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 XVideos 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "en"
-      ],
-      "capabilities": [
-        "category",
-        "detail",
-        "home",
-        "play",
-        "search"
       ]
     },
     {
@@ -1950,25 +1706,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.av6k",
-      "manifest": "v4/com.idj.ext.av6k/com.idj.ext.av6k.idjplugin",
-      "name": "av6k",
-      "version": "1.0.5",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 av6k（av6k.com 跳 av6kx.com）：最新/日韓有碼/日韓無碼/中文字幕/國產AV/FC2/自拍偷拍/歐美無碼/成人動漫 9 分类，搜索，详情 data-hls-src 直链 m3u8 播放。播放域名按年代杂（cdn2020 等已白名单），老片源站可能已失效",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "search",
-        "category",
-        "home",
-        "detail",
-        "play"
-      ]
-    },
-    {
       "id": "com.idj.ext.avbigplat",
       "manifest": "v4/com.idj.ext.avbigplat/com.idj.ext.avbigplat.idjplugin",
       "name": "AV大平台",
@@ -1984,101 +1721,6 @@
         "category",
         "search",
         "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.avdb",
-      "manifest": "v4/com.idj.ext.avdb/com.idj.ext.avdb.idjplugin",
-      "name": "AVTop10",
-      "version": "1.0.4",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 AVDB 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "detail",
-        "home",
-        "category",
-        "search",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.avhwa",
-      "manifest": "v4/com.idj.ext.avhwa/com.idj.ext.avhwa.idjplugin",
-      "name": "AV大平台",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 AV大平台 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "category",
-        "play",
-        "detail",
-        "home",
-        "search"
-      ]
-    },
-    {
-      "id": "com.idj.ext.avple",
-      "manifest": "v4/com.idj.ext.avple/com.idj.ext.avple.idjplugin",
-      "name": "AV大平台",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 AV大平台 改装。AV大平台（porndav.com，蜘蛛 Zaka9SexAmns 1:1 改写）。分类照蜘蛛：首页 /video/type/ 动态抽取（现行 5 类：中文/無碼/歐美/國產/AI短劇），不足 3 个回退蜘蛛硬编码 15 类，末尾附下载日榜。列表/详情/搜索 HTML 直解，封面 image.porndav.com。正片需站方登入購買（購買單隻付费墙，不绕），插件只给站方对匿名访客免费下发的約 9",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "category",
-        "play",
-        "detail",
-        "home",
-        "search"
-      ]
-    },
-    {
-      "id": "com.idj.ext.avtoday",
-      "manifest": "v4/com.idj.ext.avtoday/com.idj.ext.avtoday.idjplugin",
-      "name": "AV Today",
-      "version": "1.0.16",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 AV Today（avtoday.io）。16 个分类与原 py 1:1 对应，播放页现取 mp4 直链播放。由内置 py 蜘蛛改写",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.avtop10",
-      "manifest": "v4/com.idj.ext.avtop10/com.idj.ext.avtop10.idjplugin",
-      "name": "AVTop10",
-      "version": "1.0.4",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 AVTop10（avtop10.com）：最近更新/新作上市/中文字幕/無碼流出/国产AV/成人动漫/熱門榜/FC2/VR/AV解说 12 分类，搜索，详情 packer 解包 surrit m3u8 经站方 pl3 代理播放",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "detail",
-        "home",
-        "category",
-        "search",
         "play"
       ]
     },
@@ -2102,25 +1744,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.badyi",
-      "manifest": "v4/com.idj.ext.badyi/com.idj.ext.badyi.idjplugin",
-      "name": "AV Today",
-      "version": "1.0.13",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 AV Today 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "play",
-        "search",
-        "detail"
-      ]
-    },
-    {
       "id": "com.idj.ext.baofengzy",
       "manifest": "v4/com.idj.ext.baofengzy/com.idj.ext.baofengzy.idjplugin",
       "name": "暴风影视资源",
@@ -2137,63 +1760,6 @@
         "search",
         "detail",
         "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.bufole",
-      "manifest": "v4/com.idj.ext.bufole/com.idj.ext.bufole.idjplugin",
-      "name": "蜜桃视频",
-      "version": "1.0.15",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 蜜桃视频 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "play",
-        "category",
-        "detail",
-        "home",
-        "search"
-      ]
-    },
-    {
-      "id": "com.idj.ext.cableav",
-      "manifest": "v4/com.idj.ext.cableav/com.idj.ext.cableav.idjplugin",
-      "name": "CableAV",
-      "version": "1.0.1",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 CableAV（cableav.men）：精选国产AV，最近更新/探花/国内片商/自拍流出/网红直播/OnlyFans/AV大全（日本有码/无码/中文字幕/无码破解/精选）12 分类，搜索，站内 m3u8 播放",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "search",
-        "category",
-        "detail",
-        "play",
-        "home"
-      ]
-    },
-    {
-      "id": "com.idj.ext.caoliu",
-      "manifest": "v4/com.idj.ext.caoliu/com.idj.ext.caoliu.idjplugin",
-      "name": "色花堂",
-      "version": "1.0.17",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 草榴社区 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "search",
-        "play",
-        "category",
-        "home",
-        "detail"
       ]
     },
     {
@@ -2331,21 +1897,21 @@
       ]
     },
     {
-      "id": "com.idj.ext.chinaxselecla08",
-      "manifest": "v4/com.idj.ext.chinaxselecla08/com.idj.ext.chinaxselecla08.idjplugin",
+      "id": "com.idj.ext.madou",
+      "manifest": "v4/com.idj.ext.madou/com.idj.ext.madou.idjplugin",
       "name": "麻豆社",
-      "version": "1.0.23",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 麻豆社 改装",
+      "version": "1.0.25",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 麻豆社国产传媒聚合。麻豆传媒/番外篇/导演系列、天美、星空无限、精东、果冻、蜜桃、皇家华人、大象、兔子先生、91制片厂、猫爪、PsychoPornTW；关键词搜索；取出 HLS 直链",
       "type": "video",
       "adult": true,
       "language": [
         "zh"
       ],
       "capabilities": [
-        "category",
         "home",
-        "detail",
+        "category",
         "search",
+        "detail",
         "play"
       ]
     },
@@ -2521,22 +2087,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.ddys",
-      "manifest": "v4/com.idj.ext.ddys/com.idj.ext.ddys.idjplugin",
-      "name": "南瓜影视",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 南瓜影视 改装",
-      "type": "video",
-      "adult": false,
-      "capabilities": [
-        "search",
-        "play",
-        "detail",
-        "home",
-        "category"
-      ]
-    },
-    {
       "id": "com.idj.ext.dengtayouqi",
       "manifest": "v4/com.idj.ext.dengtayouqi/com.idj.ext.dengtayouqi.idjplugin",
       "name": "dengtayouqi",
@@ -2556,49 +2106,11 @@
       ]
     },
     {
-      "id": "com.idj.ext.dingjiaseku",
-      "manifest": "v4/com.idj.ext.dingjiaseku/com.idj.ext.dingjiaseku.idjplugin",
-      "name": "AV研究院",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 AV研究院 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "play",
-        "category",
-        "detail",
-        "search"
-      ]
-    },
-    {
       "id": "com.idj.ext.dj69",
       "manifest": "v4/com.idj.ext.dj69/com.idj.ext.dj69.idjplugin",
       "name": "69短剧",
       "version": "1.0.17",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 69短剧（69dj16.vip，兜底 69dj05.vip，入口跳转链动态下发域名）。23 个分类，播放页 player_aaaa 直取 m3u8 播放。由内置 py 蜘蛛改写",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.dj91",
-      "manifest": "v4/com.idj.ext.dj91/com.idj.ext.dj91.idjplugin",
-      "name": "91短剧",
-      "version": "1.0.4",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 91短剧（app.91dju.cyou）。动态分类 3 个（接口批量分类经原 py 旗标过滤后），播放为 m3u8 直链、非直链走 /parse_video 现取。由内置 py 蜘蛛改写",
       "type": "video",
       "adult": true,
       "language": [
@@ -2651,22 +2163,22 @@
       ]
     },
     {
-      "id": "com.idj.ext.dsav",
-      "manifest": "v4/com.idj.ext.dsav/com.idj.ext.dsav.idjplugin",
+      "id": "com.idj.ext.insav",
+      "manifest": "v4/com.idj.ext.insav/com.idj.ext.insav.idjplugin",
       "name": "INSAV",
-      "version": "1.0.15",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 INSAV 改装",
+      "version": "1.0.17",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 INSAV（insav.tv）。1 个分类「免费放送」与原 py 1:1，接口为 MD5 签名 + AES-256-CBC 加密（与原 py 相同），播放为 /video/getVideoUrl 现取 m3u8 直链。由内置 py 蜘蛛改写。封面走 Cloudflare Worker 解码代理（图床回的是 base64 文本，代理现取现解成真图）",
       "type": "video",
       "adult": true,
       "language": [
         "zh"
       ],
       "capabilities": [
-        "play",
+        "home",
         "category",
         "search",
         "detail",
-        "home"
+        "play"
       ]
     },
     {
@@ -2728,25 +2240,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.duoduo",
-      "manifest": "v4/com.idj.ext.duoduo/com.idj.ext.duoduo.idjplugin",
-      "name": "短剧巴士",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 短剧巴士 改装",
-      "type": "video",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "detail",
-        "category",
-        "play",
-        "home",
-        "search"
-      ]
-    },
-    {
       "id": "com.idj.ext.dyttzy",
       "manifest": "v4/com.idj.ext.dyttzy/com.idj.ext.dyttzy.idjplugin",
       "name": "电影天堂资源",
@@ -2782,25 +2275,6 @@
         "search",
         "detail",
         "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.evojav",
-      "manifest": "v4/com.idj.ext.evojav/com.idj.ext.evojav.idjplugin",
-      "name": "JAVHD",
-      "version": "1.0.18",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 JAVHD 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "play",
-        "detail",
-        "search",
-        "category",
-        "home"
       ]
     },
     {
@@ -2956,25 +2430,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.goodav17",
-      "manifest": "v4/com.idj.ext.goodav17/com.idj.ext.goodav17.idjplugin",
-      "name": "正妹AV",
-      "version": "1.0.4",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 正妹AV（goodav17.com）：最新上架+VR+本土自拍+52个类型分类，列表/搜索/详情走站页HTML解析；播放走ggjav嵌入页base64解码取video-N.ggjav.com的HLS（mp4/index.m3u8），本土走porn87嵌入页HLS，老片走youjizz签名mp4，VR为直连mp4。封面走CF Worker代理（cdn-1.ggjav.com/vr.goodav17.com直连被断）",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "search",
-        "detail",
-        "play",
-        "home",
-        "category"
-      ]
-    },
-    {
       "id": "com.idj.ext.gqck",
       "manifest": "v4/com.idj.ext.gqck/com.idj.ext.gqck.idjplugin",
       "name": "高清仓库",
@@ -3051,41 +2506,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.hanime1",
-      "manifest": "v4/com.idj.ext.hanime1/com.idj.ext.hanime1.idjplugin",
-      "name": "Eporner",
-      "version": "1.0.15",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 Eporner 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "en"
-      ],
-      "capabilities": [
-        "search",
-        "play",
-        "category",
-        "home",
-        "detail"
-      ]
-    },
-    {
-      "id": "com.idj.ext.hanjuds",
-      "manifest": "v4/com.idj.ext.hanjuds/com.idj.ext.hanjuds.idjplugin",
-      "name": "南瓜影视",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 南瓜影视 改装",
-      "type": "video",
-      "adult": false,
-      "capabilities": [
-        "search",
-        "play",
-        "detail",
-        "home",
-        "category"
-      ]
-    },
-    {
       "id": "com.idj.ext.haohuazy",
       "manifest": "v4/com.idj.ext.haohuazy/com.idj.ext.haohuazy.idjplugin",
       "name": "豪华资源",
@@ -3102,25 +2522,6 @@
         "search",
         "detail",
         "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.haolaiwu",
-      "manifest": "v4/com.idj.ext.haolaiwu/com.idj.ext.haolaiwu.idjplugin",
-      "name": "好莱污",
-      "version": "1.1.5",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 好莱污影院（boutiquefire.xyz）：国产视频/中文字幕，最新/最热/高分六分类，站点搜索关闭，插件搜索为关键词过滤近似搜索",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "category",
-        "home",
-        "detail",
-        "play",
-        "search"
       ]
     },
     {
@@ -3219,50 +2620,12 @@
       ]
     },
     {
-      "id": "com.idj.ext.heitao",
-      "manifest": "v4/com.idj.ext.heitao/com.idj.ext.heitao.idjplugin",
-      "name": "黑桃短剧",
-      "version": "1.0.16",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 黑桃短剧 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "category",
-        "play",
-        "home",
-        "detail",
-        "search"
-      ]
-    },
-    {
       "id": "com.idj.ext.heitaodj",
       "manifest": "v4/com.idj.ext.heitaodj/com.idj.ext.heitaodj.idjplugin",
       "name": "黑桃短剧",
       "version": "1.0.18",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 黑桃短剧（heitaodj.com）：成人向短剧站，MacCMS 系统，全站约 1470 部。 播放：全站每一集的真实地址事先整理成片库，点集直接从片库取地址开播，不经过站点的确认页，也不会卡在弹窗上。 内容：首页推荐 / 本周热播 / 最新更新混合首页，23 个题材分类（现代都市、古装传奇、仙侠玄幻、科幻脑洞、灵异悬疑、家庭纠葛、逆袭打脸、群芳后宫、宫廷权谋、武侠江湖、系统逆袭…），全部支持翻页；中文关键词搜索，支持翻页。 播放：详情页按集列出，点哪集播哪集。片源是站点原画 HLS，每集独立地址，不用登录、没有 VIP 墙、没有试看限制。封面两套域名都直连，不带时效签名，不会像签名的图床那样过两个月集体裂图。 v1.0.1：修复真机上点播报「取不到片源」的问题——宿主 App 会拦掉插件发出去的 Cookie 头，导致播放器页只返回 18+ 确认页。现在改成走自建片库（全站 1480 部 / 5061 集的真实播放地址），点哪集播哪集。 v1.0.2：修选集——集号解析不再写死「剧号-线路-集号」三段式，末尾数字优先并按详情页的分集表校验；认不出集号时直接提示，不会再静默串成第 1 集。 v1.0.3：修真机上报「这一集的编号没传过来」——play只读 id 拿不到集号，宿主是把集 id 放在 episodeId 里传的；现在先认 episodeId，再认 chapterId，最后认 id；分集表校验与不回落逻辑不变",
       "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.heitaoduanju",
-      "manifest": "v4/com.idj.ext.heitaoduanju/com.idj.ext.heitaoduanju.idjplugin",
-      "name": "黑桃短剧",
-      "version": "1.0.4",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 黑桃短剧（heitaoduanju7.cc / heitaoduanju8.cc 双基址）。8 个分类与原 py 完全一致（黄瓜资源/番号资源/不卡资源/黑桃资源/玉兔资源/裤子资源/森林资源/163资源，页面解析优先、固定表兜底，不删减），MacCMS 式服务端渲染 HTML 列表/详情/搜索，剧集结构照原 py（详情页选集、单线路「在线播放」）；play 走播放页 player_aaaa 正则现取 m3u8，主清单在 play 内预解析。站点响应慢（单页约 35–45 秒），超时放宽 60 秒、双基址各重试 2 次。由内置 py 蜘蛛改写",
-      "type": "shortdrama",
       "adult": true,
       "language": [
         "zh"
@@ -3371,11 +2734,11 @@
       ]
     },
     {
-      "id": "com.idj.ext.hgdj58",
-      "manifest": "v4/com.idj.ext.hgdj58/com.idj.ext.hgdj58.idjplugin",
+      "id": "com.iduanju.huangguo",
+      "manifest": "v4/com.iduanju.huangguo/com.iduanju.huangguo.idjplugin",
       "name": "黄果短剧",
-      "version": "1.0.4",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 黄果短剧（hgdj58）。分类与原 py 完全一致：/categories 接口返回的 4 个分类（黄果原创🔥/AI成人短剧/AI成人漫剧/AI魔改）前置固定「推荐」，不删减；JSON 接口取列表/详情/搜索，剧集结构照原 py（预告/正片命名、锁定集标注 VIP/金币、单线路「在线播放」）；封面走原 py 的描述符解析（cover 路径换 routes 真实地址，多线路试探取可达的一条）；play 走原 py 的 POST /episodes/{id}/play 接口，media_routes 相对地址按响应镜像补绝对，多线路（源站/R2/第三方 CDN）逐条验清单+首分片取首条验通者。锁定集（含标 free 的锁定集）无游客令牌时接口不给流，游客登录接口现回 426（站方 2026-11-25 升级后原 py 契约失效），未锁预告集可正常播。由内置 py 蜘蛛改写",
+      "version": "1.1.27",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 黄果 AI 短剧：AI 站 + 视频站 + App 源三路子源，含成人内容，请确认已满 18 岁",
       "type": "shortdrama",
       "adult": true,
       "language": [
@@ -3447,44 +2810,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.hjapp",
-      "manifest": "v4/com.idj.ext.hjapp/com.idj.ext.hjapp.idjplugin",
-      "name": "海角乱伦",
-      "version": "1.0.21",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 海角乱伦 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "search",
-        "detail",
-        "category",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.hl365",
-      "manifest": "v4/com.idj.ext.hl365/com.idj.ext.hl365.idjplugin",
-      "name": "黑料不打烊",
-      "version": "1.0.16",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 黑料不打烊（hl365.com）。分类与站点导航 1:1 共 23 类（今日看料/优选投放/每日大赛/AI短剧/每日热瓜/黑料大事/热门吃瓜/反差女神/学院热瓜/网红吃瓜/撸友看片/海角乱伦/黑料杂谈/探花大全/网黄专辑/明星吃瓜/av解说/原创投稿/性爱技巧/偷拍盗摄/官场秘闻/禁播动漫/PMV混剪）。Typecho 博客 HTML 解析列表，详情页 DPlayer 配置直取 m3u8（含加密地址 AES 解密兜底，同内置 jar 蜘蛛），play 内主清单预解析到子清单。由内置 jar 蜘蛛 ZakaHl365Amns 改写",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
       "id": "com.idj.ext.hmav",
       "manifest": "v4/com.idj.ext.hmav/com.idj.ext.hmav.idjplugin",
       "name": "河马AV",
@@ -3501,25 +2826,6 @@
         "search",
         "detail",
         "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.hongdoudj",
-      "manifest": "v4/com.idj.ext.hongdoudj/com.idj.ext.hongdoudj.idjplugin",
-      "name": "围观短剧",
-      "version": "1.0.3",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 围观短剧 改装",
-      "type": "video",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "category",
-        "detail",
-        "search",
-        "play",
-        "home"
       ]
     },
     {
@@ -3577,44 +2883,6 @@
         "search",
         "detail",
         "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.hqporner",
-      "manifest": "v4/com.idj.ext.hqporner/com.idj.ext.hqporner.idjplugin",
-      "name": "XVideos",
-      "version": "1.0.15",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 XVideos 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "en"
-      ],
-      "capabilities": [
-        "category",
-        "detail",
-        "home",
-        "play",
-        "search"
-      ]
-    },
-    {
-      "id": "com.idj.ext.hsck",
-      "manifest": "v4/com.idj.ext.hsck/com.idj.ext.hsck.idjplugin",
-      "name": "无码JAV",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 无码JAV 改装。无码JAV（www.jav380.com）。30 个分类与原 jar 蜘蛛 ZakaJav380Amns 的 CATS 表 1:1 对应（最新/无修正/修正/海外 + 26 个标签），列表/搜索走 WordPress HTML 卡片解析，详情页取 player iframe，play 经播放页 get3G.php 移位解码现取 m3u8/mp4 直链（master 清单在 play 内预解析）。由",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "play",
-        "search",
-        "home",
-        "detail",
-        "category"
       ]
     },
     {
@@ -3694,25 +2962,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.huangguo",
-      "manifest": "v4/com.idj.ext.huangguo/com.idj.ext.huangguo.idjplugin",
-      "name": "黄果短剧",
-      "version": "1.0.4",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 黄果短剧（huangguoai.com，AI 成人短剧）。最新/短剧/漫剧/黄果原创 4 个分类；详情走 /api/videos/{id}，分集 POST /playback 取签名 m3u8（AES-128 加密分片）。AI魔改/AI换脸两类已下线（410），未列入。摸站手写",
-      "type": "shortdrama",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
       "id": "com.idj.ext.huangguomanju",
       "manifest": "v4/com.idj.ext.huangguomanju/com.idj.ext.huangguomanju.idjplugin",
       "name": "黄果漫剧",
@@ -3770,25 +3019,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.huosuzy",
-      "manifest": "v4/com.idj.ext.huosuzy/com.idj.ext.huosuzy.idjplugin",
-      "name": "AV Today",
-      "version": "1.0.13",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 AV Today 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "play",
-        "search",
-        "detail"
-      ]
-    },
-    {
       "id": "com.idj.ext.huyazy",
       "manifest": "v4/com.idj.ext.huyazy/com.idj.ext.huyazy.idjplugin",
       "name": "虎牙资源",
@@ -3813,25 +3043,6 @@
       "name": "iKun资源",
       "version": "1.0.4",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 iKun资源（ikunzyapi.com）。53 个分类（与原 py 完全一致：接口 class 实时返回、兜底同 py 53 类，旗标过滤照搬），MacCMS 资源接口（JSON 主、XML 备）列表/详情/搜索，列表无封面时经详情补封面（同 py），播放为详情直给的 m3u8（主清单在 play 内预解析到子清单）。由内置 py 蜘蛛改写",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.insav",
-      "manifest": "v4/com.idj.ext.insav/com.idj.ext.insav.idjplugin",
-      "name": "INSAV",
-      "version": "1.0.17",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 INSAV（insav.tv）。1 个分类「免费放送」与原 py 1:1，接口为 MD5 签名 + AES-256-CBC 加密（与原 py 相同），播放为 /video/getVideoUrl 现取 m3u8 直链。由内置 py 蜘蛛改写。封面走 Cloudflare Worker 解码代理（图床回的是 base64 文本，代理现取现解成真图）",
       "type": "video",
       "adult": true,
       "language": [
@@ -3942,44 +3153,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.jav380",
-      "manifest": "v4/com.idj.ext.jav380/com.idj.ext.jav380.idjplugin",
-      "name": "无码JAV",
-      "version": "1.0.16",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 无码JAV（www.jav380.com）。30 个分类与原 jar 蜘蛛 ZakaJav380Amns 的 CATS 表 1:1 对应（最新/无修正/修正/海外 + 26 个标签），列表/搜索走 WordPress HTML 卡片解析，详情页取 player iframe，play 经播放页 get3G.php 移位解码现取 m3u8/mp4 直链（master 清单在 play 内预解析）。由内置 jar 蜘蛛改写",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.jav777",
-      "manifest": "v4/com.idj.ext.jav777/com.idj.ext.jav777.idjplugin",
-      "name": "JAV777",
-      "version": "1.0.16",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 JAV777（www.jav777.xyz，WordPress HTML 站，Cloudflare 仅 CDN 缓存、无挑战盾）。分类与内置 jar 蜘蛛 ZakaJav777Amns 1:1 共 16 个：最新上架+中文字幕分类+14 个厂商 tag（STARS/MIAA/MIDV/NACR/PRED/FSDSS/ADN/CAWD/IPZZ/ALDN/DASD/MIDE/ABP/JUFE）；列表/搜索/详情走站页 HTML 解析，详情取 player iframe 嵌入页，play 按原蜘蛛 get3G.php 移位+百分号解码取 surecdn.cc 的 m3u8（解码前先还原 JS 字符串 \\' 转义，与站方 myencryptHTML 口径一致）。由内置 jar 蜘蛛 ZakaJav777Amns 改写",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
       "id": "com.idj.ext.javday",
       "manifest": "v4/com.idj.ext.javday/com.idj.ext.javday.idjplugin",
       "name": "JAVDAY",
@@ -4057,22 +3230,22 @@
       ]
     },
     {
-      "id": "com.idj.ext.javmenu",
-      "manifest": "v4/com.idj.ext.javmenu/com.idj.ext.javmenu.idjplugin",
+      "id": "com.idj.ext.javmix",
+      "manifest": "v4/com.idj.ext.javmix/com.idj.ext.javmix.idjplugin",
       "name": "女优大全",
-      "version": "1.0.17",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 女优大全（javmenu.com）。39 个分类与原 py 蜘蛛 CATS 1:1 对应（含重复项与语言入口），列表/搜索走站内 HTML 卡片解析，详情页现取 m3u8/mp4 直链播放（master 列表在 play 内预解析到子列表）。由内置 py 蜘蛛改写",
+      "version": "1.0.18",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 女优大全 改装。女优大全（javmenu.com）。39 个分类与原 py 蜘蛛 CATS 1:1 对应（含重复项与语言入口），列表/搜索走站内 HTML 卡片解析，详情页现取 m3u8/mp4 直链播放（master 列表在 play 内预解析到子列表）。由内置 py 蜘蛛改写",
       "type": "video",
       "adult": true,
       "language": [
         "zh"
       ],
       "capabilities": [
-        "home",
-        "category",
-        "search",
         "detail",
-        "play"
+        "home",
+        "play",
+        "search",
+        "category"
       ]
     },
     {
@@ -4092,25 +3265,6 @@
         "search",
         "detail",
         "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.javmix",
-      "manifest": "v4/com.idj.ext.javmix/com.idj.ext.javmix.idjplugin",
-      "name": "女优大全",
-      "version": "1.0.18",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 女优大全 改装。女优大全（javmenu.com）。39 个分类与原 py 蜘蛛 CATS 1:1 对应（含重复项与语言入口），列表/搜索走站内 HTML 卡片解析，详情页现取 m3u8/mp4 直链播放（master 列表在 play 内预解析到子列表）。由内置 py 蜘蛛改写",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "detail",
-        "home",
-        "play",
-        "search",
-        "category"
       ]
     },
     {
@@ -4149,26 +3303,6 @@
         "search",
         "detail",
         "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.javtiful",
-      "manifest": "v4/com.idj.ext.javtiful/com.idj.ext.javtiful.idjplugin",
-      "name": "JAVDAY",
-      "version": "1.0.13",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 JAVDAY 改装。JAVDAY（javday.app）：有碼 / 新作上市 / 無修正流出 / 國產AV / AI短劇 / 情色短劇 / 熱門事件，另有最近更新、人氣系列、國產AV廠商三个人气榜；支持关键词（番號、女優、中文）搜索与翻页。 详情页会列出女優、番號、發佈時間和標籤；单片给正片，多集短剧按 Ep1…EpN 全量列出（实测最长 58 集一部不落）。 片源是站点自建的 HLS 直链，裸 m3u8 无加密",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh",
-        "ja"
-      ],
-      "capabilities": [
-        "play",
-        "category",
-        "home",
-        "detail",
-        "search"
       ]
     },
     {
@@ -4254,25 +3388,6 @@
       "version": "1.3.19",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 禁果短剧（jinguoduanju.app）：推荐 / 热度 / 原创分类 / 标签筛选，关键词搜索。片源地址由服务端预先整理，播放不需要设备发送登录凭证，换网络也能播",
       "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.jinguojg",
-      "manifest": "v4/com.idj.ext.jinguojg/com.idj.ext.jinguojg.idjplugin",
-      "name": "禁果短剧",
-      "version": "1.0.4",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 禁果短剧（play.jinguoduanju.app，与金果短剧共用同一内置 py、同一接口，仅站名不同）。14 个分类（全部+接口现解析 13 标签，兜底同原 py），短剧全量列表本地分页，详情分集完整，播放走游客设备授权换 Bearer 令牌后取 m3u8 直链。由内置 py 蜘蛛改写",
-      "type": "shortdrama",
       "adult": true,
       "language": [
         "zh"
@@ -4419,24 +3534,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.juliangzy",
-      "manifest": "v4/com.idj.ext.juliangzy/com.idj.ext.juliangzy.idjplugin",
-      "name": "多读短剧",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 多读短剧 改装",
-      "type": "video",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "detail",
-        "play",
-        "category"
-      ]
-    },
-    {
       "id": "com.idj.ext.juyin",
       "manifest": "v4/com.idj.ext.juyin/com.idj.ext.juyin.idjplugin",
       "name": "巨婴云播",
@@ -4456,11 +3553,11 @@
       ]
     },
     {
-      "id": "com.idj.ext.kanav",
-      "manifest": "v4/com.idj.ext.kanav/com.idj.ext.kanav.idjplugin",
+      "id": "com.idj.ext.memojav",
+      "manifest": "v4/com.idj.ext.memojav/com.idj.ext.memojav.idjplugin",
       "name": "MemoJav",
-      "version": "1.0.13",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 MemoJav 改装。MemoJav（memojav.org）。与原 py 一致的 8 个分类（New Videos/Best Videos/Actress/Studio/Series/Categories/Label/Director），HTML 解析列表与索引下钻，详情页取演员/片商/导演/年份/标签/剧照，播放走 get_video_info 签名接口现取 m3u8 直链。由内置 py 蜘蛛改写",
+      "version": "1.0.15",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 MemoJav（memojav.org）。与原 py 一致的 8 个分类（New Videos/Best Videos/Actress/Studio/Series/Categories/Label/Director），HTML 解析列表与索引下钻，详情页取演员/片商/导演/年份/标签/剧照，播放走 get_video_info 签名接口现取 m3u8 直链。由内置 py 蜘蛛改写",
       "type": "video",
       "adult": true,
       "language": [
@@ -4468,10 +3565,10 @@
       ],
       "capabilities": [
         "home",
-        "detail",
-        "play",
         "category",
-        "search"
+        "search",
+        "detail",
+        "play"
       ]
     },
     {
@@ -4554,25 +3651,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.kuaihuo",
-      "manifest": "v4/com.idj.ext.kuaihuo/com.idj.ext.kuaihuo.idjplugin",
-      "name": "HoHo",
-      "version": "1.0.18",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 HoHo 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "search",
-        "category",
-        "detail",
-        "play",
-        "home"
-      ]
-    },
-    {
       "id": "com.idj.ext.laosepzy",
       "manifest": "v4/com.idj.ext.laosepzy/com.idj.ext.laosepzy.idjplugin",
       "name": "老色P资源",
@@ -4611,51 +3689,13 @@
       ]
     },
     {
-      "id": "com.idj.ext.licefor",
-      "manifest": "v4/com.idj.ext.licefor/com.idj.ext.licefor.idjplugin",
-      "name": "深夜短剧",
-      "version": "1.0.25",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 深夜短剧 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.livehub",
-      "manifest": "v4/com.idj.ext.livehub/com.idj.ext.livehub.idjplugin",
+      "id": "com.idj.ext.xixizb",
+      "manifest": "v4/com.idj.ext.xixizb/com.idj.ext.xixizb.idjplugin",
       "name": "西西直播",
-      "version": "1.0.6",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 西西直播 改装。西西直播（xixizb.com）：体育赛事直播 / 录像聚合。正在直播、今日赛程、即将开赛、录像回放，NBA、CBA、英超、西甲、意甲、德甲、法甲、欧冠等主要联赛；球队 / 联赛搜索。取流走站方 API 直链（/play/lines），绕开网页嵌套播放器。 1.0.0：首版，Zaka 原版改写为 iDuanJu 格式",
+      "version": "1.0.8",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 西西直播（xixizb.com）：体育赛事直播 / 录像聚合。正在直播、今日赛程、即将开赛、录像回放，NBA、CBA、英超、西甲、意甲、德甲、法甲、欧冠等主要联赛；球队 / 联赛搜索。取流走站方 API 直链（/play/lines），绕开网页嵌套播放器。 1.0.0：首版，Zaka 原版改写为 iDuanJu 格式",
       "type": "video",
       "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "play",
-        "search",
-        "category",
-        "detail",
-        "home"
-      ]
-    },
-    {
-      "id": "com.idj.ext.madou",
-      "manifest": "v4/com.idj.ext.madou/com.idj.ext.madou.idjplugin",
-      "name": "麻豆社",
-      "version": "1.0.25",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 麻豆社国产传媒聚合。麻豆传媒/番外篇/导演系列、天美、星空无限、精东、果冻、蜜桃、皇家华人、大象、兔子先生、91制片厂、猫爪、PsychoPornTW；关键词搜索；取出 HLS 直链",
-      "type": "video",
-      "adult": true,
       "language": [
         "zh"
       ],
@@ -4687,25 +3727,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.maoyanzy",
-      "manifest": "v4/com.idj.ext.maoyanzy/com.idj.ext.maoyanzy.idjplugin",
-      "name": "果果短剧",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 果果短剧 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "play",
-        "home",
-        "search",
-        "detail",
-        "category"
-      ]
-    },
-    {
       "id": "com.idj.ext.md",
       "manifest": "v4/com.idj.ext.md/com.idj.ext.md.idjplugin",
       "name": "麻豆",
@@ -4722,84 +3743,6 @@
         "search",
         "detail",
         "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.memojav",
-      "manifest": "v4/com.idj.ext.memojav/com.idj.ext.memojav.idjplugin",
-      "name": "MemoJav",
-      "version": "1.0.15",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 MemoJav（memojav.org）。与原 py 一致的 8 个分类（New Videos/Best Videos/Actress/Studio/Series/Categories/Label/Director），HTML 解析列表与索引下钻，详情页取演员/片商/导演/年份/标签/剧照，播放走 get_video_info 签名接口现取 m3u8 直链。由内置 py 蜘蛛改写",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.missav",
-      "manifest": "v4/com.idj.ext.missav/com.idj.ext.missav.idjplugin",
-      "name": "MissAVt",
-      "version": "1.0.4",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 MissAVt 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh",
-        "ja"
-      ],
-      "capabilities": [
-        "search",
-        "detail",
-        "category",
-        "home",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.missavt",
-      "manifest": "v4/com.idj.ext.missavt/com.idj.ext.missavt.idjplugin",
-      "name": "MissAVt",
-      "version": "1.0.4",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 MissAVt (missavt.com)：最新/热门/中文字幕/无码流出/FC2/麻豆/AI短剧等 33 分类，搜索，HLS 播放（player3 接口 AES 解密取流）",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh",
-        "ja"
-      ],
-      "capabilities": [
-        "search",
-        "detail",
-        "category",
-        "home",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.mmsq",
-      "manifest": "v4/com.idj.ext.mmsq/com.idj.ext.mmsq.idjplugin",
-      "name": "MemoJav",
-      "version": "1.0.13",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 MemoJav 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "detail",
-        "play",
-        "category",
-        "search"
       ]
     },
     {
@@ -4841,25 +3784,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.mtav",
-      "manifest": "v4/com.idj.ext.mtav/com.idj.ext.mtav.idjplugin",
-      "name": "蜜桃视频",
-      "version": "1.0.4",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 蜜桃视频（mtav.art）。3 个分类（与原 py 完全一致：视频一区/视频二区/视频三区），HTML 列表/详情/搜索解析，详情页 var uul 提取 m3u8 直链播放。由内置 py 蜘蛛改写",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
       "id": "com.idj.ext.muzi",
       "manifest": "v4/com.idj.ext.muzi/com.idj.ext.muzi.idjplugin",
       "name": "母子视频",
@@ -4879,25 +3803,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.mythav",
-      "manifest": "v4/com.idj.ext.mythav/com.idj.ext.mythav.idjplugin",
-      "name": "MemoJav",
-      "version": "1.0.13",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 MemoJav 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "detail",
-        "play",
-        "category",
-        "search"
-      ]
-    },
-    {
       "id": "com.idj.ext.naixxzy",
       "manifest": "v4/com.idj.ext.naixxzy/com.idj.ext.naixxzy.idjplugin",
       "name": "奶香香资源",
@@ -4914,25 +3819,6 @@
         "search",
         "detail",
         "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.nbsjyy",
-      "manifest": "v4/com.idj.ext.nbsjyy/com.idj.ext.nbsjyy.idjplugin",
-      "name": "香蕉短剧",
-      "version": "1.0.16",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 香蕉短剧 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "play",
-        "detail",
-        "search",
-        "category"
       ]
     },
     {
@@ -4974,41 +3860,22 @@
       ]
     },
     {
-      "id": "com.idj.ext.nyku",
-      "manifest": "v4/com.idj.ext.nyku/com.idj.ext.nyku.idjplugin",
-      "name": "女优大全",
-      "version": "1.0.18",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 女优大全 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "detail",
-        "home",
-        "play",
-        "search",
-        "category"
-      ]
-    },
-    {
-      "id": "com.idj.ext.odselift",
-      "manifest": "v4/com.idj.ext.odselift/com.idj.ext.odselift.idjplugin",
+      "id": "com.idj.ext.pornhub",
+      "manifest": "v4/com.idj.ext.pornhub/com.idj.ext.pornhub.idjplugin",
       "name": "Pornhub",
-      "version": "1.0.15",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 Pornhub 改装",
+      "version": "1.0.17",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 Pornhub 官方站点。热榜/评分/评论/最长/本周热门、关键词搜索、HLS+MP4 取流",
       "type": "video",
       "adult": true,
       "language": [
         "en"
       ],
       "capabilities": [
-        "search",
-        "play",
         "home",
         "category",
-        "detail"
+        "search",
+        "detail",
+        "play"
       ]
     },
     {
@@ -5145,25 +4012,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.pornhub",
-      "manifest": "v4/com.idj.ext.pornhub/com.idj.ext.pornhub.idjplugin",
-      "name": "Pornhub",
-      "version": "1.0.17",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 Pornhub 官方站点。热榜/评分/评论/最长/本周热门、关键词搜索、HLS+MP4 取流",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "en"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
       "id": "com.idj.ext.porntube",
       "manifest": "v4/com.idj.ext.porntube/com.idj.ext.porntube.idjplugin",
       "name": "PornTube",
@@ -5221,45 +4069,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.qilinyingshi",
-      "manifest": "v4/com.idj.ext.qilinyingshi/com.idj.ext.qilinyingshi.idjplugin",
-      "name": "JAVDAY",
-      "version": "1.0.13",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 JAVDAY 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh",
-        "ja"
-      ],
-      "capabilities": [
-        "play",
-        "category",
-        "home",
-        "detail",
-        "search"
-      ]
-    },
-    {
-      "id": "com.idj.ext.qinav",
-      "manifest": "v4/com.idj.ext.qinav/com.idj.ext.qinav.idjplugin",
-      "name": "无码JAV",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 无码JAV 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "play",
-        "search",
-        "home",
-        "detail",
-        "category"
-      ]
-    },
-    {
       "id": "com.idj.ext.qingseduanju",
       "manifest": "v4/com.idj.ext.qingseduanju/com.idj.ext.qingseduanju.idjplugin",
       "name": "情色短剧",
@@ -5276,26 +4085,6 @@
         "category",
         "home",
         "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.qipaosp",
-      "manifest": "v4/com.idj.ext.qipaosp/com.idj.ext.qipaosp.idjplugin",
-      "name": "潮流AV",
-      "version": "1.3.20",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 潮流AV 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh",
-        "ja"
-      ],
-      "capabilities": [
-        "home",
-        "play",
-        "detail",
-        "category",
-        "search"
       ]
     },
     {
@@ -5318,25 +4107,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.qiyoushe",
-      "manifest": "v4/com.idj.ext.qiyoushe/com.idj.ext.qiyoushe.idjplugin",
-      "name": "好莱污",
-      "version": "1.1.5",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 妻友社 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "category",
-        "home",
-        "detail",
-        "play",
-        "search"
-      ]
-    },
-    {
       "id": "com.idj.ext.qmdj",
       "manifest": "v4/com.idj.ext.qmdj/com.idj.ext.qmdj.idjplugin",
       "name": "七猫短剧",
@@ -5352,25 +4122,6 @@
         "category",
         "search",
         "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.qqys01",
-      "manifest": "v4/com.idj.ext.qqys01/com.idj.ext.qqys01.idjplugin",
-      "name": "爱薇社区",
-      "version": "1.0.16",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 爱薇社区 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "search",
-        "detail",
-        "home",
-        "category",
         "play"
       ]
     },
@@ -5391,82 +4142,6 @@
         "search",
         "detail",
         "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.renqitouqing",
-      "manifest": "v4/com.idj.ext.renqitouqing/com.idj.ext.renqitouqing.idjplugin",
-      "name": "清纯人妻",
-      "version": "1.0.1",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 清纯人妻 改装。清纯人妻：24 分类成人视频，横幅推荐、分类分页、搜索，HLS 播放",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "detail",
-        "play",
-        "search"
-      ]
-    },
-    {
-      "id": "com.idj.ext.roshy",
-      "manifest": "v4/com.idj.ext.roshy/com.idj.ext.roshy.idjplugin",
-      "name": "AVTop10",
-      "version": "1.0.4",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 AVTop10 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "detail",
-        "home",
-        "category",
-        "search",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.rouav",
-      "manifest": "v4/com.idj.ext.rouav/com.idj.ext.rouav.idjplugin",
-      "name": "XVideos",
-      "version": "1.0.15",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 XVideos 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "en"
-      ],
-      "capabilities": [
-        "category",
-        "detail",
-        "home",
-        "play",
-        "search"
-      ]
-    },
-    {
-      "id": "com.idj.ext.rr520",
-      "manifest": "v4/com.idj.ext.rr520/com.idj.ext.rr520.idjplugin",
-      "name": "色花堂",
-      "version": "1.0.17",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 色花堂 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "search",
-        "play",
-        "category",
-        "home",
-        "detail"
       ]
     },
     {
@@ -5504,44 +4179,6 @@
         "category",
         "search",
         "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.setu",
-      "manifest": "v4/com.idj.ext.setu/com.idj.ext.setu.idjplugin",
-      "name": "Pornhub",
-      "version": "1.0.15",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 Pornhub 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "en"
-      ],
-      "capabilities": [
-        "search",
-        "play",
-        "home",
-        "category",
-        "detail"
-      ]
-    },
-    {
-      "id": "com.idj.ext.sexaix",
-      "manifest": "v4/com.idj.ext.sexaix/com.idj.ext.sexaix.idjplugin",
-      "name": "情色短剧",
-      "version": "1.1.2",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 情色短剧 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "search",
-        "detail",
-        "category",
-        "home",
         "play"
       ]
     },
@@ -5603,11 +4240,11 @@
       ]
     },
     {
-      "id": "com.idj.ext.sihu4hu",
-      "manifest": "v4/com.idj.ext.sihu4hu/com.idj.ext.sihu4hu.idjplugin",
+      "id": "com.idj.ext.xnxx",
+      "manifest": "v4/com.idj.ext.xnxx/com.idj.ext.xnxx.idjplugin",
       "name": "XNXX",
-      "version": "1.0.15",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 XNXX 改装",
+      "version": "1.0.17",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 XNXX 官方站点。月度榜、标签分类、关键词搜索、HLS+MP4 取流",
       "type": "video",
       "adult": true,
       "language": [
@@ -5615,18 +4252,18 @@
       ],
       "capabilities": [
         "home",
-        "search",
         "category",
-        "play",
-        "detail"
+        "search",
+        "detail",
+        "play"
       ]
     },
     {
-      "id": "com.idj.ext.souavzy",
-      "manifest": "v4/com.idj.ext.souavzy/com.idj.ext.souavzy.idjplugin",
+      "id": "com.idj.ext.taiav",
+      "manifest": "v4/com.idj.ext.taiav/com.idj.ext.taiav.idjplugin",
       "name": "TaiAV",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 TaiAV 改装",
+      "version": "1.0.16",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 TaiAV（taiav.com）。6 个分类（无码/有码/国产AV/网红主播/热门视频/随机，与原 py 一致），播放走 /api/getmovie 接口现取 m3u8，master 清单在 play 内预解析到子清单。由内置 py 蜘蛛改写",
       "type": "video",
       "adult": true,
       "language": [
@@ -5634,10 +4271,10 @@
       ],
       "capabilities": [
         "home",
-        "search",
         "category",
-        "play",
-        "detail"
+        "search",
+        "detail",
+        "play"
       ]
     },
     {
@@ -5717,22 +4354,22 @@
       ]
     },
     {
-      "id": "com.idj.ext.supjav",
-      "manifest": "v4/com.idj.ext.supjav/com.idj.ext.supjav.idjplugin",
+      "id": "com.idj.ext.topjav",
+      "manifest": "v4/com.idj.ext.topjav/com.idj.ext.topjav.idjplugin",
       "name": "TopJAV",
-      "version": "1.0.13",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 TopJAV 改装。TopJAV（topjav.tv）。16 个分类（与原 py 完全一致：人気/修正/無修正/モザイク破壊 + 12 个 genre），HTML 列表/详情/搜索解析，详情页 file: f载荷解码出 m3u8 直链播放。由内置 py 蜘蛛改写",
+      "version": "1.0.15",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 TopJAV（topjav.tv）。16 个分类（与原 py 完全一致：人気/修正/無修正/モザイク破壊 + 12 个 genre），HTML 列表/详情/搜索解析，详情页 file: f载荷解码出 m3u8 直链播放。由内置 py 蜘蛛改写",
       "type": "video",
       "adult": true,
       "language": [
         "zh"
       ],
       "capabilities": [
+        "home",
+        "category",
         "search",
         "detail",
-        "home",
-        "play",
-        "category"
+        "play"
       ]
     },
     {
@@ -5752,60 +4389,6 @@
         "search",
         "detail",
         "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.t8090kaifucom",
-      "manifest": "v4/com.idj.ext.t8090kaifucom/com.idj.ext.t8090kaifucom.idjplugin",
-      "name": "南瓜影视",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 南瓜影视 改装",
-      "type": "video",
-      "adult": false,
-      "capabilities": [
-        "search",
-        "play",
-        "detail",
-        "home",
-        "category"
-      ]
-    },
-    {
-      "id": "com.idj.ext.taiav",
-      "manifest": "v4/com.idj.ext.taiav/com.idj.ext.taiav.idjplugin",
-      "name": "TaiAV",
-      "version": "1.0.16",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 TaiAV（taiav.com）。6 个分类（无码/有码/国产AV/网红主播/热门视频/随机，与原 py 一致），播放走 /api/getmovie 接口现取 m3u8，master 清单在 play 内预解析到子清单。由内置 py 蜘蛛改写",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.tanhua91",
-      "manifest": "v4/com.idj.ext.tanhua91/com.idj.ext.tanhua91.idjplugin",
-      "name": "Pornhub",
-      "version": "1.0.15",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 色途 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "en"
-      ],
-      "capabilities": [
-        "search",
-        "play",
-        "home",
-        "category",
-        "detail"
       ]
     },
     {
@@ -5923,44 +4506,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.tokyomotion",
-      "manifest": "v4/com.idj.ext.tokyomotion/com.idj.ext.tokyomotion.idjplugin",
-      "name": "XVideos",
-      "version": "1.0.15",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 XVideos 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "en"
-      ],
-      "capabilities": [
-        "category",
-        "detail",
-        "home",
-        "play",
-        "search"
-      ]
-    },
-    {
-      "id": "com.idj.ext.topjav",
-      "manifest": "v4/com.idj.ext.topjav/com.idj.ext.topjav.idjplugin",
-      "name": "TopJAV",
-      "version": "1.0.15",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 TopJAV（topjav.tv）。16 个分类（与原 py 完全一致：人気/修正/無修正/モザイク破壊 + 12 个 genre），HTML 列表/详情/搜索解析，详情页 file: f载荷解码出 m3u8 直链播放。由内置 py 蜘蛛改写",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
       "id": "com.idj.ext.utube",
       "manifest": "v4/com.idj.ext.utube/com.idj.ext.utube.idjplugin",
       "name": "Utube",
@@ -5996,44 +4541,6 @@
         "search",
         "category",
         "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.vjav",
-      "manifest": "v4/com.idj.ext.vjav/com.idj.ext.vjav.idjplugin",
-      "name": "VJAV",
-      "version": "1.0.4",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 VJAV（vjav.com）。162 个分类，全走 JSON 接口，播放走 videofile.php 解码取 MP4 直链。由 CatVod 蜘蛛 vjav.py v2 改写。2026-11-24 复核",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.whos",
-      "manifest": "v4/com.idj.ext.whos/com.idj.ext.whos.idjplugin",
-      "name": "正妹AV",
-      "version": "1.0.4",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 Whos.tv 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "search",
-        "detail",
-        "play",
-        "home",
-        "category"
       ]
     },
     {
@@ -6091,25 +4598,6 @@
         "search",
         "detail",
         "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.xhongyan",
-      "manifest": "v4/com.idj.ext.xhongyan/com.idj.ext.xhongyan.idjplugin",
-      "name": "少妇短剧AV",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 少妇短剧AV 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "play",
-        "search",
-        "category",
-        "home",
-        "detail"
       ]
     },
     {
@@ -6246,25 +4734,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.xixizb",
-      "manifest": "v4/com.idj.ext.xixizb/com.idj.ext.xixizb.idjplugin",
-      "name": "西西直播",
-      "version": "1.0.8",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 西西直播（xixizb.com）：体育赛事直播 / 录像聚合。正在直播、今日赛程、即将开赛、录像回放，NBA、CBA、英超、西甲、意甲、德甲、法甲、欧冠等主要联赛；球队 / 联赛搜索。取流走站方 API 直链（/play/lines），绕开网页嵌套播放器。 1.0.0：首版，Zaka 原版改写为 iDuanJu 格式",
-      "type": "video",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
       "id": "com.idj.ext.xj",
       "manifest": "v4/com.idj.ext.xj/com.idj.ext.xj.idjplugin",
       "name": "香蕉视频",
@@ -6281,82 +4750,6 @@
         "search",
         "detail",
         "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.xnxx",
-      "manifest": "v4/com.idj.ext.xnxx/com.idj.ext.xnxx.idjplugin",
-      "name": "XNXX",
-      "version": "1.0.17",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 XNXX 官方站点。月度榜、标签分类、关键词搜索、HLS+MP4 取流",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "en"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.xojav",
-      "manifest": "v4/com.idj.ext.xojav/com.idj.ext.xojav.idjplugin",
-      "name": "JAV777",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 JAV777 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "search",
-        "category",
-        "play",
-        "detail",
-        "home"
-      ]
-    },
-    {
-      "id": "com.idj.ext.xvideos",
-      "manifest": "v4/com.idj.ext.xvideos/com.idj.ext.xvideos.idjplugin",
-      "name": "XVideos",
-      "version": "1.0.17",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 XVideos 官方站点。支持热榜/最新/本周热门/评分、关键词搜索、HLS+MP4 取流",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "en"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.yaguo",
-      "manifest": "v4/com.idj.ext.yaguo/com.idj.ext.yaguo.idjplugin",
-      "name": "星芽",
-      "version": "1.0.3",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 星芽 改装",
-      "type": "video",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "play",
-        "category",
-        "home",
-        "search",
-        "detail"
       ]
     },
     {
@@ -6398,26 +4791,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.yeguo",
-      "manifest": "v4/com.idj.ext.yeguo/com.idj.ext.yeguo.idjplugin",
-      "name": "野果",
-      "version": "1.2.25",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 野果短剧(yeguodj 系列):主题/设定/背景/时间/推荐筛选,关键词搜索;接口响应自带加密,插件内解开直取 m3u8。列表与详情封面走宿主原生 AES 解密，不再逐条补全；弹幕已接官方接口；分集编号改为纯数字传输,兼容宿主截断/改写,播放多路自校准(映射表→剧号/集号→分集重拉→剧名找回),失败直说原因",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play",
-        "danmaku"
-      ]
-    },
-    {
       "id": "com.idj.ext.yesheai",
       "manifest": "v4/com.idj.ext.yesheai/com.idj.ext.yesheai.idjplugin",
       "name": "夜社短剧",
@@ -6437,25 +4810,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.yesporn",
-      "manifest": "v4/com.idj.ext.yesporn/com.idj.ext.yesporn.idjplugin",
-      "name": "Pornhub",
-      "version": "1.0.15",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 Pornhub 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "en"
-      ],
-      "capabilities": [
-        "search",
-        "play",
-        "home",
-        "category",
-        "detail"
-      ]
-    },
-    {
       "id": "com.idj.ext.yinghuazy",
       "manifest": "v4/com.idj.ext.yinghuazy/com.idj.ext.yinghuazy.idjplugin",
       "name": "樱花资源",
@@ -6472,64 +4826,6 @@
         "search",
         "detail",
         "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.yiren",
-      "manifest": "v4/com.idj.ext.yiren/com.idj.ext.yiren.idjplugin",
-      "name": "麻豆社",
-      "version": "1.0.23",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 麻豆社 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "category",
-        "home",
-        "detail",
-        "search",
-        "play"
-      ]
-    },
-    {
-      "id": "com.idj.ext.youzidj",
-      "manifest": "v4/com.idj.ext.youzidj/com.idj.ext.youzidj.idjplugin",
-      "name": "爱果短剧",
-      "version": "1.0.25",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 柚子短剧 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "detail",
-        "search",
-        "play",
-        "category",
-        "accountProfile",
-        "home"
-      ]
-    },
-    {
-      "id": "com.idj.ext.yuanlibzy",
-      "manifest": "v4/com.idj.ext.yuanlibzy/com.idj.ext.yuanlibzy.idjplugin",
-      "name": "云播短剧",
-      "version": "1.0.6",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 云播短剧 改装",
-      "type": "video",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "search",
-        "play",
-        "home",
-        "category",
-        "detail"
       ]
     },
     {
@@ -6876,25 +5172,6 @@
       ]
     },
     {
-      "id": "com.iduanju.hp.hentaihaven",
-      "manifest": "v4/com.iduanju.hp.hentaihaven/com.iduanju.hp.hentaihaven.idjplugin",
-      "name": "AV研究院",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 AV研究院 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "play",
-        "category",
-        "detail",
-        "search"
-      ]
-    },
-    {
       "id": "com.iduanju.hp.huangdou",
       "manifest": "v4/com.iduanju.hp.huangdou/com.iduanju.hp.huangdou.idjplugin",
       "name": "黄豆短剧",
@@ -6911,63 +5188,6 @@
         "search",
         "detail",
         "play"
-      ]
-    },
-    {
-      "id": "com.iduanju.hp.iwara",
-      "manifest": "v4/com.iduanju.hp.iwara/com.iduanju.hp.iwara.idjplugin",
-      "name": "XNXX",
-      "version": "1.0.15",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 XNXX 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "en"
-      ],
-      "capabilities": [
-        "home",
-        "search",
-        "category",
-        "play",
-        "detail"
-      ]
-    },
-    {
-      "id": "com.iduanju.hp.ixxx",
-      "manifest": "v4/com.iduanju.hp.ixxx/com.iduanju.hp.ixxx.idjplugin",
-      "name": "Eporner",
-      "version": "1.0.15",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 Eporner 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "en"
-      ],
-      "capabilities": [
-        "search",
-        "play",
-        "category",
-        "home",
-        "detail"
-      ]
-    },
-    {
-      "id": "com.iduanju.hp.koreanbj-recording",
-      "manifest": "v4/com.iduanju.hp.koreanbj-recording/com.iduanju.hp.koreanbj-recording.idjplugin",
-      "name": "外卖媛AV",
-      "version": "1.0.13",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 外卖媛AV 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "play",
-        "category",
-        "detail",
-        "home",
-        "search"
       ]
     },
     {
@@ -7104,11 +5324,11 @@
       ]
     },
     {
-      "id": "com.iduanju.hp.rouvideo-drama",
-      "manifest": "v4/com.iduanju.hp.rouvideo-drama/com.iduanju.hp.rouvideo-drama.idjplugin",
+      "id": "com.idj.hope.lvguo",
+      "manifest": "v4/com.idj.hope.lvguo/com.idj.hope.lvguo.idjplugin",
       "name": "绿果短剧",
-      "version": "1.0.3",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 绿果短剧 改装",
+      "version": "1.0.400",
+      "description": "",
       "type": "shortdrama",
       "adult": true,
       "language": [
@@ -7116,48 +5336,12 @@
       ],
       "capabilities": [
         "home",
-        "play",
-        "detail",
+        "category",
         "search",
-        "category"
-      ]
-    },
-    {
-      "id": "com.iduanju.hp.rouvideo",
-      "manifest": "v4/com.iduanju.hp.rouvideo/com.iduanju.hp.rouvideo.idjplugin",
-      "name": "糖心Vlog",
-      "version": "1.0.15",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 糖心Vlog 改装。糖心Vlog：成人影片库（1749 部、91 位博主）；列表/分类/搜索走站内搜索索引 /search-index.json（最新在前，标签过滤、客户端分页 24 条/页）；新增「博主」分类（按片数排 91 位博主卡，点进看该博主全部视频）；详情 /videos/{16位hex}/，播放取 <video data-src> 的 t.5gcdn.xyz m3u8（AES-128 HLS，带视频页 R",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
         "detail",
         "play",
-        "home",
-        "category",
-        "search"
-      ]
-    },
-    {
-      "id": "com.iduanju.hp.rule34video",
-      "manifest": "v4/com.iduanju.hp.rule34video/com.iduanju.hp.rule34video.idjplugin",
-      "name": "Eporner",
-      "version": "1.0.15",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 Eporner 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "en"
-      ],
-      "capabilities": [
-        "search",
-        "play",
-        "category",
-        "home",
-        "detail"
+        "suggestions",
+        "filterPanel"
       ]
     },
     {
@@ -7177,25 +5361,6 @@
         "search",
         "detail",
         "play"
-      ]
-    },
-    {
-      "id": "com.iduanju.hp.spankbang",
-      "manifest": "v4/com.iduanju.hp.spankbang/com.iduanju.hp.spankbang.idjplugin",
-      "name": "XNXX",
-      "version": "1.0.15",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 XNXX 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "en"
-      ],
-      "capabilities": [
-        "home",
-        "search",
-        "category",
-        "play",
-        "detail"
       ]
     },
     {
@@ -7232,24 +5397,6 @@
         "home",
         "category",
         "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.iduanju.hp.tikporn",
-      "manifest": "v4/com.iduanju.hp.tikporn/com.iduanju.hp.tikporn.idjplugin",
-      "name": "抖阴视频",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 抖阴视频 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
         "detail",
         "play"
       ]
@@ -7328,25 +5475,6 @@
         "search",
         "detail",
         "pages"
-      ]
-    },
-    {
-      "id": "com.iduanju.huangguo",
-      "manifest": "v4/com.iduanju.huangguo/com.iduanju.huangguo.idjplugin",
-      "name": "黄果短剧",
-      "version": "1.1.27",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 黄果 AI 短剧：AI 站 + 视频站 + App 源三路子源，含成人内容，请确认已满 18 岁",
-      "type": "shortdrama",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
       ]
     },
     {
@@ -7510,44 +5638,6 @@
       ]
     },
     {
-      "id": "com.iduanju.video.kanju.adult",
-      "manifest": "v4/com.iduanju.video.kanju.adult/com.iduanju.video.kanju.adult.idjplugin",
-      "name": "清纯富婆",
-      "version": "1.0.1",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 清纯富婆 改装。清纯富婆：15 分类成人视频，横幅推荐、分类分页、搜索，HLS 播放",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "play",
-        "home",
-        "search",
-        "category",
-        "detail"
-      ]
-    },
-    {
-      "id": "com.iduanju.video.kanju",
-      "manifest": "v4/com.iduanju.video.kanju/com.iduanju.video.kanju.idjplugin",
-      "name": "2026短剧",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 2026短剧 改装",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "search",
-        "category",
-        "play",
-        "detail",
-        "home"
-      ]
-    },
-    {
       "id": "com.iduanju.video.thdh",
       "manifest": "v4/com.iduanju.video.thdh/com.iduanju.video.thdh.idjplugin",
       "name": "探花视频",
@@ -7598,25 +5688,6 @@
       ]
     },
     {
-      "id": "com.pojiaai.duanjujui",
-      "manifest": "v4/com.pojiaai.duanjujui/com.pojiaai.duanjujui.idjplugin",
-      "name": "星芽",
-      "version": "1.0.3",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 星芽 改装。星芽短剧：剧场列表分页、关键词搜索、详情选集，播放为带签名 MP4 直链（游客登录自动换 token）",
-      "type": "video",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "play",
-        "category",
-        "home",
-        "search",
-        "detail"
-      ]
-    },
-    {
       "id": "com.pojiaai.duanjutv",
       "manifest": "v4/com.pojiaai.duanjutv/com.pojiaai.duanjutv.idjplugin",
       "name": "短剧TV",
@@ -7632,41 +5703,6 @@
         "category",
         "search",
         "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.pojiaai.subvod",
-      "manifest": "v4/com.pojiaai.subvod/com.pojiaai.subvod.idjplugin",
-      "name": "南瓜影视",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 南瓜影视 改装",
-      "type": "video",
-      "adult": false,
-      "capabilities": [
-        "search",
-        "play",
-        "detail",
-        "home",
-        "category"
-      ]
-    },
-    {
-      "id": "com.shaohuo.mangguo",
-      "manifest": "v4/com.shaohuo.mangguo/com.shaohuo.mangguo.idjplugin",
-      "name": "情色短剧",
-      "version": "1.1.2",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 情色短剧 改装。多源融合短剧频道：JAVDAY情色短剧 + 黄火短剧 + 荔枝短剧 + 黄果短剧，按来源分分类标签，跨源搜索，封面本地解密。含成人内容，请确认已满 18 岁",
-      "type": "video",
-      "adult": true,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "search",
-        "detail",
-        "category",
-        "home",
         "play"
       ]
     },
@@ -8000,25 +6036,6 @@
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 jxw888.cn：电影 / 连续剧 / 综艺 / 动漫 / 短剧，保留原版弹幕，播放直取 m3u8",
       "type": "video",
       "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
-      ]
-    },
-    {
-      "id": "com.zjuhe.video.xingba",
-      "manifest": "v4/com.zjuhe.video.xingba/com.zjuhe.video.xingba.idjplugin",
-      "name": "杏吧资源",
-      "version": "1.0.2",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 杏吧资源站：13 万条片源，日韩无码、国产主播、自拍偷拍、中文字幕、探花黑料等 20 多区，接口直给 m3u8，短剧多集自动成线路",
-      "type": "video",
-      "adult": true,
       "language": [
         "zh"
       ],
@@ -8400,27 +6417,6 @@
       "description": "",
       "type": "video",
       "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play",
-        "suggestions",
-        "filterPanel"
-      ]
-    },
-    {
-      "id": "com.idj.hope.lvguo",
-      "manifest": "v4/com.idj.hope.lvguo/com.idj.hope.lvguo.idjplugin",
-      "name": "绿果短剧",
-      "version": "1.0.400",
-      "description": "",
-      "type": "shortdrama",
-      "adult": true,
       "language": [
         "zh"
       ],

@@ -23,6 +23,43 @@
       ]
     },
     {
+      "id": "com.idj.ext.duoduo",
+      "manifest": "v4/com.idj.ext.duoduo/com.idj.ext.duoduo.idjplugin",
+      "name": "短剧巴士",
+      "version": "1.0.14",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 短剧巴士 改装",
+      "type": "video",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "detail",
+        "category",
+        "play",
+        "home",
+        "search"
+      ]
+    },
+    {
+      "id": "com.idj.ext.aidj",
+      "manifest": "v4/com.idj.ext.aidj/com.idj.ext.aidj.idjplugin",
+      "name": "多读短剧",
+      "version": "1.0.14",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 多读短剧 改装",
+      "type": "video",
+      "adult": false,
+      "language": [
+        "zh"
+      ],
+      "capabilities": [
+        "home",
+        "detail",
+        "play",
+        "category"
+      ]
+    },
+    {
       "id": "com.idj.bundled.hanxiaoquan",
       "manifest": "v4/com.idj.bundled.hanxiaoquan/com.idj.bundled.hanxiaoquan.idjplugin",
       "name": "韩小圈",
@@ -92,6 +129,22 @@
       ]
     },
     {
+      "id": "com.idj.ext.ddys",
+      "manifest": "v4/com.idj.ext.ddys/com.idj.ext.ddys.idjplugin",
+      "name": "南瓜影视",
+      "version": "1.0.14",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 南瓜影视 改装",
+      "type": "video",
+      "adult": false,
+      "capabilities": [
+        "search",
+        "play",
+        "detail",
+        "home",
+        "category"
+      ]
+    },
+    {
       "id": "com.idj.bundled.weiguan",
       "manifest": "v4/com.idj.bundled.weiguan/com.idj.bundled.weiguan.idjplugin",
       "name": "围观短剧",
@@ -149,24 +202,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.aidj",
-      "manifest": "v4/com.idj.ext.aidj/com.idj.ext.aidj.idjplugin",
-      "name": "多读短剧",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 多读短剧 改装",
-      "type": "video",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "detail",
-        "play",
-        "category"
-      ]
-    },
-    {
       "id": "com.idj.ext.anet88",
       "manifest": "v4/com.idj.ext.anet88/com.idj.ext.anet88.idjplugin",
       "name": "咕咚影院",
@@ -205,22 +240,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.ddys",
-      "manifest": "v4/com.idj.ext.ddys/com.idj.ext.ddys.idjplugin",
-      "name": "南瓜影视",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 南瓜影视 改装",
-      "type": "video",
-      "adult": false,
-      "capabilities": [
-        "search",
-        "play",
-        "detail",
-        "home",
-        "category"
-      ]
-    },
-    {
       "id": "com.idj.ext.dengtayouqi",
       "manifest": "v4/com.idj.ext.dengtayouqi/com.idj.ext.dengtayouqi.idjplugin",
       "name": "dengtayouqi",
@@ -256,25 +275,6 @@
         "category",
         "detail",
         "home"
-      ]
-    },
-    {
-      "id": "com.idj.ext.duoduo",
-      "manifest": "v4/com.idj.ext.duoduo/com.idj.ext.duoduo.idjplugin",
-      "name": "短剧巴士",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 短剧巴士 改装",
-      "type": "video",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "detail",
-        "category",
-        "play",
-        "home",
-        "search"
       ]
     },
     {
@@ -1980,5 +1980,5 @@
       ]
     }
   ],
-  "_note": "只含经人工/关键词+域名复核的非成人插件（100 个，同名去重后）"
+  "_note": "只含经复核的非成人插件（100 个，同名去重后）"
 }
