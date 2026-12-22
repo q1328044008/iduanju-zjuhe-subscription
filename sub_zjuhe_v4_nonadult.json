@@ -1,6 +1,6 @@
 {
   "name": "插件订阅源 · 非 18+",
-  "_count": 223,
+  "_count": 217,
   "plugins": [
     {
       "id": "com.eric.idj.4kvm",
@@ -156,25 +156,6 @@
       ]
     },
     {
-      "id": "com.idj.bundled.footballlive",
-      "manifest": "v4/com.idj.bundled.footballlive/com.idj.bundled.footballlive.idjplugin",
-      "name": "9580看球",
-      "version": "1.0.6",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 9580看球 改装。9580看球网（9580.cc）：足球/篮球直播。热门/足球/篮球三分类，一场比赛一部作品，直播线路为选集",
-      "type": "video",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "category",
-        "play",
-        "home",
-        "search",
-        "detail"
-      ]
-    },
-    {
       "id": "com.idj.bundled.hanxiaoquan",
       "manifest": "v4/com.idj.bundled.hanxiaoquan/com.idj.bundled.hanxiaoquan.idjplugin",
       "name": "韩小圈",
@@ -317,25 +298,6 @@
         "home",
         "detail",
         "category"
-      ]
-    },
-    {
-      "id": "com.idj.bundled.kafeizhibo",
-      "manifest": "v4/com.idj.bundled.kafeizhibo/com.idj.bundled.kafeizhibo.idjplugin",
-      "name": "咖啡体育",
-      "version": "1.0.22",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 体育赛事直播+录像回放（足球/篮球/NBA），直播与录像都是一条信号一条线路（原声在前），录像含 NBA 分类；修复录像线路取流 403（分片地址不带 Referer）",
-      "type": "video",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "home",
-        "category",
-        "search",
-        "detail",
-        "play"
       ]
     },
     {
@@ -1683,25 +1645,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.kanqiu9580",
-      "manifest": "v4/com.idj.ext.kanqiu9580/com.idj.ext.kanqiu9580.idjplugin",
-      "name": "9580看球",
-      "version": "1.0.6",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 9580看球网（9580.cc）：足球/篮球直播。热门/足球/篮球三分类，一场比赛一部作品，直播线路为选集",
-      "type": "video",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "category",
-        "play",
-        "home",
-        "search",
-        "detail"
-      ]
-    },
-    {
       "id": "com.idj.ext.kuaichezy",
       "manifest": "v4/com.idj.ext.kuaichezy/com.idj.ext.kuaichezy.idjplugin",
       "name": "快车资源网",
@@ -2181,22 +2124,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.sc123jf",
-      "manifest": "v4/com.idj.ext.sc123jf/com.idj.ext.sc123jf.idjplugin",
-      "name": "南瓜影视",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 南瓜影视 改装",
-      "type": "video",
-      "adult": false,
-      "capabilities": [
-        "search",
-        "play",
-        "detail",
-        "home",
-        "category"
-      ]
-    },
-    {
       "id": "com.idj.ext.setu",
       "manifest": "v4/com.idj.ext.setu/com.idj.ext.setu.idjplugin",
       "name": "Pornhub",
@@ -2631,22 +2558,6 @@
       ]
     },
     {
-      "id": "com.idj.ext.youtube",
-      "manifest": "v4/com.idj.ext.youtube/com.idj.ext.youtube.idjplugin",
-      "name": "南瓜影视",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 南瓜影视 改装",
-      "type": "video",
-      "adult": false,
-      "capabilities": [
-        "search",
-        "play",
-        "detail",
-        "home",
-        "category"
-      ]
-    },
-    {
       "id": "com.idj.ext.youzidj",
       "manifest": "v4/com.idj.ext.youzidj/com.idj.ext.youzidj.idjplugin",
       "name": "爱果短剧",
@@ -2682,25 +2593,6 @@
         "play",
         "home",
         "category",
-        "detail"
-      ]
-    },
-    {
-      "id": "com.idj.ext.zhizhuzhibo",
-      "manifest": "v4/com.idj.ext.zhizhuzhibo/com.idj.ext.zhizhuzhibo.idjplugin",
-      "name": "咖啡体育",
-      "version": "1.0.20",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 咖啡体育 改装。体育赛事直播+录像回放（足球/篮球/NBA），直播与录像都是一条信号一条线路（原声在前），录像含 NBA 分类；修复录像线路取流 403（分片地址不带 Referer）",
-      "type": "video",
-      "adult": false,
-      "language": [
-        "zh"
-      ],
-      "capabilities": [
-        "category",
-        "play",
-        "home",
-        "search",
         "detail"
       ]
     },
@@ -4308,5 +4200,5 @@
       ]
     }
   ],
-  "_note": "从 sub_zjuhe_v4.json 筛选 adult=false 的插件（223 个）"
+  "_note": "从 sub_zjuhe_v4.json 筛选 adult=false 的插件（217 个）"
 }
