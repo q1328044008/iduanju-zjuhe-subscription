@@ -46,7 +46,7 @@
       "version": "1.0.17",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 321AV：日本 AV 在线看；最新/热门/有码/无码/中文字幕，搜索，HLS播放",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -103,7 +103,7 @@
       "version": "1.0.5",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 av6k 改装。av6k（av6k.com 跳 av6kx.com）：最新/日韓有碼/日韓無碼/中文字幕/國產AV/FC2/自拍偷拍/歐美無碼/成人動漫 9 分类，搜索，详情 data-hls-src 直链 m3u8 播放。播放域名按年代杂（cdn2020 等已白名单），老片源站可能已失效。 Z聚合",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -141,7 +141,7 @@
       "version": "1.0.13",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 AV Today 改装。AV Today（avtoday.io）。16 个分类与原 py 1:1 对应，播放页现取 mp4 直链播放。由内置 py 蜘蛛改写",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -160,7 +160,7 @@
       "version": "1.0.4",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 AVTop10 改装。AVTop10（avtop10.com）：最近更新/新作上市/中文字幕/無碼流出/国产AV/成人动漫/熱門榜/FC2/VR/AV解说 12 分类，搜索，详情 packer 解包 surrit m3u8 经站方 pl3 代理播放",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -198,7 +198,7 @@
       "version": "1.0.1",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 CableAV 改装。CableAV（cableav.men）：精选国产AV，最近更新/探花/国内片商/自拍流出/网红直播/OnlyFans/AV大全（日本有码/无码/中文字幕/无码破解/精选）12 分类，搜索，站内 m3u8 播放",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -217,7 +217,7 @@
       "version": "1.0.21",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 海角乱伦：MacCMS 成人影片库；首页 /vod/ 60 条（分页重叠，home 只取第 1 页）；分类 /vodtype/{id}/ 20 条/页；详情 /voddetail/{id}/ 单集；播放页 var player_data 的 m3u8，play直接返回 CF 清单代理地址（Worker 在服务端取 master→变体→绝对化，手机不再做慢请求，流 host 轮换也不怕）。搜索 /vodsearch/-------------.html?wd=",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -236,7 +236,7 @@
       "version": "1.0.17",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 色花堂 改装。色花堂：国产自拍、麻豆传媒与黑料吃瓜，每日更新",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -405,7 +405,7 @@
       "version": "1.0.16",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 黑料不打烊 改装。黑料不打烊（hl365.com）。分类与站点导航 1:1 共 23 类（今日看料/优选投放/每日大赛/AI短剧/每日热瓜/黑料大事/热门吃瓜/反差女神/学院热瓜/网红吃瓜/撸友看片/海角乱伦/黑料杂谈/探花大全/网黄专辑/明星吃瓜/av解说/原创投稿/性爱技巧/偷拍盗摄/官场秘闻/禁播动漫/PMV混剪）。Typecho 博客 HTML 解析列表，详情页 DPlayer 配置直取 m3u8（含加密地",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -493,7 +493,7 @@
       "version": "1.0.24",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 黄瓜短剧：只走官方主站 hgdju.com 现行 JSON API（/api/home、/api/videos、/api/videos/{id}、/api/search、/api/videos/{id}/play?ep={n}），不再走加密 API，不再用 zaka 重托管；封面走站内 share/cover 明文图；播放取 hls.ohjzmm.cn 的 m3u8（分片/key 在 tx.doudou520.online、ts.zhixunkeji.xyz、mts.hhjd.mobi 轮换，带 auth_key 时间戳；streams 带播放页 Referer）。 v1.0.7：按 Eric 思路重写——官方主站直连，删加密 API 与 zaka 封面托管；分类改为本站现行三条线（黄瓜原创/短剧/漫剧）+推荐/最新；旧 slug id 不再可用，新 id 全是数字",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -512,7 +512,7 @@
       "version": "1.0.17",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 黄火短剧：AI 成人短剧/漫剧/成人视频，列表/分类/搜索/选集，播放走站内 HLS 直链",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -585,7 +585,7 @@
       "version": "1.0.14",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 无码JAV 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -661,7 +661,7 @@
       "version": "1.0.16",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 恐龙短剧 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -775,7 +775,7 @@
       "version": "1.0.10",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 51吃瓜 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -794,7 +794,7 @@
       "version": "1.0.19",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 亚洲素人（PPP.Porn）：精选亚洲素人成人影片；详情 /v/{6位码}/，播放页内嵌 var stream 直链（*.ppp.porn 或 *.cdnlab.live 的 m3u8，带到期时间戳）",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -813,7 +813,7 @@
       "version": "1.1.5",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 好莱污 改装。好莱污影院（boutiquefire.xyz）：国产视频/中文字幕，最新/最热/高分六分类，站点搜索关闭，插件搜索为关键词过滤近似搜索",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -889,7 +889,7 @@
       "version": "1.0.4",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 熟女汇 改装。熟女汇：55 分类成人视频，横幅推荐、分类分页、搜索，HLS 播放",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -1043,7 +1043,7 @@
       "version": "1.0.4",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 正妹AV 改装。正妹AV（goodav17.com）：最新上架+VR+本土自拍+52个类型分类，列表/搜索/详情走站页HTML解析；播放走ggjav嵌入页base64解码取video-N.ggjav.com的HLS（mp4/index.m3u8），本土走porn87嵌入页HLS，老片走youjizz签名mp4，VR为直连mp4。封面走CF Worker代理（cdn-1.ggjav.com/vr.goodav17.",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -1194,7 +1194,7 @@
       "version": "1.2.23",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 野果 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -1251,7 +1251,7 @@
       "version": "1.0.25",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 911爆料 改装。911爆料：首页、今日大瓜、正文图文与多视频卡片、搜索和 HLS 播放。1.0.11：白名单加 bet.qwebomxb.cc、bet.ygyjuuw.cc 两条新线路。1.0.12：白名单加 bet.kjnstvab.cc 新线路",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "capabilities": [
         "search",
         "home",
@@ -1286,7 +1286,7 @@
       "version": "1.0.25",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 爱果短剧 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -1363,7 +1363,7 @@
       "version": "1.0.3",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 国产聚合 改装。国产聚合：32个国产平台分类（麻豆传媒/91制片厂/天美传媒/糖心Vlog/蜜桃传媒/精东影业/星空传媒/皇家华人/杏吧原创/海角社区/成人头条/乌鸦传媒/mini传媒/大象传媒/91视频/性视界/兔子先生/玩偶姐姐/果冻传媒/葫芦影业/SA传媒/扣扣传媒/爱豆传媒/香蕉传媒/红斯灯影像/乌托邦传媒/爱神传媒/抖阴视频/SWAG/黑料不打烊/51吃瓜/其他传媒），点进平台全是该平台旗下视频，多源合",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -1382,7 +1382,7 @@
       "version": "1.0.18",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh",
         "ja"
@@ -1402,7 +1402,7 @@
       "version": "1.0.14",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 JAV777 改装。JAV777（www.jav777.xyz，WordPress HTML 站，Cloudflare 仅 CDN 缓存、无挑战盾）。分类与内置 jar 蜘蛛 ZakaJav777Amns 1:1 共 16 个：最新上架+中文字幕分类+14 个厂商 tag（STARS/MIAA/MIDV/NACR/PRED/FSDSS/ADN/CAWD/IPZZ/ALDN/DASD/MIDE/ABP/JUFE）；列表",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -1421,7 +1421,7 @@
       "version": "1.0.17",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 321AV 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -1440,7 +1440,7 @@
       "version": "1.0.5",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 av6k 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -1478,7 +1478,7 @@
       "version": "1.0.3",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 5LXTV (5lxtv.com)：最新/排行/AI短剧/中文字幕/无码破解/国产/FC2 等 19 分类，搜索，HLS 播放（签名清单，AES 分片）",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -1554,7 +1554,7 @@
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 XVideos 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "en"
       ],
@@ -1746,7 +1746,7 @@
       "version": "1.0.25",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -1823,7 +1823,7 @@
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 XVideos 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "en"
       ],
@@ -1880,7 +1880,7 @@
       "version": "1.0.1",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 清纯富婆 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -1956,7 +1956,7 @@
       "version": "1.0.5",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 av6k（av6k.com 跳 av6kx.com）：最新/日韓有碼/日韓無碼/中文字幕/國產AV/FC2/自拍偷拍/歐美無碼/成人動漫 9 分类，搜索，详情 data-hls-src 直链 m3u8 播放。播放域名按年代杂（cdn2020 等已白名单），老片源站可能已失效",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -1994,7 +1994,7 @@
       "version": "1.0.4",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 AVDB 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -2013,7 +2013,7 @@
       "version": "1.0.14",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 AV大平台 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -2032,7 +2032,7 @@
       "version": "1.0.14",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 AV大平台 改装。AV大平台（porndav.com，蜘蛛 Zaka9SexAmns 1:1 改写）。分类照蜘蛛：首页 /video/type/ 动态抽取（现行 5 类：中文/無碼/歐美/國產/AI短劇），不足 3 个回退蜘蛛硬编码 15 类，末尾附下载日榜。列表/详情/搜索 HTML 直解，封面 image.porndav.com。正片需站方登入購買（購買單隻付费墙，不绕），插件只给站方对匿名访客免费下发的約 9",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -2070,7 +2070,7 @@
       "version": "1.0.4",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 AVTop10（avtop10.com）：最近更新/新作上市/中文字幕/無碼流出/国产AV/成人动漫/熱門榜/FC2/VR/AV解说 12 分类，搜索，详情 packer 解包 surrit m3u8 经站方 pl3 代理播放",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -2108,7 +2108,7 @@
       "version": "1.0.13",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 AV Today 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -2146,7 +2146,7 @@
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 蜜桃视频 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -2165,7 +2165,7 @@
       "version": "1.0.1",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 CableAV（cableav.men）：精选国产AV，最近更新/探花/国内片商/自拍流出/网红直播/OnlyFans/AV大全（日本有码/无码/中文字幕/无码破解/精选）12 分类，搜索，站内 m3u8 播放",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -2184,7 +2184,7 @@
       "version": "1.0.17",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 草榴社区 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -2318,7 +2318,7 @@
       "version": "1.0.1",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 小黄书视频 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -2337,7 +2337,7 @@
       "version": "1.0.23",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 麻豆社 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -2451,7 +2451,7 @@
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 大哥视频（dage8741.one 新站 SSR，35 个视频分类，播放真 m3u8",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -2562,7 +2562,7 @@
       "version": "1.0.14",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 AV研究院 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -2657,7 +2657,7 @@
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 INSAV 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -2791,7 +2791,7 @@
       "version": "1.0.18",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 JAVHD 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -2962,7 +2962,7 @@
       "version": "1.0.4",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 正妹AV（goodav17.com）：最新上架+VR+本土自拍+52个类型分类，列表/搜索/详情走站页HTML解析；播放走ggjav嵌入页base64解码取video-N.ggjav.com的HLS（mp4/index.m3u8），本土走porn87嵌入页HLS，老片走youjizz签名mp4，VR为直连mp4。封面走CF Worker代理（cdn-1.ggjav.com/vr.goodav17.com直连被断）",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -3057,7 +3057,7 @@
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 Eporner 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "en"
       ],
@@ -3111,7 +3111,7 @@
       "version": "1.1.5",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 好莱污影院（boutiquefire.xyz）：国产视频/中文字幕，最新/最热/高分六分类，站点搜索关闭，插件搜索为关键词过滤近似搜索",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -3225,7 +3225,7 @@
       "version": "1.0.16",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 黑桃短剧 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -3453,7 +3453,7 @@
       "version": "1.0.21",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 海角乱伦 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -3586,7 +3586,7 @@
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 XVideos 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "en"
       ],
@@ -3605,7 +3605,7 @@
       "version": "1.0.14",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 无码JAV 改装。无码JAV（www.jav380.com）。30 个分类与原 jar 蜘蛛 ZakaJav380Amns 的 CATS 表 1:1 对应（最新/无修正/修正/海外 + 26 个标签），列表/搜索走 WordPress HTML 卡片解析，详情页取 player iframe，play 经播放页 get3G.php 移位解码现取 m3u8/mp4 直链（master 清单在 play 内预解析）。由",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -3757,7 +3757,7 @@
       "version": "1.0.1",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 清纯人妻 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -3776,7 +3776,7 @@
       "version": "1.0.13",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 AV Today 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -3890,7 +3890,7 @@
       "version": "1.0.4",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 MissAVt 改装。MissAVt (missavt.com)：最新/热门/中文字幕/无码流出/FC2/麻豆/AI短剧等 33 分类，搜索，HLS 播放（player3 接口 AES 解密取流）",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh",
         "ja"
@@ -4101,7 +4101,7 @@
       "version": "1.0.18",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 女优大全 改装。女优大全（javmenu.com）。39 个分类与原 py 蜘蛛 CATS 1:1 对应（含重复项与语言入口），列表/搜索走站内 HTML 卡片解析，详情页现取 m3u8/mp4 直链播放（master 列表在 play 内预解析到子列表）。由内置 py 蜘蛛改写",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -4158,7 +4158,7 @@
       "version": "1.0.13",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 JAVDAY 改装。JAVDAY（javday.app）：有碼 / 新作上市 / 無修正流出 / 國產AV / AI短劇 / 情色短劇 / 熱門事件，另有最近更新、人氣系列、國產AV廠商三个人气榜；支持关键词（番號、女優、中文）搜索与翻页。 详情页会列出女優、番號、發佈時間和標籤；单片给正片，多集短剧按 Ep1…EpN 全量列出（实测最长 58 集一部不落）。 片源是站点自建的 HLS 直链，裸 m3u8 无加密",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh",
         "ja"
@@ -4462,7 +4462,7 @@
       "version": "1.0.13",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 MemoJav 改装。MemoJav（memojav.org）。与原 py 一致的 8 个分类（New Videos/Best Videos/Actress/Studio/Series/Categories/Label/Director），HTML 解析列表与索引下钻，详情页取演员/片商/导演/年份/标签/剧照，播放走 get_video_info 签名接口现取 m3u8 直链。由内置 py 蜘蛛改写",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -4560,7 +4560,7 @@
       "version": "1.0.18",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 HoHo 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -4693,7 +4693,7 @@
       "version": "1.0.14",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 果果短剧 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -4750,7 +4750,7 @@
       "version": "1.0.4",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 MissAVt 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh",
         "ja"
@@ -4770,7 +4770,7 @@
       "version": "1.0.4",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 MissAVt (missavt.com)：最新/热门/中文字幕/无码流出/FC2/麻豆/AI短剧等 33 分类，搜索，HLS 播放（player3 接口 AES 解密取流）",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh",
         "ja"
@@ -4790,7 +4790,7 @@
       "version": "1.0.13",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 MemoJav 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -4885,7 +4885,7 @@
       "version": "1.0.13",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 MemoJav 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -4923,7 +4923,7 @@
       "version": "1.0.16",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 香蕉短剧 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -4980,7 +4980,7 @@
       "version": "1.0.18",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 女优大全 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -4999,7 +4999,7 @@
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 Pornhub 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "en"
       ],
@@ -5227,7 +5227,7 @@
       "version": "1.0.13",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 JAVDAY 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh",
         "ja"
@@ -5247,7 +5247,7 @@
       "version": "1.0.14",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 无码JAV 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -5266,7 +5266,7 @@
       "version": "1.1.2",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 多源融合短剧频道：JAVDAY情色短剧 + 黄火短剧 + 荔枝短剧 + 黄果短剧，按来源分分类标签，跨源搜索，封面本地解密。含成人内容，请确认已满 18 岁",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -5285,7 +5285,7 @@
       "version": "1.3.20",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 潮流AV 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh",
         "ja"
@@ -5324,7 +5324,7 @@
       "version": "1.1.5",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 妻友社 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -5362,7 +5362,7 @@
       "version": "1.0.16",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 爱薇社区 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -5400,7 +5400,7 @@
       "version": "1.0.1",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 清纯人妻 改装。清纯人妻：24 分类成人视频，横幅推荐、分类分页、搜索，HLS 播放",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -5419,7 +5419,7 @@
       "version": "1.0.4",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 AVTop10 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -5438,7 +5438,7 @@
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 XVideos 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "en"
       ],
@@ -5457,7 +5457,7 @@
       "version": "1.0.17",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 色花堂 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -5514,7 +5514,7 @@
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 Pornhub 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "en"
       ],
@@ -5533,7 +5533,7 @@
       "version": "1.1.2",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 情色短剧 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -5609,7 +5609,7 @@
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 XNXX 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "en"
       ],
@@ -5628,7 +5628,7 @@
       "version": "1.0.14",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 TaiAV 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -5723,7 +5723,7 @@
       "version": "1.0.13",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 TopJAV 改装。TopJAV（topjav.tv）。16 个分类（与原 py 完全一致：人気/修正/無修正/モザイク破壊 + 12 个 genre），HTML 列表/详情/搜索解析，详情页 file: f载荷解码出 m3u8 直链播放。由内置 py 蜘蛛改写",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -5796,7 +5796,7 @@
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 色途 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "en"
       ],
@@ -5929,7 +5929,7 @@
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 XVideos 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "en"
       ],
@@ -5986,7 +5986,7 @@
       "version": "1.0.4",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 utv8（utv8.cc）：吃瓜黑料/探花/麻豆/传媒/国产/日本AV/AV中字无码/欧美/动漫/三级/AI换脸等 19 分类，搜索，游客指纹登录签名 HLS 播放（720p 双线路+480p），封面经中转解密",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -6024,7 +6024,7 @@
       "version": "1.0.4",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 Whos.tv 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -6100,7 +6100,7 @@
       "version": "1.0.14",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 少妇短剧AV 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -6309,7 +6309,7 @@
       "version": "1.0.14",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 JAV777 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -6443,7 +6443,7 @@
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 Pornhub 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "en"
       ],
@@ -6481,7 +6481,7 @@
       "version": "1.0.23",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 麻豆社 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -6500,7 +6500,7 @@
       "version": "1.0.25",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 柚子短剧 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -6882,7 +6882,7 @@
       "version": "1.0.14",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 AV研究院 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -6920,7 +6920,7 @@
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 XNXX 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "en"
       ],
@@ -6939,7 +6939,7 @@
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 Eporner 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "en"
       ],
@@ -6958,7 +6958,7 @@
       "version": "1.0.13",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 外卖媛AV 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -7110,7 +7110,7 @@
       "version": "1.0.3",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 绿果短剧 改装",
       "type": "shortdrama",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -7129,7 +7129,7 @@
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 糖心Vlog 改装。糖心Vlog：成人影片库（1749 部、91 位博主）；列表/分类/搜索走站内搜索索引 /search-index.json（最新在前，标签过滤、客户端分页 24 条/页）；新增「博主」分类（按片数排 91 位博主卡，点进看该博主全部视频）；详情 /videos/{16位hex}/，播放取 <video data-src> 的 t.5gcdn.xyz m3u8（AES-128 HLS，带视频页 R",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -7148,7 +7148,7 @@
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 Eporner 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "en"
       ],
@@ -7186,7 +7186,7 @@
       "version": "1.0.15",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 XNXX 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "en"
       ],
@@ -7243,7 +7243,7 @@
       "version": "1.0.14",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 抖阴视频 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -7516,7 +7516,7 @@
       "version": "1.0.1",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 清纯富婆 改装。清纯富婆：15 分类成人视频，横幅推荐、分类分页、搜索，HLS 播放",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -7535,7 +7535,7 @@
       "version": "1.0.14",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 2026短剧 改装",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -7554,7 +7554,7 @@
       "version": "1.0.17",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 探花视频（thdh.cc 系）：详情页会员拦截后改由列表封面目录派生播放，热榜/今日更新/关键词分类，干净无广告多线路直连",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],
@@ -7658,7 +7658,7 @@
       "version": "1.1.2",
       "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 情色短剧 改装。多源融合短剧频道：JAVDAY情色短剧 + 黄火短剧 + 荔枝短剧 + 黄果短剧，按来源分分类标签，跨源搜索，封面本地解密。含成人内容，请确认已满 18 岁",
       "type": "video",
-      "adult": false,
+      "adult": true,
       "language": [
         "zh"
       ],

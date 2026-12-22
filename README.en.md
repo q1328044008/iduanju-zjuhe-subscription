@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/upstream-EZJasonBoy%2FA123456-lightgrey" alt="upstream EZJasonBoy/A123456">
 </p>
 
-This repository is a **fork mirror** of [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456), providing the plugin subscription source for [iDuanJu (i短剧)](https://github.com/my-name-is-alan/iDuanJu), an open-source multi-source iOS/Android/PC short-drama player. The app itself ships empty with no built-in sources — add the subscription below to see and install the 484 plugins. A **non-18+ subscription** (217 plugins, `adult: false` only) is also provided.
+This repository is a **fork mirror** of [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456), providing the plugin subscription source for [iDuanJu (i短剧)](https://github.com/my-name-is-alan/iDuanJu), an open-source multi-source iOS/Android/PC short-drama player. The app itself ships empty with no built-in sources — add the subscription below to see and install the 484 plugins. A **non-18+ subscription** (100 plugins, `adult: false` only) is also provided.
 
 ## Subscription URL
 
@@ -37,7 +37,7 @@ Alternatives (identical content):
 | jsDelivr CDN | `https://cdn.jsdelivr.net/gh/q1328044008/iduanju-zjuhe-subscription@main/sub_zjuhe_v4.json` | CDN-cached, may lag a few minutes |
 | Upstream original | `https://raw.githubusercontent.com/EZJasonBoy/A123456/main/sub_zjuhe_v4.json` | disappears if upstream repo is deleted or renamed |
 
-### Non-18+ subscription (217 plugins)
+### Non-18+ subscription (100 plugins)
 
 Only plugins with `adult: false` — no adult plugins. It shares the same `v4/` packages with the full subscription, so both can be added at once without conflict.
 
@@ -70,8 +70,8 @@ Alternatives (identical content):
 |:--|:--|
 | Plugins | 484 |
 | Types | video 390 · shortdrama 28 · comic 26 · music 31 · novel 7 · live 2 |
-| Adult flag | adult 261 · non-adult 217 |
-| Non-18+ subscription | 217 plugins (`adult: false` only, see `sub_zjuhe_v4_nonadult.json`) |
+| Adult flag | adult 371 · non-adult 100 |
+| Non-18+ subscription | 100 plugins (`adult: false` only, see `sub_zjuhe_v4_nonadult.json`) |
 | Total size | about 17.8 MB |
 | Last synced | 2026-12-16 (iDuanJu official subscription merged and deduped, `Z.` prefixes dropped, same-name groups keep 1 each, 484 plugins; JSON structure and integrity sha256 verified) |
 

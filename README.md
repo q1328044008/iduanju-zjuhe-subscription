@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8-EZJasonBoy%2FA123456-lightgrey" alt="上游 EZJasonBoy/A123456">
 </p>
 
-本仓库是上游 [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456) 的 **fork 镜像**，为 [i短剧（iDuanJu）](https://github.com/my-name-is-alan/iDuanJu) 提供插件订阅源。i短剧 本体是空壳播放器，不内置任何片源；导入下面的订阅地址后即可看到 484 个插件并逐个安装。另附一条只含 `adult: false` 的 **非 18+ 订阅**（217 个插件）。
+本仓库是上游 [EZJasonBoy/A123456](https://github.com/EZJasonBoy/A123456) 的 **fork 镜像**，为 [i短剧（iDuanJu）](https://github.com/my-name-is-alan/iDuanJu) 提供插件订阅源。i短剧 本体是空壳播放器，不内置任何片源；导入下面的订阅地址后即可看到 484 个插件并逐个安装。另附一条只含 `adult: false` 的 **非 18+ 订阅**（100 个插件）。
 
 ## 订阅地址
 
@@ -38,7 +38,7 @@ https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4.json
 | jsDelivr CDN | `https://cdn.jsdelivr.net/gh/q1328044008/iduanju-zjuhe-subscription@main/sub_zjuhe_v4.json` | 走 CDN，更新可能滞后数分钟 |
 | 上游原始地址 | `https://raw.githubusercontent.com/EZJasonBoy/A123456/main/sub_zjuhe_v4.json` | 作者删库或改名后失效 |
 
-### 非 18+ 订阅（217 个插件）
+### 非 18+ 订阅（100 个插件）
 
 只包含 `adult: false` 的插件，不含任何 18+ 插件；与全量订阅共用同一批 `v4/` 插件包，两条订阅可同时添加、互不冲突。
 
@@ -62,7 +62,7 @@ https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4_nonadult.j
 # 全量（484 个插件）
 https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4.json
 
-# 非 18+（217 个插件）
+# 非 18+（100 个插件）
 https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4_nonadult.json
 ```
 
@@ -84,8 +84,8 @@ https://q1328044008.github.io/iduanju-zjuhe-subscription/sub_zjuhe_v4_nonadult.j
 |:--|:--|
 | 插件总数 | 484 |
 | 类型分布 | video 390 · shortdrama 28 · comic 26 · music 31 · novel 7 · live 2 |
-| adult 标记 | 成人 326 · 非成人 217 |
-| 非 18+ 订阅 | 217 个（仅 `adult: false`，见 `sub_zjuhe_v4_nonadult.json`） |
+| adult 标记 | 成人 326 · 非成人 100 |
+| 非 18+ 订阅 | 100 个（仅 `adult: false`，见 `sub_zjuhe_v4_nonadult.json`） |
 | 插件包总大小 | 约 17.8 MB |
 | 最近同步 | 2026-12-16（已整合 iDuanJu 官方订阅并去重、名称去掉 `Z.` 前缀、同名插件每组只留 1 个，共 484 个；JSON 结构与 integrity sha256 全部通过） |
 
