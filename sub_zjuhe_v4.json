@@ -286,30 +286,30 @@
       ]
     },
     {
-      "id": "com.idj.ext.duoduo",
-      "manifest": "v4/com.idj.ext.duoduo/com.idj.ext.duoduo.idjplugin",
+      "id": "com.idj.bundled.duanju84",
+      "manifest": "v4/com.idj.bundled.duanju84/com.idj.bundled.duanju84.idjplugin",
       "name": "短剧巴士",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 短剧巴士 改装",
+      "version": "1.0.17",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 短剧巴士：最新/推荐/男频/女频；详情 /duanju/{id}.html；播放页 player_aaaa 取 m3u8（流 CDN 只认中国 IP，须挂回国梯子）",
       "type": "video",
       "adult": false,
       "language": [
         "zh"
       ],
       "capabilities": [
-        "detail",
-        "category",
-        "play",
         "home",
-        "search"
+        "category",
+        "search",
+        "detail",
+        "play"
       ]
     },
     {
-      "id": "com.idj.ext.aidj",
-      "manifest": "v4/com.idj.ext.aidj/com.idj.ext.aidj.idjplugin",
+      "id": "com.idj.bundled.duodu",
+      "manifest": "v4/com.idj.bundled.duodu/com.idj.bundled.duodu.idjplugin",
       "name": "多读短剧",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 多读短剧 改装",
+      "version": "1.0.16",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 多读短剧（duodutek 接口）：甜宠/逆袭/热血/现代/古代五个分类，列表与分集走接口，播放取直链 m3u8；站内没有搜索",
       "type": "video",
       "adult": false,
       "language": [
@@ -317,9 +317,9 @@
       ],
       "capabilities": [
         "home",
+        "category",
         "detail",
-        "play",
-        "category"
+        "play"
       ]
     },
     {
@@ -544,19 +544,19 @@
       ]
     },
     {
-      "id": "com.idj.ext.ddys",
-      "manifest": "v4/com.idj.ext.ddys/com.idj.ext.ddys.idjplugin",
+      "id": "com.idj.bundled.hudie",
+      "manifest": "v4/com.idj.bundled.hudie/com.idj.bundled.hudie.idjplugin",
       "name": "南瓜影视",
-      "version": "1.0.14",
-      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 南瓜影视 改装",
+      "version": "1.0.16",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 南瓜影视（nangua1.tv）：电影/电视剧/综艺/动漫/短剧/纪录片/体育/华人/音乐/游戏",
       "type": "video",
       "adult": false,
       "capabilities": [
-        "search",
-        "play",
-        "detail",
         "home",
-        "category"
+        "category",
+        "detail",
+        "play",
+        "search"
       ]
     },
     {
@@ -5324,11 +5324,11 @@
       ]
     },
     {
-      "id": "com.idj.hope.lvguo",
-      "manifest": "v4/com.idj.hope.lvguo/com.idj.hope.lvguo.idjplugin",
+      "id": "com.iduanju.hp.rouvideo-drama",
+      "manifest": "v4/com.iduanju.hp.rouvideo-drama/com.iduanju.hp.rouvideo-drama.idjplugin",
       "name": "绿果短剧",
-      "version": "1.0.400",
-      "description": "",
+      "version": "1.0.3",
+      "description": "【本插件由 Z聚合 提供，频道号@yudu20】 原插件已失效，改用可用插件 绿果短剧 改装",
       "type": "shortdrama",
       "adult": true,
       "language": [
@@ -5336,12 +5336,10 @@
       ],
       "capabilities": [
         "home",
-        "category",
-        "search",
-        "detail",
         "play",
-        "suggestions",
-        "filterPanel"
+        "detail",
+        "search",
+        "category"
       ]
     },
     {
@@ -7302,5 +7300,5 @@
     }
   ],
   "cms": [],
-  "_note": "重复以 Z聚合 v6 为准；保留我方独有 64 个"
+  "_note": ""
 }
