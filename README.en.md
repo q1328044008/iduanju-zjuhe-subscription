@@ -116,6 +116,7 @@ That host occasionally times out on some networks — it is a routing issue, not
 ## Notes
 
 - The plugin index and JS rules belong to upstream maintainer **Z聚合 (@yudu20)**; copyright remains with the original author and websites.
+- **2026-12-23**: 283 of the Z聚合 v6 plugins embed a subscription-authorisation guard (`__zjuheGuard`) that fetched `auth/…json` from the now-deleted upstream repo `Z455588866/A123456`; after the upstream was deleted they all fail with `E_BANNED`. This repo removed that guard (no-op), recomputed each `integrity` hash and repointed every `update.url` to this repo (version +1), so all 378 plugins work standalone.
 - This repo contains no media content — only plugin indexes and rule files.
 - 4 plugins were removed at the maintainer's request — 老牛影视, YouTube, 足球直播 and 咖啡体育: their entries are gone from both subscription indexes and their plugin files are deleted from the repository.
 - Plugin names no longer carry the upstream `Z.` prefix — each keeps its own original name. Same-name groups keep only one plugin each (the newer / fuller build); 13 removed in total.
